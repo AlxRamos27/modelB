@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T05:26:10Z",
-  "date": "2026-12-02",
+  "generated_at": "2026-12-03T09:51:37Z",
+  "date": "2026-12-03",
   "sports": {
     "nba": {
       "status": "ok",
@@ -15,9 +15,9 @@
     "nhl": {
       "status": "ok",
       "metrics": {
-        "accuracy": 0.5172,
-        "logloss": 0.6926,
-        "brier": 0.2497
+        "accuracy": 0.5227,
+        "logloss": 0.6922,
+        "brier": 0.2495
       },
       "picks": [],
       "name": "NHL"
@@ -31,19 +31,47 @@
     "epl": {
       "status": "ok",
       "metrics": {
-        "accuracy": 0.32,
-        "logloss": 1.2112,
-        "brier": 0.2444
+        "accuracy": 0.3462,
+        "logloss": 1.1819,
+        "brier": 0.2418
       },
-      "picks": [],
-      "name": "Premier League"
+      "picks": [
+        {
+          "home_team": "Tottenham Hotspur FC",
+          "away_team": "Fulham FC",
+          "pick": "H",
+          "pick_label": "Tottenham Hotspur FC",
+          "p_win": 0.6025,
+          "implied_odds": 1.66,
+          "signal": "media",
+          "date": "2026-12-03",
+          "model_spread": null,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": null,
+          "ou_line": null,
+          "ou_pick": null,
+          "pts_home_scored": null,
+          "pts_home_allowed": null,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "⚠️ Modelo 60%. Sin bajas importantes. ML FC con cautela (modelo 60%)."
+        }
+      ],
+      "name": "Premier League",
+      "analysis": ""
     },
     "laliga": {
       "status": "ok",
       "metrics": {
-        "accuracy": 0.4643,
-        "logloss": 1.0752,
-        "brier": 0.2128
+        "accuracy": 0.4483,
+        "logloss": 1.0223,
+        "brier": 0.2005
       },
       "picks": [],
       "name": "La Liga"
@@ -82,7 +110,16 @@
     }
   },
   "parlays": {
-    "by_sport": {},
+    "by_sport": {
+      "soccer": {
+        "cuota_3": null,
+        "cuota_4": null,
+        "cuota_5": null,
+        "cuota_6": null,
+        "cuota_10": null,
+        "cuota_20": null
+      }
+    },
     "combined": {
       "cuota_3": null,
       "cuota_4": null,
