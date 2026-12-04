@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T09:51:37Z",
-  "date": "2026-12-03",
+  "generated_at": "2026-12-04T16:40:19Z",
+  "date": "2026-12-04",
   "sports": {
     "nba": {
       "status": "ok",
@@ -9,18 +9,178 @@
         "logloss": 0.7165,
         "brier": 0.2547
       },
-      "picks": [],
-      "name": "NBA"
+      "picks": [
+        {
+          "home_team": "Atlanta Hawks",
+          "away_team": "Philadelphia 76ers",
+          "pick": "A",
+          "pick_label": "Philadelphia 76ers",
+          "p_win": 0.6526,
+          "implied_odds": 1.53,
+          "signal": "media",
+          "date": "2026-12-04",
+          "model_spread": 9.2,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": 227.5,
+          "ou_line": 227.5,
+          "ou_pick": "under",
+          "pts_home_scored": 115.0,
+          "pts_home_allowed": 120.3,
+          "pts_away_scored": 109.7,
+          "pts_away_allowed": 104.3,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "⚠️ Modelo 65%. Hawks 4-4 vs 76ers 7-1. Sin bajas importantes. O/U en 227.5 pts — Under es la jugada (ritmo lento). ML 76ers con cautela (modelo 65%)."
+        },
+        {
+          "home_team": "Dallas Mavericks",
+          "away_team": "San Antonio Spurs",
+          "pick": "H",
+          "pick_label": "Dallas Mavericks",
+          "p_win": 0.6419,
+          "implied_odds": 1.56,
+          "signal": "media",
+          "date": "2026-12-04",
+          "model_spread": 8.5,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": 224.5,
+          "ou_line": 224.5,
+          "ou_pick": "under",
+          "pts_home_scored": 110.5,
+          "pts_home_allowed": 111.0,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "⚠️ Modelo 64%. Mavericks 4-3 vs Spurs 4-2. Sin bajas importantes. O/U en 224.5 pts — Under es la jugada (ritmo lento). ML Mavericks con cautela (modelo 64%)."
+        }
+      ],
+      "name": "NBA",
+      "analysis": ""
     },
     "nhl": {
       "status": "ok",
       "metrics": {
-        "accuracy": 0.5227,
-        "logloss": 0.6922,
-        "brier": 0.2495
+        "accuracy": 0.5165,
+        "logloss": 0.6926,
+        "brier": 0.2497
       },
-      "picks": [],
-      "name": "NHL"
+      "picks": [
+        {
+          "home_team": "New York Islanders",
+          "away_team": "San Jose Sharks",
+          "pick": "H",
+          "pick_label": "New York Islanders",
+          "p_win": 0.5139,
+          "implied_odds": 1.95,
+          "signal": "baja",
+          "date": "2026-12-04",
+          "model_spread": 0.1,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": 6.5,
+          "ou_line": 6.5,
+          "ou_pick": "over",
+          "pts_home_scored": null,
+          "pts_home_allowed": null,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "❌ Modelo 51%. Sin bajas importantes. O/U en 6.5 goles — Over es la jugada (equipos ofensivos). SKIP — sin edge claro (51%)."
+        },
+        {
+          "home_team": "St. Louis Blues",
+          "away_team": "Chicago Blackhawks",
+          "pick": "H",
+          "pick_label": "St. Louis Blues",
+          "p_win": 0.5139,
+          "implied_odds": 1.95,
+          "signal": "baja",
+          "date": "2026-12-04",
+          "model_spread": 0.1,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": 6.5,
+          "ou_line": 6.5,
+          "ou_pick": "over",
+          "pts_home_scored": null,
+          "pts_home_allowed": null,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "❌ Modelo 51%. Sin bajas importantes. O/U en 6.5 goles — Over es la jugada (equipos ofensivos). SKIP — sin edge claro (51%)."
+        },
+        {
+          "home_team": "Vancouver Canucks",
+          "away_team": "Buffalo Sabres",
+          "pick": "H",
+          "pick_label": "Vancouver Canucks",
+          "p_win": 0.5139,
+          "implied_odds": 1.95,
+          "signal": "baja",
+          "date": "2026-12-04",
+          "model_spread": 0.1,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": 6.5,
+          "ou_line": 6.5,
+          "ou_pick": "over",
+          "pts_home_scored": null,
+          "pts_home_allowed": null,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "❌ Modelo 51%. Sin bajas importantes. O/U en 6.5 goles — Over es la jugada (equipos ofensivos). SKIP — sin edge claro (51%)."
+        },
+        {
+          "home_team": "Anaheim Ducks",
+          "away_team": "Seattle Kraken",
+          "pick": "H",
+          "pick_label": "Anaheim Ducks",
+          "p_win": 0.5139,
+          "implied_odds": 1.95,
+          "signal": "baja",
+          "date": "2026-12-04",
+          "model_spread": 0.1,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": 6.5,
+          "ou_line": 6.5,
+          "ou_pick": "over",
+          "pts_home_scored": null,
+          "pts_home_allowed": null,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "❌ Modelo 51%. Sin bajas importantes. O/U en 6.5 goles — Over es la jugada (equipos ofensivos). SKIP — sin edge claro (51%)."
+        }
+      ],
+      "name": "NHL",
+      "analysis": ""
     },
     "mlb": {
       "status": "skipped",
@@ -32,19 +192,29 @@
       "status": "ok",
       "metrics": {
         "accuracy": 0.3462,
-        "logloss": 1.1819,
-        "brier": 0.2418
+        "logloss": 1.1767,
+        "brier": 0.2407
+      },
+      "picks": [],
+      "name": "Premier League"
+    },
+    "laliga": {
+      "status": "ok",
+      "metrics": {
+        "accuracy": 0.4483,
+        "logloss": 1.0223,
+        "brier": 0.2005
       },
       "picks": [
         {
-          "home_team": "Tottenham Hotspur FC",
-          "away_team": "Fulham FC",
+          "home_team": "Deportivo Alavés",
+          "away_team": "RCD Espanyol de Barcelona",
           "pick": "H",
-          "pick_label": "Tottenham Hotspur FC",
-          "p_win": 0.6025,
-          "implied_odds": 1.66,
-          "signal": "media",
-          "date": "2026-12-03",
+          "pick_label": "Deportivo Alavés",
+          "p_win": 0.5235,
+          "implied_odds": 1.91,
+          "signal": "baja",
+          "date": "2026-12-04",
           "model_spread": null,
           "house_spread": null,
           "house_odds": null,
@@ -60,21 +230,11 @@
           "pts_away_allowed": null,
           "injuries_home": [],
           "injuries_away": [],
-          "note": "⚠️ Modelo 60%. Sin bajas importantes. ML FC con cautela (modelo 60%)."
+          "note": "❌ Modelo 52%. Sin bajas importantes. SKIP — sin edge claro (52%)."
         }
       ],
-      "name": "Premier League",
+      "name": "La Liga",
       "analysis": ""
-    },
-    "laliga": {
-      "status": "ok",
-      "metrics": {
-        "accuracy": 0.4483,
-        "logloss": 1.0223,
-        "brier": 0.2005
-      },
-      "picks": [],
-      "name": "La Liga"
     },
     "ligue1": {
       "status": "ok",
@@ -83,8 +243,36 @@
         "logloss": 1.1268,
         "brier": 0.2371
       },
-      "picks": [],
-      "name": "Ligue 1"
+      "picks": [
+        {
+          "home_team": "Toulouse FC",
+          "away_team": "Paris Saint-Germain FC",
+          "pick": "A",
+          "pick_label": "Paris Saint-Germain FC",
+          "p_win": 0.5063,
+          "implied_odds": 1.98,
+          "signal": "baja",
+          "date": "2026-12-04",
+          "model_spread": null,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": null,
+          "ou_line": null,
+          "ou_pick": null,
+          "pts_home_scored": null,
+          "pts_home_allowed": null,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "❌ Modelo 51%. Sin bajas importantes. SKIP — sin edge claro (51%)."
+        }
+      ],
+      "name": "Ligue 1",
+      "analysis": ""
     },
     "bundesliga": {
       "status": "error",
@@ -99,8 +287,36 @@
         "logloss": 0.9315,
         "brier": 0.1827
       },
-      "picks": [],
-      "name": "Primeira Liga"
+      "picks": [
+        {
+          "home_team": "Sporting Clube de Portugal",
+          "away_team": "CS Marítimo",
+          "pick": "H",
+          "pick_label": "Sporting Clube de Portugal",
+          "p_win": 0.7009,
+          "implied_odds": 1.43,
+          "signal": "alta",
+          "date": "2026-12-04",
+          "model_spread": null,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": null,
+          "ou_line": null,
+          "ou_pick": null,
+          "pts_home_scored": null,
+          "pts_home_allowed": null,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "✅ Modelo 70%. Sin bajas importantes. ML Portugal es la jugada segura (modelo 70%)."
+        }
+      ],
+      "name": "Primeira Liga",
+      "analysis": ""
     },
     "ucl": {
       "status": "error",
@@ -111,22 +327,623 @@
   },
   "parlays": {
     "by_sport": {
+      "nba": {
+        "cuota_3": {
+          "legs": [
+            {
+              "sport": "nba",
+              "match": "Atlanta Hawks vs Philadelphia 76ers",
+              "pick": "Philadelphia 76ers",
+              "p_win": 0.6526,
+              "implied_odds": 1.53
+            },
+            {
+              "sport": "nba",
+              "match": "Dallas Mavericks vs San Antonio Spurs",
+              "pick": "Dallas Mavericks",
+              "p_win": 0.6419,
+              "implied_odds": 1.56
+            }
+          ],
+          "total_odds": 2.39,
+          "combined_prob": 0.4189,
+          "n_legs": 2
+        },
+        "cuota_4": {
+          "legs": [
+            {
+              "sport": "nba",
+              "match": "Atlanta Hawks vs Philadelphia 76ers",
+              "pick": "Philadelphia 76ers",
+              "p_win": 0.6526,
+              "implied_odds": 1.53
+            },
+            {
+              "sport": "nba",
+              "match": "Dallas Mavericks vs San Antonio Spurs",
+              "pick": "Dallas Mavericks",
+              "p_win": 0.6419,
+              "implied_odds": 1.56
+            }
+          ],
+          "total_odds": 2.39,
+          "combined_prob": 0.4189,
+          "n_legs": 2
+        },
+        "cuota_5": {
+          "legs": [
+            {
+              "sport": "nba",
+              "match": "Atlanta Hawks vs Philadelphia 76ers",
+              "pick": "Philadelphia 76ers",
+              "p_win": 0.6526,
+              "implied_odds": 1.53
+            },
+            {
+              "sport": "nba",
+              "match": "Dallas Mavericks vs San Antonio Spurs",
+              "pick": "Dallas Mavericks",
+              "p_win": 0.6419,
+              "implied_odds": 1.56
+            }
+          ],
+          "total_odds": 2.39,
+          "combined_prob": 0.4189,
+          "n_legs": 2
+        },
+        "cuota_6": {
+          "legs": [
+            {
+              "sport": "nba",
+              "match": "Atlanta Hawks vs Philadelphia 76ers",
+              "pick": "Philadelphia 76ers",
+              "p_win": 0.6526,
+              "implied_odds": 1.53
+            },
+            {
+              "sport": "nba",
+              "match": "Dallas Mavericks vs San Antonio Spurs",
+              "pick": "Dallas Mavericks",
+              "p_win": 0.6419,
+              "implied_odds": 1.56
+            }
+          ],
+          "total_odds": 2.39,
+          "combined_prob": 0.4189,
+          "n_legs": 2
+        },
+        "cuota_10": {
+          "legs": [
+            {
+              "sport": "nba",
+              "match": "Atlanta Hawks vs Philadelphia 76ers",
+              "pick": "Philadelphia 76ers",
+              "p_win": 0.6526,
+              "implied_odds": 1.53
+            },
+            {
+              "sport": "nba",
+              "match": "Dallas Mavericks vs San Antonio Spurs",
+              "pick": "Dallas Mavericks",
+              "p_win": 0.6419,
+              "implied_odds": 1.56
+            }
+          ],
+          "total_odds": 2.39,
+          "combined_prob": 0.4189,
+          "n_legs": 2
+        },
+        "cuota_20": {
+          "legs": [
+            {
+              "sport": "nba",
+              "match": "Atlanta Hawks vs Philadelphia 76ers",
+              "pick": "Philadelphia 76ers",
+              "p_win": 0.6526,
+              "implied_odds": 1.53
+            },
+            {
+              "sport": "nba",
+              "match": "Dallas Mavericks vs San Antonio Spurs",
+              "pick": "Dallas Mavericks",
+              "p_win": 0.6419,
+              "implied_odds": 1.56
+            }
+          ],
+          "total_odds": 2.39,
+          "combined_prob": 0.4189,
+          "n_legs": 2
+        }
+      },
+      "nhl": {
+        "cuota_3": {
+          "legs": [
+            {
+              "sport": "nhl",
+              "match": "New York Islanders vs San Jose Sharks",
+              "pick": "New York Islanders",
+              "p_win": 0.5139,
+              "implied_odds": 1.95
+            },
+            {
+              "sport": "nhl",
+              "match": "St. Louis Blues vs Chicago Blackhawks",
+              "pick": "St. Louis Blues",
+              "p_win": 0.5139,
+              "implied_odds": 1.95
+            }
+          ],
+          "total_odds": 3.8,
+          "combined_prob": 0.2641,
+          "n_legs": 2
+        },
+        "cuota_4": {
+          "legs": [
+            {
+              "sport": "nhl",
+              "match": "New York Islanders vs San Jose Sharks",
+              "pick": "New York Islanders",
+              "p_win": 0.5139,
+              "implied_odds": 1.95
+            },
+            {
+              "sport": "nhl",
+              "match": "St. Louis Blues vs Chicago Blackhawks",
+              "pick": "St. Louis Blues",
+              "p_win": 0.5139,
+              "implied_odds": 1.95
+            }
+          ],
+          "total_odds": 3.8,
+          "combined_prob": 0.2641,
+          "n_legs": 2
+        },
+        "cuota_5": {
+          "legs": [
+            {
+              "sport": "nhl",
+              "match": "New York Islanders vs San Jose Sharks",
+              "pick": "New York Islanders",
+              "p_win": 0.5139,
+              "implied_odds": 1.95
+            },
+            {
+              "sport": "nhl",
+              "match": "St. Louis Blues vs Chicago Blackhawks",
+              "pick": "St. Louis Blues",
+              "p_win": 0.5139,
+              "implied_odds": 1.95
+            }
+          ],
+          "total_odds": 3.8,
+          "combined_prob": 0.2641,
+          "n_legs": 2
+        },
+        "cuota_6": {
+          "legs": [
+            {
+              "sport": "nhl",
+              "match": "New York Islanders vs San Jose Sharks",
+              "pick": "New York Islanders",
+              "p_win": 0.5139,
+              "implied_odds": 1.95
+            },
+            {
+              "sport": "nhl",
+              "match": "St. Louis Blues vs Chicago Blackhawks",
+              "pick": "St. Louis Blues",
+              "p_win": 0.5139,
+              "implied_odds": 1.95
+            },
+            {
+              "sport": "nhl",
+              "match": "Vancouver Canucks vs Buffalo Sabres",
+              "pick": "Vancouver Canucks",
+              "p_win": 0.5139,
+              "implied_odds": 1.95
+            }
+          ],
+          "total_odds": 7.41,
+          "combined_prob": 0.1357,
+          "n_legs": 3
+        },
+        "cuota_10": {
+          "legs": [
+            {
+              "sport": "nhl",
+              "match": "New York Islanders vs San Jose Sharks",
+              "pick": "New York Islanders",
+              "p_win": 0.5139,
+              "implied_odds": 1.95
+            },
+            {
+              "sport": "nhl",
+              "match": "St. Louis Blues vs Chicago Blackhawks",
+              "pick": "St. Louis Blues",
+              "p_win": 0.5139,
+              "implied_odds": 1.95
+            },
+            {
+              "sport": "nhl",
+              "match": "Vancouver Canucks vs Buffalo Sabres",
+              "pick": "Vancouver Canucks",
+              "p_win": 0.5139,
+              "implied_odds": 1.95
+            }
+          ],
+          "total_odds": 7.41,
+          "combined_prob": 0.1357,
+          "n_legs": 3
+        },
+        "cuota_20": {
+          "legs": [
+            {
+              "sport": "nhl",
+              "match": "New York Islanders vs San Jose Sharks",
+              "pick": "New York Islanders",
+              "p_win": 0.5139,
+              "implied_odds": 1.95
+            },
+            {
+              "sport": "nhl",
+              "match": "St. Louis Blues vs Chicago Blackhawks",
+              "pick": "St. Louis Blues",
+              "p_win": 0.5139,
+              "implied_odds": 1.95
+            },
+            {
+              "sport": "nhl",
+              "match": "Vancouver Canucks vs Buffalo Sabres",
+              "pick": "Vancouver Canucks",
+              "p_win": 0.5139,
+              "implied_odds": 1.95
+            },
+            {
+              "sport": "nhl",
+              "match": "Anaheim Ducks vs Seattle Kraken",
+              "pick": "Anaheim Ducks",
+              "p_win": 0.5139,
+              "implied_odds": 1.95
+            }
+          ],
+          "total_odds": 14.46,
+          "combined_prob": 0.0697,
+          "n_legs": 4
+        }
+      },
       "soccer": {
-        "cuota_3": null,
-        "cuota_4": null,
-        "cuota_5": null,
-        "cuota_6": null,
-        "cuota_10": null,
-        "cuota_20": null
+        "cuota_3": {
+          "legs": [
+            {
+              "sport": "primeira",
+              "match": "Sporting Clube de Portugal vs CS Marítimo",
+              "pick": "Sporting Clube de Portugal",
+              "p_win": 0.7009,
+              "implied_odds": 1.43
+            },
+            {
+              "sport": "ligue1",
+              "match": "Toulouse FC vs Paris Saint-Germain FC",
+              "pick": "Paris Saint-Germain FC",
+              "p_win": 0.5063,
+              "implied_odds": 1.98
+            }
+          ],
+          "total_odds": 2.83,
+          "combined_prob": 0.3549,
+          "n_legs": 2
+        },
+        "cuota_4": {
+          "legs": [
+            {
+              "sport": "laliga",
+              "match": "Deportivo Alavés vs RCD Espanyol de Barcelona",
+              "pick": "Deportivo Alavés",
+              "p_win": 0.5235,
+              "implied_odds": 1.91
+            },
+            {
+              "sport": "ligue1",
+              "match": "Toulouse FC vs Paris Saint-Germain FC",
+              "pick": "Paris Saint-Germain FC",
+              "p_win": 0.5063,
+              "implied_odds": 1.98
+            }
+          ],
+          "total_odds": 3.78,
+          "combined_prob": 0.265,
+          "n_legs": 2
+        },
+        "cuota_5": {
+          "legs": [
+            {
+              "sport": "primeira",
+              "match": "Sporting Clube de Portugal vs CS Marítimo",
+              "pick": "Sporting Clube de Portugal",
+              "p_win": 0.7009,
+              "implied_odds": 1.43
+            },
+            {
+              "sport": "laliga",
+              "match": "Deportivo Alavés vs RCD Espanyol de Barcelona",
+              "pick": "Deportivo Alavés",
+              "p_win": 0.5235,
+              "implied_odds": 1.91
+            },
+            {
+              "sport": "ligue1",
+              "match": "Toulouse FC vs Paris Saint-Germain FC",
+              "pick": "Paris Saint-Germain FC",
+              "p_win": 0.5063,
+              "implied_odds": 1.98
+            }
+          ],
+          "total_odds": 5.41,
+          "combined_prob": 0.1858,
+          "n_legs": 3
+        },
+        "cuota_6": {
+          "legs": [
+            {
+              "sport": "primeira",
+              "match": "Sporting Clube de Portugal vs CS Marítimo",
+              "pick": "Sporting Clube de Portugal",
+              "p_win": 0.7009,
+              "implied_odds": 1.43
+            },
+            {
+              "sport": "laliga",
+              "match": "Deportivo Alavés vs RCD Espanyol de Barcelona",
+              "pick": "Deportivo Alavés",
+              "p_win": 0.5235,
+              "implied_odds": 1.91
+            },
+            {
+              "sport": "ligue1",
+              "match": "Toulouse FC vs Paris Saint-Germain FC",
+              "pick": "Paris Saint-Germain FC",
+              "p_win": 0.5063,
+              "implied_odds": 1.98
+            }
+          ],
+          "total_odds": 5.41,
+          "combined_prob": 0.1858,
+          "n_legs": 3
+        },
+        "cuota_10": {
+          "legs": [
+            {
+              "sport": "primeira",
+              "match": "Sporting Clube de Portugal vs CS Marítimo",
+              "pick": "Sporting Clube de Portugal",
+              "p_win": 0.7009,
+              "implied_odds": 1.43
+            },
+            {
+              "sport": "laliga",
+              "match": "Deportivo Alavés vs RCD Espanyol de Barcelona",
+              "pick": "Deportivo Alavés",
+              "p_win": 0.5235,
+              "implied_odds": 1.91
+            },
+            {
+              "sport": "ligue1",
+              "match": "Toulouse FC vs Paris Saint-Germain FC",
+              "pick": "Paris Saint-Germain FC",
+              "p_win": 0.5063,
+              "implied_odds": 1.98
+            }
+          ],
+          "total_odds": 5.41,
+          "combined_prob": 0.1858,
+          "n_legs": 3
+        },
+        "cuota_20": {
+          "legs": [
+            {
+              "sport": "primeira",
+              "match": "Sporting Clube de Portugal vs CS Marítimo",
+              "pick": "Sporting Clube de Portugal",
+              "p_win": 0.7009,
+              "implied_odds": 1.43
+            },
+            {
+              "sport": "laliga",
+              "match": "Deportivo Alavés vs RCD Espanyol de Barcelona",
+              "pick": "Deportivo Alavés",
+              "p_win": 0.5235,
+              "implied_odds": 1.91
+            },
+            {
+              "sport": "ligue1",
+              "match": "Toulouse FC vs Paris Saint-Germain FC",
+              "pick": "Paris Saint-Germain FC",
+              "p_win": 0.5063,
+              "implied_odds": 1.98
+            }
+          ],
+          "total_odds": 5.41,
+          "combined_prob": 0.1858,
+          "n_legs": 3
+        }
       }
     },
     "combined": {
-      "cuota_3": null,
-      "cuota_4": null,
-      "cuota_5": null,
-      "cuota_6": null,
-      "cuota_10": null,
-      "cuota_20": null
+      "cuota_3": {
+        "legs": [
+          {
+            "sport": "nba",
+            "match": "Atlanta Hawks vs Philadelphia 76ers",
+            "pick": "Philadelphia 76ers",
+            "p_win": 0.6526,
+            "implied_odds": 1.53
+          },
+          {
+            "sport": "nhl",
+            "match": "New York Islanders vs San Jose Sharks",
+            "pick": "New York Islanders",
+            "p_win": 0.5139,
+            "implied_odds": 1.95
+          }
+        ],
+        "total_odds": 2.98,
+        "combined_prob": 0.3354,
+        "n_legs": 2
+      },
+      "cuota_4": {
+        "legs": [
+          {
+            "sport": "nhl",
+            "match": "New York Islanders vs San Jose Sharks",
+            "pick": "New York Islanders",
+            "p_win": 0.5139,
+            "implied_odds": 1.95
+          },
+          {
+            "sport": "ligue1",
+            "match": "Toulouse FC vs Paris Saint-Germain FC",
+            "pick": "Paris Saint-Germain FC",
+            "p_win": 0.5063,
+            "implied_odds": 1.98
+          }
+        ],
+        "total_odds": 3.86,
+        "combined_prob": 0.2602,
+        "n_legs": 2
+      },
+      "cuota_5": {
+        "legs": [
+          {
+            "sport": "nba",
+            "match": "Atlanta Hawks vs Philadelphia 76ers",
+            "pick": "Philadelphia 76ers",
+            "p_win": 0.6526,
+            "implied_odds": 1.53
+          },
+          {
+            "sport": "nba",
+            "match": "Dallas Mavericks vs San Antonio Spurs",
+            "pick": "Dallas Mavericks",
+            "p_win": 0.6419,
+            "implied_odds": 1.56
+          },
+          {
+            "sport": "ligue1",
+            "match": "Toulouse FC vs Paris Saint-Germain FC",
+            "pick": "Paris Saint-Germain FC",
+            "p_win": 0.5063,
+            "implied_odds": 1.98
+          }
+        ],
+        "total_odds": 4.73,
+        "combined_prob": 0.2121,
+        "n_legs": 3
+      },
+      "cuota_6": {
+        "legs": [
+          {
+            "sport": "nba",
+            "match": "Dallas Mavericks vs San Antonio Spurs",
+            "pick": "Dallas Mavericks",
+            "p_win": 0.6419,
+            "implied_odds": 1.56
+          },
+          {
+            "sport": "nhl",
+            "match": "New York Islanders vs San Jose Sharks",
+            "pick": "New York Islanders",
+            "p_win": 0.5139,
+            "implied_odds": 1.95
+          },
+          {
+            "sport": "ligue1",
+            "match": "Toulouse FC vs Paris Saint-Germain FC",
+            "pick": "Paris Saint-Germain FC",
+            "p_win": 0.5063,
+            "implied_odds": 1.98
+          }
+        ],
+        "total_odds": 6.02,
+        "combined_prob": 0.167,
+        "n_legs": 3
+      },
+      "cuota_10": {
+        "legs": [
+          {
+            "sport": "primeira",
+            "match": "Sporting Clube de Portugal vs CS Marítimo",
+            "pick": "Sporting Clube de Portugal",
+            "p_win": 0.7009,
+            "implied_odds": 1.43
+          },
+          {
+            "sport": "laliga",
+            "match": "Deportivo Alavés vs RCD Espanyol de Barcelona",
+            "pick": "Deportivo Alavés",
+            "p_win": 0.5235,
+            "implied_odds": 1.91
+          },
+          {
+            "sport": "nhl",
+            "match": "New York Islanders vs San Jose Sharks",
+            "pick": "New York Islanders",
+            "p_win": 0.5139,
+            "implied_odds": 1.95
+          },
+          {
+            "sport": "nhl",
+            "match": "St. Louis Blues vs Chicago Blackhawks",
+            "pick": "St. Louis Blues",
+            "p_win": 0.5139,
+            "implied_odds": 1.95
+          }
+        ],
+        "total_odds": 10.39,
+        "combined_prob": 0.0969,
+        "n_legs": 4
+      },
+      "cuota_20": {
+        "legs": [
+          {
+            "sport": "primeira",
+            "match": "Sporting Clube de Portugal vs CS Marítimo",
+            "pick": "Sporting Clube de Portugal",
+            "p_win": 0.7009,
+            "implied_odds": 1.43
+          },
+          {
+            "sport": "laliga",
+            "match": "Deportivo Alavés vs RCD Espanyol de Barcelona",
+            "pick": "Deportivo Alavés",
+            "p_win": 0.5235,
+            "implied_odds": 1.91
+          },
+          {
+            "sport": "nhl",
+            "match": "New York Islanders vs San Jose Sharks",
+            "pick": "New York Islanders",
+            "p_win": 0.5139,
+            "implied_odds": 1.95
+          },
+          {
+            "sport": "nhl",
+            "match": "St. Louis Blues vs Chicago Blackhawks",
+            "pick": "St. Louis Blues",
+            "p_win": 0.5139,
+            "implied_odds": 1.95
+          },
+          {
+            "sport": "nhl",
+            "match": "Vancouver Canucks vs Buffalo Sabres",
+            "pick": "Vancouver Canucks",
+            "p_win": 0.5139,
+            "implied_odds": 1.95
+          }
+        ],
+        "total_odds": 20.25,
+        "combined_prob": 0.0498,
+        "n_legs": 5
+      }
     }
   }
 }
