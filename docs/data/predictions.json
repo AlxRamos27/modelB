@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T20:03:18Z",
-  "date": "2026-12-08",
+  "generated_at": "2026-12-09T23:07:13Z",
+  "date": "2026-12-09",
   "sports": {
     "nba": {
       "status": "ok",
@@ -9,184 +9,26 @@
         "logloss": 0.7165,
         "brier": 0.2547
       },
-      "picks": [
-        {
-          "home_team": "Memphis Grizzlies",
-          "away_team": "San Antonio Spurs",
-          "pick": "H",
-          "pick_label": "Memphis Grizzlies",
-          "p_win": 0.7143,
-          "implied_odds": 1.4,
-          "signal": "alta",
-          "date": "2026-12-08",
-          "model_spread": 13.4,
-          "house_spread": null,
-          "house_odds": null,
-          "house_implied_pct": null,
-          "edge_pct": null,
-          "house_total": null,
-          "espn_ou": 217.5,
-          "ou_line": 217.5,
-          "ou_pick": "under",
-          "pts_home_scored": 131.0,
-          "pts_home_allowed": 114.3,
-          "pts_away_scored": null,
-          "pts_away_allowed": null,
-          "injuries_home": [],
-          "injuries_away": [],
-          "note": "✅ Modelo 71%. Grizzlies 6-1 vs Spurs 4-2. Sin bajas importantes. O/U en 217.5 pts — Under es la jugada (ritmo lento). ML Grizzlies es la jugada segura (modelo 71%)."
-        },
-        {
-          "home_team": "Atlanta Hawks",
-          "away_team": "Boston Celtics",
-          "pick": "A",
-          "pick_label": "Boston Celtics",
-          "p_win": 0.654,
-          "implied_odds": 1.53,
-          "signal": "media",
-          "date": "2026-12-08",
-          "model_spread": 9.3,
-          "house_spread": null,
-          "house_odds": null,
-          "house_implied_pct": null,
-          "edge_pct": null,
-          "house_total": null,
-          "espn_ou": 217.5,
-          "ou_line": 217.5,
-          "ou_pick": "under",
-          "pts_home_scored": 115.0,
-          "pts_home_allowed": 120.3,
-          "pts_away_scored": null,
-          "pts_away_allowed": null,
-          "injuries_home": [],
-          "injuries_away": [],
-          "note": "⚠️ Modelo 65%. Hawks 4-4 vs Celtics 5-1. Sin bajas importantes. O/U en 217.5 pts — Under es la jugada (ritmo lento). ML Celtics con cautela (modelo 65%)."
-        }
-      ],
-      "name": "NBA",
-      "analysis": ""
+      "picks": [],
+      "name": "NBA"
     },
     "nhl": {
       "status": "ok",
       "metrics": {
-        "accuracy": 0.5104,
-        "logloss": 0.693,
-        "brier": 0.2499
+        "accuracy": 0.5204,
+        "logloss": 0.6923,
+        "brier": 0.2496
       },
       "picks": [
         {
-          "home_team": "Montreal Canadiens",
-          "away_team": "Vegas Golden Knights",
+          "home_team": "New Jersey Devils",
+          "away_team": "Detroit Red Wings",
           "pick": "H",
-          "pick_label": "Montreal Canadiens",
-          "p_win": 0.5144,
-          "implied_odds": 1.94,
+          "pick_label": "New Jersey Devils",
+          "p_win": 0.5193,
+          "implied_odds": 1.93,
           "signal": "baja",
-          "date": "2026-12-08",
-          "model_spread": 0.1,
-          "house_spread": null,
-          "house_odds": null,
-          "house_implied_pct": null,
-          "edge_pct": null,
-          "house_total": null,
-          "espn_ou": 6.5,
-          "ou_line": 6.5,
-          "ou_pick": "over",
-          "pts_home_scored": null,
-          "pts_home_allowed": null,
-          "pts_away_scored": null,
-          "pts_away_allowed": null,
-          "injuries_home": [],
-          "injuries_away": [],
-          "note": "❌ Modelo 51%. Sin bajas importantes. O/U en 6.5 goles — Over es la jugada (equipos ofensivos). SKIP — sin edge claro (51%)."
-        },
-        {
-          "home_team": "Ottawa Senators",
-          "away_team": "Anaheim Ducks",
-          "pick": "H",
-          "pick_label": "Ottawa Senators",
-          "p_win": 0.5144,
-          "implied_odds": 1.94,
-          "signal": "baja",
-          "date": "2026-12-08",
-          "model_spread": 0.1,
-          "house_spread": null,
-          "house_odds": null,
-          "house_implied_pct": null,
-          "edge_pct": null,
-          "house_total": null,
-          "espn_ou": 6.5,
-          "ou_line": 6.5,
-          "ou_pick": "over",
-          "pts_home_scored": null,
-          "pts_home_allowed": null,
-          "pts_away_scored": null,
-          "pts_away_allowed": null,
-          "injuries_home": [],
-          "injuries_away": [],
-          "note": "❌ Modelo 51%. Sin bajas importantes. O/U en 6.5 goles — Over es la jugada (equipos ofensivos). SKIP — sin edge claro (51%)."
-        },
-        {
-          "home_team": "Florida Panthers",
-          "away_team": "Boston Bruins",
-          "pick": "H",
-          "pick_label": "Florida Panthers",
-          "p_win": 0.5144,
-          "implied_odds": 1.94,
-          "signal": "baja",
-          "date": "2026-12-08",
-          "model_spread": 0.1,
-          "house_spread": null,
-          "house_odds": null,
-          "house_implied_pct": null,
-          "edge_pct": null,
-          "house_total": null,
-          "espn_ou": 6.5,
-          "ou_line": 6.5,
-          "ou_pick": "over",
-          "pts_home_scored": null,
-          "pts_home_allowed": null,
-          "pts_away_scored": null,
-          "pts_away_allowed": null,
-          "injuries_home": [],
-          "injuries_away": [],
-          "note": "❌ Modelo 51%. Sin bajas importantes. O/U en 6.5 goles — Over es la jugada (equipos ofensivos). SKIP — sin edge claro (51%)."
-        },
-        {
-          "home_team": "Carolina Hurricanes",
-          "away_team": "New York Rangers",
-          "pick": "H",
-          "pick_label": "Carolina Hurricanes",
-          "p_win": 0.5144,
-          "implied_odds": 1.94,
-          "signal": "baja",
-          "date": "2026-12-08",
-          "model_spread": 0.1,
-          "house_spread": null,
-          "house_odds": null,
-          "house_implied_pct": null,
-          "edge_pct": null,
-          "house_total": null,
-          "espn_ou": 6.5,
-          "ou_line": 6.5,
-          "ou_pick": "over",
-          "pts_home_scored": null,
-          "pts_home_allowed": null,
-          "pts_away_scored": null,
-          "pts_away_allowed": null,
-          "injuries_home": [],
-          "injuries_away": [],
-          "note": "❌ Modelo 51%. Sin bajas importantes. O/U en 6.5 goles — Over es la jugada (equipos ofensivos). SKIP — sin edge claro (51%)."
-        },
-        {
-          "home_team": "Winnipeg Jets",
-          "away_team": "Philadelphia Flyers",
-          "pick": "H",
-          "pick_label": "Winnipeg Jets",
-          "p_win": 0.5144,
-          "implied_odds": 1.94,
-          "signal": "baja",
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "model_spread": 0.1,
           "house_spread": null,
           "house_odds": null,
@@ -202,69 +44,17 @@
           "pts_away_allowed": null,
           "injuries_home": [],
           "injuries_away": [],
-          "note": "❌ Modelo 51%. Sin bajas importantes. O/U en 5.5 goles — Under es la jugada (juego defensivo). SKIP — sin edge claro (51%)."
+          "note": "❌ Modelo 52%. Sin bajas importantes. O/U en 5.5 goles — Under es la jugada (juego defensivo). SKIP — sin edge claro (52%)."
         },
         {
-          "home_team": "Pittsburgh Penguins",
-          "away_team": "Chicago Blackhawks",
+          "home_team": "Dallas Stars",
+          "away_team": "Toronto Maple Leafs",
           "pick": "H",
-          "pick_label": "Pittsburgh Penguins",
-          "p_win": 0.5144,
-          "implied_odds": 1.94,
+          "pick_label": "Dallas Stars",
+          "p_win": 0.5193,
+          "implied_odds": 1.93,
           "signal": "baja",
-          "date": "2026-12-08",
-          "model_spread": 0.1,
-          "house_spread": null,
-          "house_odds": null,
-          "house_implied_pct": null,
-          "edge_pct": null,
-          "house_total": null,
-          "espn_ou": 6.5,
-          "ou_line": 6.5,
-          "ou_pick": "over",
-          "pts_home_scored": null,
-          "pts_home_allowed": null,
-          "pts_away_scored": null,
-          "pts_away_allowed": null,
-          "injuries_home": [],
-          "injuries_away": [],
-          "note": "❌ Modelo 51%. Sin bajas importantes. O/U en 6.5 goles — Over es la jugada (equipos ofensivos). SKIP — sin edge claro (51%)."
-        },
-        {
-          "home_team": "St. Louis Blues",
-          "away_team": "Colorado Avalanche",
-          "pick": "H",
-          "pick_label": "St. Louis Blues",
-          "p_win": 0.5144,
-          "implied_odds": 1.94,
-          "signal": "baja",
-          "date": "2026-12-08",
-          "model_spread": 0.1,
-          "house_spread": null,
-          "house_odds": null,
-          "house_implied_pct": null,
-          "edge_pct": null,
-          "house_total": null,
-          "espn_ou": 6.5,
-          "ou_line": 6.5,
-          "ou_pick": "over",
-          "pts_home_scored": null,
-          "pts_home_allowed": null,
-          "pts_away_scored": null,
-          "pts_away_allowed": null,
-          "injuries_home": [],
-          "injuries_away": [],
-          "note": "❌ Modelo 51%. Sin bajas importantes. O/U en 6.5 goles — Over es la jugada (equipos ofensivos). SKIP — sin edge claro (51%)."
-        },
-        {
-          "home_team": "Calgary Flames",
-          "away_team": "Nashville Predators",
-          "pick": "H",
-          "pick_label": "Calgary Flames",
-          "p_win": 0.5144,
-          "implied_odds": 1.94,
-          "signal": "baja",
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "model_spread": 0.1,
           "house_spread": null,
           "house_odds": null,
@@ -280,17 +70,17 @@
           "pts_away_allowed": null,
           "injuries_home": [],
           "injuries_away": [],
-          "note": "❌ Modelo 51%. Sin bajas importantes. O/U en 5.5 goles — Under es la jugada (juego defensivo). SKIP — sin edge claro (51%)."
+          "note": "❌ Modelo 52%. Sin bajas importantes. O/U en 5.5 goles — Under es la jugada (juego defensivo). SKIP — sin edge claro (52%)."
         },
         {
-          "home_team": "Minnesota Wild",
-          "away_team": "Edmonton Oilers",
+          "home_team": "Los Angeles Kings",
+          "away_team": "San Jose Sharks",
           "pick": "H",
-          "pick_label": "Minnesota Wild",
-          "p_win": 0.5144,
-          "implied_odds": 1.94,
+          "pick_label": "Los Angeles Kings",
+          "p_win": 0.5193,
+          "implied_odds": 1.93,
           "signal": "baja",
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "model_spread": 0.1,
           "house_spread": null,
           "house_odds": null,
@@ -306,33 +96,7 @@
           "pts_away_allowed": null,
           "injuries_home": [],
           "injuries_away": [],
-          "note": "❌ Modelo 51%. Sin bajas importantes. O/U en 6.5 goles — Over es la jugada (equipos ofensivos). SKIP — sin edge claro (51%)."
-        },
-        {
-          "home_team": "San Jose Sharks",
-          "away_team": "Seattle Kraken",
-          "pick": "H",
-          "pick_label": "San Jose Sharks",
-          "p_win": 0.5144,
-          "implied_odds": 1.94,
-          "signal": "baja",
-          "date": "2026-12-08",
-          "model_spread": 0.1,
-          "house_spread": null,
-          "house_odds": null,
-          "house_implied_pct": null,
-          "edge_pct": null,
-          "house_total": null,
-          "espn_ou": 6.5,
-          "ou_line": 6.5,
-          "ou_pick": "over",
-          "pts_home_scored": null,
-          "pts_home_allowed": null,
-          "pts_away_scored": null,
-          "pts_away_allowed": null,
-          "injuries_home": [],
-          "injuries_away": [],
-          "note": "❌ Modelo 51%. Sin bajas importantes. O/U en 6.5 goles — Over es la jugada (equipos ofensivos). SKIP — sin edge claro (51%)."
+          "note": "❌ Modelo 52%. Sin bajas importantes. O/U en 6.5 goles — Over es la jugada (equipos ofensivos). SKIP — sin edge claro (52%)."
         }
       ],
       "name": "NHL",
@@ -357,9 +121,9 @@
     "laliga": {
       "status": "ok",
       "metrics": {
-        "accuracy": 0.4194,
-        "logloss": 1.0463,
-        "brier": 0.2077
+        "accuracy": 0.4516,
+        "logloss": 1.035,
+        "brier": 0.2047
       },
       "picks": [],
       "name": "La Liga"
@@ -395,296 +159,165 @@
       "name": "Primeira Liga"
     },
     "ucl": {
-      "status": "error",
-      "reason": "Not enough finished games to train (92). Fetch more seasons or leagues.",
+      "status": "ok",
+      "metrics": {
+        "accuracy": 0.5,
+        "logloss": 1.1916,
+        "brier": 0.2361
+      },
       "picks": [],
       "name": "Champions League"
     }
   },
   "parlays": {
     "by_sport": {
-      "nba": {
-        "cuota_3": {
-          "legs": [
-            {
-              "sport": "nba",
-              "match": "Memphis Grizzlies vs San Antonio Spurs",
-              "pick": "Memphis Grizzlies",
-              "p_win": 0.7143,
-              "implied_odds": 1.4
-            },
-            {
-              "sport": "nba",
-              "match": "Atlanta Hawks vs Boston Celtics",
-              "pick": "Boston Celtics",
-              "p_win": 0.654,
-              "implied_odds": 1.53
-            }
-          ],
-          "total_odds": 2.14,
-          "combined_prob": 0.4672,
-          "n_legs": 2
-        },
-        "cuota_4": {
-          "legs": [
-            {
-              "sport": "nba",
-              "match": "Memphis Grizzlies vs San Antonio Spurs",
-              "pick": "Memphis Grizzlies",
-              "p_win": 0.7143,
-              "implied_odds": 1.4
-            },
-            {
-              "sport": "nba",
-              "match": "Atlanta Hawks vs Boston Celtics",
-              "pick": "Boston Celtics",
-              "p_win": 0.654,
-              "implied_odds": 1.53
-            }
-          ],
-          "total_odds": 2.14,
-          "combined_prob": 0.4672,
-          "n_legs": 2
-        },
-        "cuota_5": {
-          "legs": [
-            {
-              "sport": "nba",
-              "match": "Memphis Grizzlies vs San Antonio Spurs",
-              "pick": "Memphis Grizzlies",
-              "p_win": 0.7143,
-              "implied_odds": 1.4
-            },
-            {
-              "sport": "nba",
-              "match": "Atlanta Hawks vs Boston Celtics",
-              "pick": "Boston Celtics",
-              "p_win": 0.654,
-              "implied_odds": 1.53
-            }
-          ],
-          "total_odds": 2.14,
-          "combined_prob": 0.4672,
-          "n_legs": 2
-        },
-        "cuota_6": {
-          "legs": [
-            {
-              "sport": "nba",
-              "match": "Memphis Grizzlies vs San Antonio Spurs",
-              "pick": "Memphis Grizzlies",
-              "p_win": 0.7143,
-              "implied_odds": 1.4
-            },
-            {
-              "sport": "nba",
-              "match": "Atlanta Hawks vs Boston Celtics",
-              "pick": "Boston Celtics",
-              "p_win": 0.654,
-              "implied_odds": 1.53
-            }
-          ],
-          "total_odds": 2.14,
-          "combined_prob": 0.4672,
-          "n_legs": 2
-        },
-        "cuota_10": {
-          "legs": [
-            {
-              "sport": "nba",
-              "match": "Memphis Grizzlies vs San Antonio Spurs",
-              "pick": "Memphis Grizzlies",
-              "p_win": 0.7143,
-              "implied_odds": 1.4
-            },
-            {
-              "sport": "nba",
-              "match": "Atlanta Hawks vs Boston Celtics",
-              "pick": "Boston Celtics",
-              "p_win": 0.654,
-              "implied_odds": 1.53
-            }
-          ],
-          "total_odds": 2.14,
-          "combined_prob": 0.4672,
-          "n_legs": 2
-        },
-        "cuota_20": {
-          "legs": [
-            {
-              "sport": "nba",
-              "match": "Memphis Grizzlies vs San Antonio Spurs",
-              "pick": "Memphis Grizzlies",
-              "p_win": 0.7143,
-              "implied_odds": 1.4
-            },
-            {
-              "sport": "nba",
-              "match": "Atlanta Hawks vs Boston Celtics",
-              "pick": "Boston Celtics",
-              "p_win": 0.654,
-              "implied_odds": 1.53
-            }
-          ],
-          "total_odds": 2.14,
-          "combined_prob": 0.4672,
-          "n_legs": 2
-        }
-      },
       "nhl": {
         "cuota_3": {
           "legs": [
             {
               "sport": "nhl",
-              "match": "Montreal Canadiens vs Vegas Golden Knights",
-              "pick": "Montreal Canadiens",
-              "p_win": 0.5144,
-              "implied_odds": 1.94
+              "match": "New Jersey Devils vs Detroit Red Wings",
+              "pick": "New Jersey Devils",
+              "p_win": 0.5193,
+              "implied_odds": 1.93
             },
             {
               "sport": "nhl",
-              "match": "Ottawa Senators vs Anaheim Ducks",
-              "pick": "Ottawa Senators",
-              "p_win": 0.5144,
-              "implied_odds": 1.94
+              "match": "Dallas Stars vs Toronto Maple Leafs",
+              "pick": "Dallas Stars",
+              "p_win": 0.5193,
+              "implied_odds": 1.93
             }
           ],
-          "total_odds": 3.76,
-          "combined_prob": 0.2646,
+          "total_odds": 3.72,
+          "combined_prob": 0.2697,
           "n_legs": 2
         },
         "cuota_4": {
           "legs": [
             {
               "sport": "nhl",
-              "match": "Montreal Canadiens vs Vegas Golden Knights",
-              "pick": "Montreal Canadiens",
-              "p_win": 0.5144,
-              "implied_odds": 1.94
+              "match": "New Jersey Devils vs Detroit Red Wings",
+              "pick": "New Jersey Devils",
+              "p_win": 0.5193,
+              "implied_odds": 1.93
             },
             {
               "sport": "nhl",
-              "match": "Ottawa Senators vs Anaheim Ducks",
-              "pick": "Ottawa Senators",
-              "p_win": 0.5144,
-              "implied_odds": 1.94
+              "match": "Dallas Stars vs Toronto Maple Leafs",
+              "pick": "Dallas Stars",
+              "p_win": 0.5193,
+              "implied_odds": 1.93
             }
           ],
-          "total_odds": 3.76,
-          "combined_prob": 0.2646,
+          "total_odds": 3.72,
+          "combined_prob": 0.2697,
           "n_legs": 2
         },
         "cuota_5": {
           "legs": [
             {
               "sport": "nhl",
-              "match": "Montreal Canadiens vs Vegas Golden Knights",
-              "pick": "Montreal Canadiens",
-              "p_win": 0.5144,
-              "implied_odds": 1.94
+              "match": "New Jersey Devils vs Detroit Red Wings",
+              "pick": "New Jersey Devils",
+              "p_win": 0.5193,
+              "implied_odds": 1.93
             },
             {
               "sport": "nhl",
-              "match": "Ottawa Senators vs Anaheim Ducks",
-              "pick": "Ottawa Senators",
-              "p_win": 0.5144,
-              "implied_odds": 1.94
+              "match": "Dallas Stars vs Toronto Maple Leafs",
+              "pick": "Dallas Stars",
+              "p_win": 0.5193,
+              "implied_odds": 1.93
             }
           ],
-          "total_odds": 3.76,
-          "combined_prob": 0.2646,
+          "total_odds": 3.72,
+          "combined_prob": 0.2697,
           "n_legs": 2
         },
         "cuota_6": {
           "legs": [
             {
               "sport": "nhl",
-              "match": "Montreal Canadiens vs Vegas Golden Knights",
-              "pick": "Montreal Canadiens",
-              "p_win": 0.5144,
-              "implied_odds": 1.94
+              "match": "New Jersey Devils vs Detroit Red Wings",
+              "pick": "New Jersey Devils",
+              "p_win": 0.5193,
+              "implied_odds": 1.93
             },
             {
               "sport": "nhl",
-              "match": "Ottawa Senators vs Anaheim Ducks",
-              "pick": "Ottawa Senators",
-              "p_win": 0.5144,
-              "implied_odds": 1.94
+              "match": "Dallas Stars vs Toronto Maple Leafs",
+              "pick": "Dallas Stars",
+              "p_win": 0.5193,
+              "implied_odds": 1.93
             },
             {
               "sport": "nhl",
-              "match": "Florida Panthers vs Boston Bruins",
-              "pick": "Florida Panthers",
-              "p_win": 0.5144,
-              "implied_odds": 1.94
+              "match": "Los Angeles Kings vs San Jose Sharks",
+              "pick": "Los Angeles Kings",
+              "p_win": 0.5193,
+              "implied_odds": 1.93
             }
           ],
-          "total_odds": 7.3,
-          "combined_prob": 0.1361,
+          "total_odds": 7.19,
+          "combined_prob": 0.14,
           "n_legs": 3
         },
         "cuota_10": {
           "legs": [
             {
               "sport": "nhl",
-              "match": "Montreal Canadiens vs Vegas Golden Knights",
-              "pick": "Montreal Canadiens",
-              "p_win": 0.5144,
-              "implied_odds": 1.94
+              "match": "New Jersey Devils vs Detroit Red Wings",
+              "pick": "New Jersey Devils",
+              "p_win": 0.5193,
+              "implied_odds": 1.93
             },
             {
               "sport": "nhl",
-              "match": "Ottawa Senators vs Anaheim Ducks",
-              "pick": "Ottawa Senators",
-              "p_win": 0.5144,
-              "implied_odds": 1.94
+              "match": "Dallas Stars vs Toronto Maple Leafs",
+              "pick": "Dallas Stars",
+              "p_win": 0.5193,
+              "implied_odds": 1.93
             },
             {
               "sport": "nhl",
-              "match": "Florida Panthers vs Boston Bruins",
-              "pick": "Florida Panthers",
-              "p_win": 0.5144,
-              "implied_odds": 1.94
+              "match": "Los Angeles Kings vs San Jose Sharks",
+              "pick": "Los Angeles Kings",
+              "p_win": 0.5193,
+              "implied_odds": 1.93
             }
           ],
-          "total_odds": 7.3,
-          "combined_prob": 0.1361,
+          "total_odds": 7.19,
+          "combined_prob": 0.14,
           "n_legs": 3
         },
         "cuota_20": {
           "legs": [
             {
               "sport": "nhl",
-              "match": "Montreal Canadiens vs Vegas Golden Knights",
-              "pick": "Montreal Canadiens",
-              "p_win": 0.5144,
-              "implied_odds": 1.94
+              "match": "New Jersey Devils vs Detroit Red Wings",
+              "pick": "New Jersey Devils",
+              "p_win": 0.5193,
+              "implied_odds": 1.93
             },
             {
               "sport": "nhl",
-              "match": "Ottawa Senators vs Anaheim Ducks",
-              "pick": "Ottawa Senators",
-              "p_win": 0.5144,
-              "implied_odds": 1.94
+              "match": "Dallas Stars vs Toronto Maple Leafs",
+              "pick": "Dallas Stars",
+              "p_win": 0.5193,
+              "implied_odds": 1.93
             },
             {
               "sport": "nhl",
-              "match": "Florida Panthers vs Boston Bruins",
-              "pick": "Florida Panthers",
-              "p_win": 0.5144,
-              "implied_odds": 1.94
-            },
-            {
-              "sport": "nhl",
-              "match": "Carolina Hurricanes vs New York Rangers",
-              "pick": "Carolina Hurricanes",
-              "p_win": 0.5144,
-              "implied_odds": 1.94
+              "match": "Los Angeles Kings vs San Jose Sharks",
+              "pick": "Los Angeles Kings",
+              "p_win": 0.5193,
+              "implied_odds": 1.93
             }
           ],
-          "total_odds": 14.16,
-          "combined_prob": 0.07,
-          "n_legs": 4
+          "total_odds": 7.19,
+          "combined_prob": 0.14,
+          "n_legs": 3
         }
       }
     },
@@ -692,184 +325,149 @@
       "cuota_3": {
         "legs": [
           {
-            "sport": "nba",
-            "match": "Atlanta Hawks vs Boston Celtics",
-            "pick": "Boston Celtics",
-            "p_win": 0.654,
-            "implied_odds": 1.53
+            "sport": "nhl",
+            "match": "New Jersey Devils vs Detroit Red Wings",
+            "pick": "New Jersey Devils",
+            "p_win": 0.5193,
+            "implied_odds": 1.93
           },
           {
             "sport": "nhl",
-            "match": "Montreal Canadiens vs Vegas Golden Knights",
-            "pick": "Montreal Canadiens",
-            "p_win": 0.5144,
-            "implied_odds": 1.94
+            "match": "Dallas Stars vs Toronto Maple Leafs",
+            "pick": "Dallas Stars",
+            "p_win": 0.5193,
+            "implied_odds": 1.93
           }
         ],
-        "total_odds": 2.97,
-        "combined_prob": 0.3364,
+        "total_odds": 3.72,
+        "combined_prob": 0.2697,
         "n_legs": 2
       },
       "cuota_4": {
         "legs": [
           {
-            "sport": "nba",
-            "match": "Memphis Grizzlies vs San Antonio Spurs",
-            "pick": "Memphis Grizzlies",
-            "p_win": 0.7143,
-            "implied_odds": 1.4
-          },
-          {
-            "sport": "nba",
-            "match": "Atlanta Hawks vs Boston Celtics",
-            "pick": "Boston Celtics",
-            "p_win": 0.654,
-            "implied_odds": 1.53
+            "sport": "nhl",
+            "match": "New Jersey Devils vs Detroit Red Wings",
+            "pick": "New Jersey Devils",
+            "p_win": 0.5193,
+            "implied_odds": 1.93
           },
           {
             "sport": "nhl",
-            "match": "Montreal Canadiens vs Vegas Golden Knights",
-            "pick": "Montreal Canadiens",
-            "p_win": 0.5144,
-            "implied_odds": 1.94
+            "match": "Dallas Stars vs Toronto Maple Leafs",
+            "pick": "Dallas Stars",
+            "p_win": 0.5193,
+            "implied_odds": 1.93
           }
         ],
-        "total_odds": 4.16,
-        "combined_prob": 0.2403,
-        "n_legs": 3
+        "total_odds": 3.72,
+        "combined_prob": 0.2697,
+        "n_legs": 2
       },
       "cuota_5": {
         "legs": [
           {
-            "sport": "nba",
-            "match": "Memphis Grizzlies vs San Antonio Spurs",
-            "pick": "Memphis Grizzlies",
-            "p_win": 0.7143,
-            "implied_odds": 1.4
+            "sport": "nhl",
+            "match": "New Jersey Devils vs Detroit Red Wings",
+            "pick": "New Jersey Devils",
+            "p_win": 0.5193,
+            "implied_odds": 1.93
           },
           {
             "sport": "nhl",
-            "match": "Montreal Canadiens vs Vegas Golden Knights",
-            "pick": "Montreal Canadiens",
-            "p_win": 0.5144,
-            "implied_odds": 1.94
-          },
-          {
-            "sport": "nhl",
-            "match": "Ottawa Senators vs Anaheim Ducks",
-            "pick": "Ottawa Senators",
-            "p_win": 0.5144,
-            "implied_odds": 1.94
+            "match": "Dallas Stars vs Toronto Maple Leafs",
+            "pick": "Dallas Stars",
+            "p_win": 0.5193,
+            "implied_odds": 1.93
           }
         ],
-        "total_odds": 5.27,
-        "combined_prob": 0.189,
-        "n_legs": 3
+        "total_odds": 3.72,
+        "combined_prob": 0.2697,
+        "n_legs": 2
       },
       "cuota_6": {
         "legs": [
           {
-            "sport": "nba",
-            "match": "Atlanta Hawks vs Boston Celtics",
-            "pick": "Boston Celtics",
-            "p_win": 0.654,
-            "implied_odds": 1.53
+            "sport": "nhl",
+            "match": "New Jersey Devils vs Detroit Red Wings",
+            "pick": "New Jersey Devils",
+            "p_win": 0.5193,
+            "implied_odds": 1.93
           },
           {
             "sport": "nhl",
-            "match": "Montreal Canadiens vs Vegas Golden Knights",
-            "pick": "Montreal Canadiens",
-            "p_win": 0.5144,
-            "implied_odds": 1.94
+            "match": "Dallas Stars vs Toronto Maple Leafs",
+            "pick": "Dallas Stars",
+            "p_win": 0.5193,
+            "implied_odds": 1.93
           },
           {
             "sport": "nhl",
-            "match": "Ottawa Senators vs Anaheim Ducks",
-            "pick": "Ottawa Senators",
-            "p_win": 0.5144,
-            "implied_odds": 1.94
+            "match": "Los Angeles Kings vs San Jose Sharks",
+            "pick": "Los Angeles Kings",
+            "p_win": 0.5193,
+            "implied_odds": 1.93
           }
         ],
-        "total_odds": 5.76,
-        "combined_prob": 0.1731,
+        "total_odds": 7.19,
+        "combined_prob": 0.14,
         "n_legs": 3
       },
       "cuota_10": {
         "legs": [
           {
-            "sport": "nba",
-            "match": "Memphis Grizzlies vs San Antonio Spurs",
-            "pick": "Memphis Grizzlies",
-            "p_win": 0.7143,
-            "implied_odds": 1.4
+            "sport": "nhl",
+            "match": "New Jersey Devils vs Detroit Red Wings",
+            "pick": "New Jersey Devils",
+            "p_win": 0.5193,
+            "implied_odds": 1.93
           },
           {
             "sport": "nhl",
-            "match": "Montreal Canadiens vs Vegas Golden Knights",
-            "pick": "Montreal Canadiens",
-            "p_win": 0.5144,
-            "implied_odds": 1.94
+            "match": "Dallas Stars vs Toronto Maple Leafs",
+            "pick": "Dallas Stars",
+            "p_win": 0.5193,
+            "implied_odds": 1.93
           },
           {
             "sport": "nhl",
-            "match": "Ottawa Senators vs Anaheim Ducks",
-            "pick": "Ottawa Senators",
-            "p_win": 0.5144,
-            "implied_odds": 1.94
-          },
-          {
-            "sport": "nhl",
-            "match": "Florida Panthers vs Boston Bruins",
-            "pick": "Florida Panthers",
-            "p_win": 0.5144,
-            "implied_odds": 1.94
+            "match": "Los Angeles Kings vs San Jose Sharks",
+            "pick": "Los Angeles Kings",
+            "p_win": 0.5193,
+            "implied_odds": 1.93
           }
         ],
-        "total_odds": 10.22,
-        "combined_prob": 0.0972,
-        "n_legs": 4
+        "total_odds": 7.19,
+        "combined_prob": 0.14,
+        "n_legs": 3
       },
       "cuota_20": {
         "legs": [
           {
-            "sport": "nba",
-            "match": "Memphis Grizzlies vs San Antonio Spurs",
-            "pick": "Memphis Grizzlies",
-            "p_win": 0.7143,
-            "implied_odds": 1.4
+            "sport": "nhl",
+            "match": "New Jersey Devils vs Detroit Red Wings",
+            "pick": "New Jersey Devils",
+            "p_win": 0.5193,
+            "implied_odds": 1.93
           },
           {
             "sport": "nhl",
-            "match": "Montreal Canadiens vs Vegas Golden Knights",
-            "pick": "Montreal Canadiens",
-            "p_win": 0.5144,
-            "implied_odds": 1.94
+            "match": "Dallas Stars vs Toronto Maple Leafs",
+            "pick": "Dallas Stars",
+            "p_win": 0.5193,
+            "implied_odds": 1.93
           },
           {
             "sport": "nhl",
-            "match": "Ottawa Senators vs Anaheim Ducks",
-            "pick": "Ottawa Senators",
-            "p_win": 0.5144,
-            "implied_odds": 1.94
-          },
-          {
-            "sport": "nhl",
-            "match": "Florida Panthers vs Boston Bruins",
-            "pick": "Florida Panthers",
-            "p_win": 0.5144,
-            "implied_odds": 1.94
-          },
-          {
-            "sport": "nhl",
-            "match": "Carolina Hurricanes vs New York Rangers",
-            "pick": "Carolina Hurricanes",
-            "p_win": 0.5144,
-            "implied_odds": 1.94
+            "match": "Los Angeles Kings vs San Jose Sharks",
+            "pick": "Los Angeles Kings",
+            "p_win": 0.5193,
+            "implied_odds": 1.93
           }
         ],
-        "total_odds": 19.83,
-        "combined_prob": 0.05,
-        "n_legs": 5
+        "total_odds": 7.19,
+        "combined_prob": 0.14,
+        "n_legs": 3
       }
     }
   }
