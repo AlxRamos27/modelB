@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T23:30:43Z",
-  "date": "2026-12-13",
+  "generated_at": "2026-12-15T04:33:12Z",
+  "date": "2026-12-15",
   "sports": {
     "nba": {
       "status": "ok",
@@ -9,126 +9,18 @@
         "logloss": 0.7165,
         "brier": 0.2547
       },
-      "picks": [
-        {
-          "home_team": "San Antonio Spurs",
-          "away_team": "LA Clippers",
-          "pick": "H",
-          "pick_label": "San Antonio Spurs",
-          "p_win": 0.6837,
-          "implied_odds": 1.46,
-          "signal": "media",
-          "date": "2026-12-13",
-          "model_spread": 11.3,
-          "house_spread": null,
-          "house_odds": null,
-          "house_implied_pct": null,
-          "edge_pct": null,
-          "house_total": null,
-          "espn_ou": 219.5,
-          "ou_line": 219.5,
-          "ou_pick": "under",
-          "pts_home_scored": 116.2,
-          "pts_home_allowed": 111.0,
-          "pts_away_scored": 107.8,
-          "pts_away_allowed": 121.0,
-          "injuries_home": [],
-          "injuries_away": [],
-          "note": "⚠️ Modelo 68%. Spurs 4-2 vs Clippers 1-5. Sin bajas importantes. O/U en 219.5 pts — Under es la jugada (ritmo lento). ML Spurs con cautela (modelo 68%)."
-        },
-        {
-          "home_team": "Sacramento Kings",
-          "away_team": "New Orleans Pelicans",
-          "pick": "A",
-          "pick_label": "New Orleans Pelicans",
-          "p_win": 0.6528,
-          "implied_odds": 1.53,
-          "signal": "media",
-          "date": "2026-12-13",
-          "model_spread": 9.2,
-          "house_spread": null,
-          "house_odds": null,
-          "house_implied_pct": null,
-          "edge_pct": null,
-          "house_total": null,
-          "espn_ou": 230.5,
-          "ou_line": 230.5,
-          "ou_pick": "over",
-          "pts_home_scored": null,
-          "pts_home_allowed": null,
-          "pts_away_scored": 129.7,
-          "pts_away_allowed": 131.7,
-          "injuries_home": [],
-          "injuries_away": [],
-          "note": "⚠️ Modelo 65%. Kings 1-6 vs Pelicans 3-4. Sin bajas importantes. O/U en 230.5 pts — Over es la jugada (ritmo alto). ML Pelicans con cautela (modelo 65%)."
-        }
-      ],
-      "name": "NBA",
-      "analysis": ""
+      "picks": [],
+      "name": "NBA"
     },
     "nhl": {
       "status": "ok",
       "metrics": {
-        "accuracy": 0.5192,
-        "logloss": 0.6924,
-        "brier": 0.2496
+        "accuracy": 0.5143,
+        "logloss": 0.6928,
+        "brier": 0.2498
       },
-      "picks": [
-        {
-          "home_team": "Toronto Maple Leafs",
-          "away_team": "Anaheim Ducks",
-          "pick": "H",
-          "pick_label": "Toronto Maple Leafs",
-          "p_win": 0.5181,
-          "implied_odds": 1.93,
-          "signal": "baja",
-          "date": "2026-12-13",
-          "model_spread": 0.1,
-          "house_spread": null,
-          "house_odds": null,
-          "house_implied_pct": null,
-          "edge_pct": null,
-          "house_total": null,
-          "espn_ou": 6.5,
-          "ou_line": 6.5,
-          "ou_pick": "over",
-          "pts_home_scored": null,
-          "pts_home_allowed": null,
-          "pts_away_scored": null,
-          "pts_away_allowed": null,
-          "injuries_home": [],
-          "injuries_away": [],
-          "note": "❌ Modelo 52%. Sin bajas importantes. O/U en 6.5 goles — Over es la jugada (equipos ofensivos). SKIP — sin edge claro (52%)."
-        },
-        {
-          "home_team": "St. Louis Blues",
-          "away_team": "Tampa Bay Lightning",
-          "pick": "H",
-          "pick_label": "St. Louis Blues",
-          "p_win": 0.5181,
-          "implied_odds": 1.93,
-          "signal": "baja",
-          "date": "2026-12-13",
-          "model_spread": 0.1,
-          "house_spread": null,
-          "house_odds": null,
-          "house_implied_pct": null,
-          "edge_pct": null,
-          "house_total": null,
-          "espn_ou": 6.5,
-          "ou_line": 6.5,
-          "ou_pick": "over",
-          "pts_home_scored": null,
-          "pts_home_allowed": null,
-          "pts_away_scored": null,
-          "pts_away_allowed": null,
-          "injuries_home": [],
-          "injuries_away": [],
-          "note": "❌ Modelo 52%. Sin bajas importantes. O/U en 6.5 goles — Over es la jugada (equipos ofensivos). SKIP — sin edge claro (52%)."
-        }
-      ],
-      "name": "NHL",
-      "analysis": ""
+      "picks": [],
+      "name": "NHL"
     },
     "mlb": {
       "status": "skipped",
@@ -139,19 +31,47 @@
     "epl": {
       "status": "ok",
       "metrics": {
-        "accuracy": 0.3448,
-        "logloss": 1.1551,
-        "brier": 0.2307
+        "accuracy": 0.3333,
+        "logloss": 1.2363,
+        "brier": 0.2495
       },
-      "picks": [],
-      "name": "Premier League"
+      "picks": [
+        {
+          "home_team": "Hull City AFC",
+          "away_team": "Tottenham Hotspur FC",
+          "pick": "H",
+          "pick_label": "Hull City AFC",
+          "p_win": 0.4331,
+          "implied_odds": 2.31,
+          "signal": "baja",
+          "date": "2026-12-14",
+          "model_spread": null,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": null,
+          "ou_line": null,
+          "ou_pick": null,
+          "pts_home_scored": null,
+          "pts_home_allowed": null,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "❌ Modelo 43%. Sin bajas importantes. SKIP — sin edge claro (43%)."
+        }
+      ],
+      "name": "Premier League",
+      "analysis": ""
     },
     "laliga": {
       "status": "ok",
       "metrics": {
-        "accuracy": 0.5152,
-        "logloss": 1.0242,
-        "brier": 0.204
+        "accuracy": 0.4848,
+        "logloss": 1.0725,
+        "brier": 0.2142
       },
       "picks": [],
       "name": "La Liga"
@@ -183,8 +103,36 @@
         "logloss": 0.9949,
         "brier": 0.1979
       },
-      "picks": [],
-      "name": "Primeira Liga"
+      "picks": [
+        {
+          "home_team": "Sport Lisboa e Benfica",
+          "away_team": "Sporting Clube de Braga",
+          "pick": "H",
+          "pick_label": "Sport Lisboa e Benfica",
+          "p_win": 0.6894,
+          "implied_odds": 1.45,
+          "signal": "media",
+          "date": "2026-12-14",
+          "model_spread": null,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": null,
+          "ou_line": null,
+          "ou_pick": null,
+          "pts_home_scored": null,
+          "pts_home_allowed": null,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "⚠️ Modelo 69%. Sin bajas importantes. ML Benfica con cautela (modelo 69%)."
+        }
+      ],
+      "name": "Primeira Liga",
+      "analysis": ""
     },
     "ucl": {
       "status": "ok",
@@ -199,259 +147,131 @@
   },
   "parlays": {
     "by_sport": {
-      "nba": {
+      "soccer": {
         "cuota_3": {
           "legs": [
             {
-              "sport": "nba",
-              "match": "San Antonio Spurs vs LA Clippers",
-              "pick": "San Antonio Spurs",
-              "p_win": 0.6837,
-              "implied_odds": 1.46
+              "sport": "primeira",
+              "match": "Sport Lisboa e Benfica vs Sporting Clube de Braga",
+              "pick": "Sport Lisboa e Benfica",
+              "p_win": 0.6894,
+              "implied_odds": 1.45
             },
             {
-              "sport": "nba",
-              "match": "Sacramento Kings vs New Orleans Pelicans",
-              "pick": "New Orleans Pelicans",
-              "p_win": 0.6528,
-              "implied_odds": 1.53
+              "sport": "epl",
+              "match": "Hull City AFC vs Tottenham Hotspur FC",
+              "pick": "Hull City AFC",
+              "p_win": 0.4331,
+              "implied_odds": 2.31
             }
           ],
-          "total_odds": 2.23,
-          "combined_prob": 0.4463,
+          "total_odds": 3.35,
+          "combined_prob": 0.2986,
           "n_legs": 2
         },
         "cuota_4": {
           "legs": [
             {
-              "sport": "nba",
-              "match": "San Antonio Spurs vs LA Clippers",
-              "pick": "San Antonio Spurs",
-              "p_win": 0.6837,
-              "implied_odds": 1.46
+              "sport": "primeira",
+              "match": "Sport Lisboa e Benfica vs Sporting Clube de Braga",
+              "pick": "Sport Lisboa e Benfica",
+              "p_win": 0.6894,
+              "implied_odds": 1.45
             },
             {
-              "sport": "nba",
-              "match": "Sacramento Kings vs New Orleans Pelicans",
-              "pick": "New Orleans Pelicans",
-              "p_win": 0.6528,
-              "implied_odds": 1.53
+              "sport": "epl",
+              "match": "Hull City AFC vs Tottenham Hotspur FC",
+              "pick": "Hull City AFC",
+              "p_win": 0.4331,
+              "implied_odds": 2.31
             }
           ],
-          "total_odds": 2.23,
-          "combined_prob": 0.4463,
+          "total_odds": 3.35,
+          "combined_prob": 0.2986,
           "n_legs": 2
         },
         "cuota_5": {
           "legs": [
             {
-              "sport": "nba",
-              "match": "San Antonio Spurs vs LA Clippers",
-              "pick": "San Antonio Spurs",
-              "p_win": 0.6837,
-              "implied_odds": 1.46
+              "sport": "primeira",
+              "match": "Sport Lisboa e Benfica vs Sporting Clube de Braga",
+              "pick": "Sport Lisboa e Benfica",
+              "p_win": 0.6894,
+              "implied_odds": 1.45
             },
             {
-              "sport": "nba",
-              "match": "Sacramento Kings vs New Orleans Pelicans",
-              "pick": "New Orleans Pelicans",
-              "p_win": 0.6528,
-              "implied_odds": 1.53
+              "sport": "epl",
+              "match": "Hull City AFC vs Tottenham Hotspur FC",
+              "pick": "Hull City AFC",
+              "p_win": 0.4331,
+              "implied_odds": 2.31
             }
           ],
-          "total_odds": 2.23,
-          "combined_prob": 0.4463,
+          "total_odds": 3.35,
+          "combined_prob": 0.2986,
           "n_legs": 2
         },
         "cuota_6": {
           "legs": [
             {
-              "sport": "nba",
-              "match": "San Antonio Spurs vs LA Clippers",
-              "pick": "San Antonio Spurs",
-              "p_win": 0.6837,
-              "implied_odds": 1.46
+              "sport": "primeira",
+              "match": "Sport Lisboa e Benfica vs Sporting Clube de Braga",
+              "pick": "Sport Lisboa e Benfica",
+              "p_win": 0.6894,
+              "implied_odds": 1.45
             },
             {
-              "sport": "nba",
-              "match": "Sacramento Kings vs New Orleans Pelicans",
-              "pick": "New Orleans Pelicans",
-              "p_win": 0.6528,
-              "implied_odds": 1.53
+              "sport": "epl",
+              "match": "Hull City AFC vs Tottenham Hotspur FC",
+              "pick": "Hull City AFC",
+              "p_win": 0.4331,
+              "implied_odds": 2.31
             }
           ],
-          "total_odds": 2.23,
-          "combined_prob": 0.4463,
+          "total_odds": 3.35,
+          "combined_prob": 0.2986,
           "n_legs": 2
         },
         "cuota_10": {
           "legs": [
             {
-              "sport": "nba",
-              "match": "San Antonio Spurs vs LA Clippers",
-              "pick": "San Antonio Spurs",
-              "p_win": 0.6837,
-              "implied_odds": 1.46
+              "sport": "primeira",
+              "match": "Sport Lisboa e Benfica vs Sporting Clube de Braga",
+              "pick": "Sport Lisboa e Benfica",
+              "p_win": 0.6894,
+              "implied_odds": 1.45
             },
             {
-              "sport": "nba",
-              "match": "Sacramento Kings vs New Orleans Pelicans",
-              "pick": "New Orleans Pelicans",
-              "p_win": 0.6528,
-              "implied_odds": 1.53
+              "sport": "epl",
+              "match": "Hull City AFC vs Tottenham Hotspur FC",
+              "pick": "Hull City AFC",
+              "p_win": 0.4331,
+              "implied_odds": 2.31
             }
           ],
-          "total_odds": 2.23,
-          "combined_prob": 0.4463,
+          "total_odds": 3.35,
+          "combined_prob": 0.2986,
           "n_legs": 2
         },
         "cuota_20": {
           "legs": [
             {
-              "sport": "nba",
-              "match": "San Antonio Spurs vs LA Clippers",
-              "pick": "San Antonio Spurs",
-              "p_win": 0.6837,
-              "implied_odds": 1.46
+              "sport": "primeira",
+              "match": "Sport Lisboa e Benfica vs Sporting Clube de Braga",
+              "pick": "Sport Lisboa e Benfica",
+              "p_win": 0.6894,
+              "implied_odds": 1.45
             },
             {
-              "sport": "nba",
-              "match": "Sacramento Kings vs New Orleans Pelicans",
-              "pick": "New Orleans Pelicans",
-              "p_win": 0.6528,
-              "implied_odds": 1.53
+              "sport": "epl",
+              "match": "Hull City AFC vs Tottenham Hotspur FC",
+              "pick": "Hull City AFC",
+              "p_win": 0.4331,
+              "implied_odds": 2.31
             }
           ],
-          "total_odds": 2.23,
-          "combined_prob": 0.4463,
-          "n_legs": 2
-        }
-      },
-      "nhl": {
-        "cuota_3": {
-          "legs": [
-            {
-              "sport": "nhl",
-              "match": "Toronto Maple Leafs vs Anaheim Ducks",
-              "pick": "Toronto Maple Leafs",
-              "p_win": 0.5181,
-              "implied_odds": 1.93
-            },
-            {
-              "sport": "nhl",
-              "match": "St. Louis Blues vs Tampa Bay Lightning",
-              "pick": "St. Louis Blues",
-              "p_win": 0.5181,
-              "implied_odds": 1.93
-            }
-          ],
-          "total_odds": 3.72,
-          "combined_prob": 0.2684,
-          "n_legs": 2
-        },
-        "cuota_4": {
-          "legs": [
-            {
-              "sport": "nhl",
-              "match": "Toronto Maple Leafs vs Anaheim Ducks",
-              "pick": "Toronto Maple Leafs",
-              "p_win": 0.5181,
-              "implied_odds": 1.93
-            },
-            {
-              "sport": "nhl",
-              "match": "St. Louis Blues vs Tampa Bay Lightning",
-              "pick": "St. Louis Blues",
-              "p_win": 0.5181,
-              "implied_odds": 1.93
-            }
-          ],
-          "total_odds": 3.72,
-          "combined_prob": 0.2684,
-          "n_legs": 2
-        },
-        "cuota_5": {
-          "legs": [
-            {
-              "sport": "nhl",
-              "match": "Toronto Maple Leafs vs Anaheim Ducks",
-              "pick": "Toronto Maple Leafs",
-              "p_win": 0.5181,
-              "implied_odds": 1.93
-            },
-            {
-              "sport": "nhl",
-              "match": "St. Louis Blues vs Tampa Bay Lightning",
-              "pick": "St. Louis Blues",
-              "p_win": 0.5181,
-              "implied_odds": 1.93
-            }
-          ],
-          "total_odds": 3.72,
-          "combined_prob": 0.2684,
-          "n_legs": 2
-        },
-        "cuota_6": {
-          "legs": [
-            {
-              "sport": "nhl",
-              "match": "Toronto Maple Leafs vs Anaheim Ducks",
-              "pick": "Toronto Maple Leafs",
-              "p_win": 0.5181,
-              "implied_odds": 1.93
-            },
-            {
-              "sport": "nhl",
-              "match": "St. Louis Blues vs Tampa Bay Lightning",
-              "pick": "St. Louis Blues",
-              "p_win": 0.5181,
-              "implied_odds": 1.93
-            }
-          ],
-          "total_odds": 3.72,
-          "combined_prob": 0.2684,
-          "n_legs": 2
-        },
-        "cuota_10": {
-          "legs": [
-            {
-              "sport": "nhl",
-              "match": "Toronto Maple Leafs vs Anaheim Ducks",
-              "pick": "Toronto Maple Leafs",
-              "p_win": 0.5181,
-              "implied_odds": 1.93
-            },
-            {
-              "sport": "nhl",
-              "match": "St. Louis Blues vs Tampa Bay Lightning",
-              "pick": "St. Louis Blues",
-              "p_win": 0.5181,
-              "implied_odds": 1.93
-            }
-          ],
-          "total_odds": 3.72,
-          "combined_prob": 0.2684,
-          "n_legs": 2
-        },
-        "cuota_20": {
-          "legs": [
-            {
-              "sport": "nhl",
-              "match": "Toronto Maple Leafs vs Anaheim Ducks",
-              "pick": "Toronto Maple Leafs",
-              "p_win": 0.5181,
-              "implied_odds": 1.93
-            },
-            {
-              "sport": "nhl",
-              "match": "St. Louis Blues vs Tampa Bay Lightning",
-              "pick": "St. Louis Blues",
-              "p_win": 0.5181,
-              "implied_odds": 1.93
-            }
-          ],
-          "total_odds": 3.72,
-          "combined_prob": 0.2684,
+          "total_odds": 3.35,
+          "combined_prob": 0.2986,
           "n_legs": 2
         }
       }
@@ -460,170 +280,128 @@
       "cuota_3": {
         "legs": [
           {
-            "sport": "nba",
-            "match": "Sacramento Kings vs New Orleans Pelicans",
-            "pick": "New Orleans Pelicans",
-            "p_win": 0.6528,
-            "implied_odds": 1.53
+            "sport": "primeira",
+            "match": "Sport Lisboa e Benfica vs Sporting Clube de Braga",
+            "pick": "Sport Lisboa e Benfica",
+            "p_win": 0.6894,
+            "implied_odds": 1.45
           },
           {
-            "sport": "nhl",
-            "match": "Toronto Maple Leafs vs Anaheim Ducks",
-            "pick": "Toronto Maple Leafs",
-            "p_win": 0.5181,
-            "implied_odds": 1.93
+            "sport": "epl",
+            "match": "Hull City AFC vs Tottenham Hotspur FC",
+            "pick": "Hull City AFC",
+            "p_win": 0.4331,
+            "implied_odds": 2.31
           }
         ],
-        "total_odds": 2.95,
-        "combined_prob": 0.3382,
+        "total_odds": 3.35,
+        "combined_prob": 0.2986,
         "n_legs": 2
       },
       "cuota_4": {
         "legs": [
           {
-            "sport": "nhl",
-            "match": "Toronto Maple Leafs vs Anaheim Ducks",
-            "pick": "Toronto Maple Leafs",
-            "p_win": 0.5181,
-            "implied_odds": 1.93
+            "sport": "primeira",
+            "match": "Sport Lisboa e Benfica vs Sporting Clube de Braga",
+            "pick": "Sport Lisboa e Benfica",
+            "p_win": 0.6894,
+            "implied_odds": 1.45
           },
           {
-            "sport": "nhl",
-            "match": "St. Louis Blues vs Tampa Bay Lightning",
-            "pick": "St. Louis Blues",
-            "p_win": 0.5181,
-            "implied_odds": 1.93
+            "sport": "epl",
+            "match": "Hull City AFC vs Tottenham Hotspur FC",
+            "pick": "Hull City AFC",
+            "p_win": 0.4331,
+            "implied_odds": 2.31
           }
         ],
-        "total_odds": 3.72,
-        "combined_prob": 0.2684,
+        "total_odds": 3.35,
+        "combined_prob": 0.2986,
         "n_legs": 2
       },
       "cuota_5": {
         "legs": [
           {
-            "sport": "nba",
-            "match": "San Antonio Spurs vs LA Clippers",
-            "pick": "San Antonio Spurs",
-            "p_win": 0.6837,
-            "implied_odds": 1.46
+            "sport": "primeira",
+            "match": "Sport Lisboa e Benfica vs Sporting Clube de Braga",
+            "pick": "Sport Lisboa e Benfica",
+            "p_win": 0.6894,
+            "implied_odds": 1.45
           },
           {
-            "sport": "nhl",
-            "match": "Toronto Maple Leafs vs Anaheim Ducks",
-            "pick": "Toronto Maple Leafs",
-            "p_win": 0.5181,
-            "implied_odds": 1.93
-          },
-          {
-            "sport": "nhl",
-            "match": "St. Louis Blues vs Tampa Bay Lightning",
-            "pick": "St. Louis Blues",
-            "p_win": 0.5181,
-            "implied_odds": 1.93
+            "sport": "epl",
+            "match": "Hull City AFC vs Tottenham Hotspur FC",
+            "pick": "Hull City AFC",
+            "p_win": 0.4331,
+            "implied_odds": 2.31
           }
         ],
-        "total_odds": 5.44,
-        "combined_prob": 0.1835,
-        "n_legs": 3
+        "total_odds": 3.35,
+        "combined_prob": 0.2986,
+        "n_legs": 2
       },
       "cuota_6": {
         "legs": [
           {
-            "sport": "nba",
-            "match": "Sacramento Kings vs New Orleans Pelicans",
-            "pick": "New Orleans Pelicans",
-            "p_win": 0.6528,
-            "implied_odds": 1.53
+            "sport": "primeira",
+            "match": "Sport Lisboa e Benfica vs Sporting Clube de Braga",
+            "pick": "Sport Lisboa e Benfica",
+            "p_win": 0.6894,
+            "implied_odds": 1.45
           },
           {
-            "sport": "nhl",
-            "match": "Toronto Maple Leafs vs Anaheim Ducks",
-            "pick": "Toronto Maple Leafs",
-            "p_win": 0.5181,
-            "implied_odds": 1.93
-          },
-          {
-            "sport": "nhl",
-            "match": "St. Louis Blues vs Tampa Bay Lightning",
-            "pick": "St. Louis Blues",
-            "p_win": 0.5181,
-            "implied_odds": 1.93
+            "sport": "epl",
+            "match": "Hull City AFC vs Tottenham Hotspur FC",
+            "pick": "Hull City AFC",
+            "p_win": 0.4331,
+            "implied_odds": 2.31
           }
         ],
-        "total_odds": 5.7,
-        "combined_prob": 0.1752,
-        "n_legs": 3
+        "total_odds": 3.35,
+        "combined_prob": 0.2986,
+        "n_legs": 2
       },
       "cuota_10": {
         "legs": [
           {
-            "sport": "nba",
-            "match": "San Antonio Spurs vs LA Clippers",
-            "pick": "San Antonio Spurs",
-            "p_win": 0.6837,
-            "implied_odds": 1.46
+            "sport": "primeira",
+            "match": "Sport Lisboa e Benfica vs Sporting Clube de Braga",
+            "pick": "Sport Lisboa e Benfica",
+            "p_win": 0.6894,
+            "implied_odds": 1.45
           },
           {
-            "sport": "nba",
-            "match": "Sacramento Kings vs New Orleans Pelicans",
-            "pick": "New Orleans Pelicans",
-            "p_win": 0.6528,
-            "implied_odds": 1.53
-          },
-          {
-            "sport": "nhl",
-            "match": "Toronto Maple Leafs vs Anaheim Ducks",
-            "pick": "Toronto Maple Leafs",
-            "p_win": 0.5181,
-            "implied_odds": 1.93
-          },
-          {
-            "sport": "nhl",
-            "match": "St. Louis Blues vs Tampa Bay Lightning",
-            "pick": "St. Louis Blues",
-            "p_win": 0.5181,
-            "implied_odds": 1.93
+            "sport": "epl",
+            "match": "Hull City AFC vs Tottenham Hotspur FC",
+            "pick": "Hull City AFC",
+            "p_win": 0.4331,
+            "implied_odds": 2.31
           }
         ],
-        "total_odds": 8.32,
-        "combined_prob": 0.1198,
-        "n_legs": 4
+        "total_odds": 3.35,
+        "combined_prob": 0.2986,
+        "n_legs": 2
       },
       "cuota_20": {
         "legs": [
           {
-            "sport": "nba",
-            "match": "San Antonio Spurs vs LA Clippers",
-            "pick": "San Antonio Spurs",
-            "p_win": 0.6837,
-            "implied_odds": 1.46
+            "sport": "primeira",
+            "match": "Sport Lisboa e Benfica vs Sporting Clube de Braga",
+            "pick": "Sport Lisboa e Benfica",
+            "p_win": 0.6894,
+            "implied_odds": 1.45
           },
           {
-            "sport": "nba",
-            "match": "Sacramento Kings vs New Orleans Pelicans",
-            "pick": "New Orleans Pelicans",
-            "p_win": 0.6528,
-            "implied_odds": 1.53
-          },
-          {
-            "sport": "nhl",
-            "match": "Toronto Maple Leafs vs Anaheim Ducks",
-            "pick": "Toronto Maple Leafs",
-            "p_win": 0.5181,
-            "implied_odds": 1.93
-          },
-          {
-            "sport": "nhl",
-            "match": "St. Louis Blues vs Tampa Bay Lightning",
-            "pick": "St. Louis Blues",
-            "p_win": 0.5181,
-            "implied_odds": 1.93
+            "sport": "epl",
+            "match": "Hull City AFC vs Tottenham Hotspur FC",
+            "pick": "Hull City AFC",
+            "p_win": 0.4331,
+            "implied_odds": 2.31
           }
         ],
-        "total_odds": 8.32,
-        "combined_prob": 0.1198,
-        "n_legs": 4
+        "total_odds": 3.35,
+        "combined_prob": 0.2986,
+        "n_legs": 2
       }
     }
   }
