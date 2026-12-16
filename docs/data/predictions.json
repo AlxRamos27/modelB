@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T04:33:12Z",
-  "date": "2026-12-15",
+  "generated_at": "2026-12-16T03:30:20Z",
+  "date": "2026-12-16",
   "sports": {
     "nba": {
       "status": "ok",
@@ -9,18 +9,74 @@
         "logloss": 0.7165,
         "brier": 0.2547
       },
-      "picks": [],
-      "name": "NBA"
+      "picks": [
+        {
+          "home_team": "Portland Trail Blazers",
+          "away_team": "Denver Nuggets",
+          "pick": "H",
+          "pick_label": "Portland Trail Blazers",
+          "p_win": 0.7173,
+          "implied_odds": 1.39,
+          "signal": "alta",
+          "date": "2026-12-15",
+          "model_spread": 13.6,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": 234.5,
+          "ou_line": 234.5,
+          "ou_pick": "over",
+          "pts_home_scored": null,
+          "pts_home_allowed": null,
+          "pts_away_scored": 105.0,
+          "pts_away_allowed": 102.3,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "✅ Modelo 72%. Blazers 4-1 vs Nuggets 3-2. Sin bajas importantes. O/U en 234.5 pts — Over es la jugada (ritmo alto). ML Blazers es la jugada segura (modelo 72%)."
+        }
+      ],
+      "name": "NBA",
+      "analysis": ""
     },
     "nhl": {
       "status": "ok",
       "metrics": {
-        "accuracy": 0.5143,
-        "logloss": 0.6928,
-        "brier": 0.2498
+        "accuracy": 0.5234,
+        "logloss": 0.6921,
+        "brier": 0.2495
       },
-      "picks": [],
-      "name": "NHL"
+      "picks": [
+        {
+          "home_team": "Dallas Stars",
+          "away_team": "Washington Capitals",
+          "pick": "H",
+          "pick_label": "Dallas Stars",
+          "p_win": 0.5188,
+          "implied_odds": 1.93,
+          "signal": "baja",
+          "date": "2026-12-15",
+          "model_spread": 0.1,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": null,
+          "ou_line": 5.5,
+          "ou_pick": "under",
+          "pts_home_scored": null,
+          "pts_home_allowed": null,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "❌ Modelo 52%. Sin bajas importantes. O/U en 5.5 goles — Under es la jugada (juego defensivo). SKIP — sin edge claro (52%)."
+        }
+      ],
+      "name": "NHL",
+      "analysis": ""
     },
     "mlb": {
       "status": "skipped",
@@ -31,40 +87,12 @@
     "epl": {
       "status": "ok",
       "metrics": {
-        "accuracy": 0.3333,
-        "logloss": 1.2363,
-        "brier": 0.2495
+        "accuracy": 0.3667,
+        "logloss": 1.2226,
+        "brier": 0.2457
       },
-      "picks": [
-        {
-          "home_team": "Hull City AFC",
-          "away_team": "Tottenham Hotspur FC",
-          "pick": "H",
-          "pick_label": "Hull City AFC",
-          "p_win": 0.4331,
-          "implied_odds": 2.31,
-          "signal": "baja",
-          "date": "2026-12-14",
-          "model_spread": null,
-          "house_spread": null,
-          "house_odds": null,
-          "house_implied_pct": null,
-          "edge_pct": null,
-          "house_total": null,
-          "espn_ou": null,
-          "ou_line": null,
-          "ou_pick": null,
-          "pts_home_scored": null,
-          "pts_home_allowed": null,
-          "pts_away_scored": null,
-          "pts_away_allowed": null,
-          "injuries_home": [],
-          "injuries_away": [],
-          "note": "❌ Modelo 43%. Sin bajas importantes. SKIP — sin edge claro (43%)."
-        }
-      ],
-      "name": "Premier League",
-      "analysis": ""
+      "picks": [],
+      "name": "Premier League"
     },
     "laliga": {
       "status": "ok",
@@ -99,40 +127,12 @@
     "primeira": {
       "status": "ok",
       "metrics": {
-        "accuracy": 0.48,
-        "logloss": 0.9949,
-        "brier": 0.1979
+        "accuracy": 0.52,
+        "logloss": 0.9761,
+        "brier": 0.193
       },
-      "picks": [
-        {
-          "home_team": "Sport Lisboa e Benfica",
-          "away_team": "Sporting Clube de Braga",
-          "pick": "H",
-          "pick_label": "Sport Lisboa e Benfica",
-          "p_win": 0.6894,
-          "implied_odds": 1.45,
-          "signal": "media",
-          "date": "2026-12-14",
-          "model_spread": null,
-          "house_spread": null,
-          "house_odds": null,
-          "house_implied_pct": null,
-          "edge_pct": null,
-          "house_total": null,
-          "espn_ou": null,
-          "ou_line": null,
-          "ou_pick": null,
-          "pts_home_scored": null,
-          "pts_home_allowed": null,
-          "pts_away_scored": null,
-          "pts_away_allowed": null,
-          "injuries_home": [],
-          "injuries_away": [],
-          "note": "⚠️ Modelo 69%. Sin bajas importantes. ML Benfica con cautela (modelo 69%)."
-        }
-      ],
-      "name": "Primeira Liga",
-      "analysis": ""
+      "picks": [],
+      "name": "Primeira Liga"
     },
     "ucl": {
       "status": "ok",
@@ -147,260 +147,148 @@
   },
   "parlays": {
     "by_sport": {
-      "soccer": {
-        "cuota_3": {
-          "legs": [
-            {
-              "sport": "primeira",
-              "match": "Sport Lisboa e Benfica vs Sporting Clube de Braga",
-              "pick": "Sport Lisboa e Benfica",
-              "p_win": 0.6894,
-              "implied_odds": 1.45
-            },
-            {
-              "sport": "epl",
-              "match": "Hull City AFC vs Tottenham Hotspur FC",
-              "pick": "Hull City AFC",
-              "p_win": 0.4331,
-              "implied_odds": 2.31
-            }
-          ],
-          "total_odds": 3.35,
-          "combined_prob": 0.2986,
-          "n_legs": 2
-        },
-        "cuota_4": {
-          "legs": [
-            {
-              "sport": "primeira",
-              "match": "Sport Lisboa e Benfica vs Sporting Clube de Braga",
-              "pick": "Sport Lisboa e Benfica",
-              "p_win": 0.6894,
-              "implied_odds": 1.45
-            },
-            {
-              "sport": "epl",
-              "match": "Hull City AFC vs Tottenham Hotspur FC",
-              "pick": "Hull City AFC",
-              "p_win": 0.4331,
-              "implied_odds": 2.31
-            }
-          ],
-          "total_odds": 3.35,
-          "combined_prob": 0.2986,
-          "n_legs": 2
-        },
-        "cuota_5": {
-          "legs": [
-            {
-              "sport": "primeira",
-              "match": "Sport Lisboa e Benfica vs Sporting Clube de Braga",
-              "pick": "Sport Lisboa e Benfica",
-              "p_win": 0.6894,
-              "implied_odds": 1.45
-            },
-            {
-              "sport": "epl",
-              "match": "Hull City AFC vs Tottenham Hotspur FC",
-              "pick": "Hull City AFC",
-              "p_win": 0.4331,
-              "implied_odds": 2.31
-            }
-          ],
-          "total_odds": 3.35,
-          "combined_prob": 0.2986,
-          "n_legs": 2
-        },
-        "cuota_6": {
-          "legs": [
-            {
-              "sport": "primeira",
-              "match": "Sport Lisboa e Benfica vs Sporting Clube de Braga",
-              "pick": "Sport Lisboa e Benfica",
-              "p_win": 0.6894,
-              "implied_odds": 1.45
-            },
-            {
-              "sport": "epl",
-              "match": "Hull City AFC vs Tottenham Hotspur FC",
-              "pick": "Hull City AFC",
-              "p_win": 0.4331,
-              "implied_odds": 2.31
-            }
-          ],
-          "total_odds": 3.35,
-          "combined_prob": 0.2986,
-          "n_legs": 2
-        },
-        "cuota_10": {
-          "legs": [
-            {
-              "sport": "primeira",
-              "match": "Sport Lisboa e Benfica vs Sporting Clube de Braga",
-              "pick": "Sport Lisboa e Benfica",
-              "p_win": 0.6894,
-              "implied_odds": 1.45
-            },
-            {
-              "sport": "epl",
-              "match": "Hull City AFC vs Tottenham Hotspur FC",
-              "pick": "Hull City AFC",
-              "p_win": 0.4331,
-              "implied_odds": 2.31
-            }
-          ],
-          "total_odds": 3.35,
-          "combined_prob": 0.2986,
-          "n_legs": 2
-        },
-        "cuota_20": {
-          "legs": [
-            {
-              "sport": "primeira",
-              "match": "Sport Lisboa e Benfica vs Sporting Clube de Braga",
-              "pick": "Sport Lisboa e Benfica",
-              "p_win": 0.6894,
-              "implied_odds": 1.45
-            },
-            {
-              "sport": "epl",
-              "match": "Hull City AFC vs Tottenham Hotspur FC",
-              "pick": "Hull City AFC",
-              "p_win": 0.4331,
-              "implied_odds": 2.31
-            }
-          ],
-          "total_odds": 3.35,
-          "combined_prob": 0.2986,
-          "n_legs": 2
-        }
+      "nba": {
+        "cuota_3": null,
+        "cuota_4": null,
+        "cuota_5": null,
+        "cuota_6": null,
+        "cuota_10": null,
+        "cuota_20": null
+      },
+      "nhl": {
+        "cuota_3": null,
+        "cuota_4": null,
+        "cuota_5": null,
+        "cuota_6": null,
+        "cuota_10": null,
+        "cuota_20": null
       }
     },
     "combined": {
       "cuota_3": {
         "legs": [
           {
-            "sport": "primeira",
-            "match": "Sport Lisboa e Benfica vs Sporting Clube de Braga",
-            "pick": "Sport Lisboa e Benfica",
-            "p_win": 0.6894,
-            "implied_odds": 1.45
+            "sport": "nba",
+            "match": "Portland Trail Blazers vs Denver Nuggets",
+            "pick": "Portland Trail Blazers",
+            "p_win": 0.7173,
+            "implied_odds": 1.39
           },
           {
-            "sport": "epl",
-            "match": "Hull City AFC vs Tottenham Hotspur FC",
-            "pick": "Hull City AFC",
-            "p_win": 0.4331,
-            "implied_odds": 2.31
+            "sport": "nhl",
+            "match": "Dallas Stars vs Washington Capitals",
+            "pick": "Dallas Stars",
+            "p_win": 0.5188,
+            "implied_odds": 1.93
           }
         ],
-        "total_odds": 3.35,
-        "combined_prob": 0.2986,
+        "total_odds": 2.68,
+        "combined_prob": 0.3721,
         "n_legs": 2
       },
       "cuota_4": {
         "legs": [
           {
-            "sport": "primeira",
-            "match": "Sport Lisboa e Benfica vs Sporting Clube de Braga",
-            "pick": "Sport Lisboa e Benfica",
-            "p_win": 0.6894,
-            "implied_odds": 1.45
+            "sport": "nba",
+            "match": "Portland Trail Blazers vs Denver Nuggets",
+            "pick": "Portland Trail Blazers",
+            "p_win": 0.7173,
+            "implied_odds": 1.39
           },
           {
-            "sport": "epl",
-            "match": "Hull City AFC vs Tottenham Hotspur FC",
-            "pick": "Hull City AFC",
-            "p_win": 0.4331,
-            "implied_odds": 2.31
+            "sport": "nhl",
+            "match": "Dallas Stars vs Washington Capitals",
+            "pick": "Dallas Stars",
+            "p_win": 0.5188,
+            "implied_odds": 1.93
           }
         ],
-        "total_odds": 3.35,
-        "combined_prob": 0.2986,
+        "total_odds": 2.68,
+        "combined_prob": 0.3721,
         "n_legs": 2
       },
       "cuota_5": {
         "legs": [
           {
-            "sport": "primeira",
-            "match": "Sport Lisboa e Benfica vs Sporting Clube de Braga",
-            "pick": "Sport Lisboa e Benfica",
-            "p_win": 0.6894,
-            "implied_odds": 1.45
+            "sport": "nba",
+            "match": "Portland Trail Blazers vs Denver Nuggets",
+            "pick": "Portland Trail Blazers",
+            "p_win": 0.7173,
+            "implied_odds": 1.39
           },
           {
-            "sport": "epl",
-            "match": "Hull City AFC vs Tottenham Hotspur FC",
-            "pick": "Hull City AFC",
-            "p_win": 0.4331,
-            "implied_odds": 2.31
+            "sport": "nhl",
+            "match": "Dallas Stars vs Washington Capitals",
+            "pick": "Dallas Stars",
+            "p_win": 0.5188,
+            "implied_odds": 1.93
           }
         ],
-        "total_odds": 3.35,
-        "combined_prob": 0.2986,
+        "total_odds": 2.68,
+        "combined_prob": 0.3721,
         "n_legs": 2
       },
       "cuota_6": {
         "legs": [
           {
-            "sport": "primeira",
-            "match": "Sport Lisboa e Benfica vs Sporting Clube de Braga",
-            "pick": "Sport Lisboa e Benfica",
-            "p_win": 0.6894,
-            "implied_odds": 1.45
+            "sport": "nba",
+            "match": "Portland Trail Blazers vs Denver Nuggets",
+            "pick": "Portland Trail Blazers",
+            "p_win": 0.7173,
+            "implied_odds": 1.39
           },
           {
-            "sport": "epl",
-            "match": "Hull City AFC vs Tottenham Hotspur FC",
-            "pick": "Hull City AFC",
-            "p_win": 0.4331,
-            "implied_odds": 2.31
+            "sport": "nhl",
+            "match": "Dallas Stars vs Washington Capitals",
+            "pick": "Dallas Stars",
+            "p_win": 0.5188,
+            "implied_odds": 1.93
           }
         ],
-        "total_odds": 3.35,
-        "combined_prob": 0.2986,
+        "total_odds": 2.68,
+        "combined_prob": 0.3721,
         "n_legs": 2
       },
       "cuota_10": {
         "legs": [
           {
-            "sport": "primeira",
-            "match": "Sport Lisboa e Benfica vs Sporting Clube de Braga",
-            "pick": "Sport Lisboa e Benfica",
-            "p_win": 0.6894,
-            "implied_odds": 1.45
+            "sport": "nba",
+            "match": "Portland Trail Blazers vs Denver Nuggets",
+            "pick": "Portland Trail Blazers",
+            "p_win": 0.7173,
+            "implied_odds": 1.39
           },
           {
-            "sport": "epl",
-            "match": "Hull City AFC vs Tottenham Hotspur FC",
-            "pick": "Hull City AFC",
-            "p_win": 0.4331,
-            "implied_odds": 2.31
+            "sport": "nhl",
+            "match": "Dallas Stars vs Washington Capitals",
+            "pick": "Dallas Stars",
+            "p_win": 0.5188,
+            "implied_odds": 1.93
           }
         ],
-        "total_odds": 3.35,
-        "combined_prob": 0.2986,
+        "total_odds": 2.68,
+        "combined_prob": 0.3721,
         "n_legs": 2
       },
       "cuota_20": {
         "legs": [
           {
-            "sport": "primeira",
-            "match": "Sport Lisboa e Benfica vs Sporting Clube de Braga",
-            "pick": "Sport Lisboa e Benfica",
-            "p_win": 0.6894,
-            "implied_odds": 1.45
+            "sport": "nba",
+            "match": "Portland Trail Blazers vs Denver Nuggets",
+            "pick": "Portland Trail Blazers",
+            "p_win": 0.7173,
+            "implied_odds": 1.39
           },
           {
-            "sport": "epl",
-            "match": "Hull City AFC vs Tottenham Hotspur FC",
-            "pick": "Hull City AFC",
-            "p_win": 0.4331,
-            "implied_odds": 2.31
+            "sport": "nhl",
+            "match": "Dallas Stars vs Washington Capitals",
+            "pick": "Dallas Stars",
+            "p_win": 0.5188,
+            "implied_odds": 1.93
           }
         ],
-        "total_odds": 3.35,
-        "combined_prob": 0.2986,
+        "total_odds": 2.68,
+        "combined_prob": 0.3721,
         "n_legs": 2
       }
     }
