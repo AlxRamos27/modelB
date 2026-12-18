@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T14:54:09Z",
-  "date": "2026-12-17",
+  "generated_at": "2026-12-18T14:43:20Z",
+  "date": "2026-12-18",
   "sports": {
     "nba": {
       "status": "ok",
@@ -15,9 +15,9 @@
     "nhl": {
       "status": "ok",
       "metrics": {
-        "accuracy": 0.5229,
-        "logloss": 0.6922,
-        "brier": 0.2495
+        "accuracy": 0.5182,
+        "logloss": 0.6925,
+        "brier": 0.2497
       },
       "picks": [],
       "name": "NHL"
@@ -65,8 +65,36 @@
         "logloss": 1.0998,
         "brier": 0.2144
       },
-      "picks": [],
-      "name": "Bundesliga"
+      "picks": [
+        {
+          "home_team": "FC Bayern München",
+          "away_team": "SV Werder Bremen",
+          "pick": "H",
+          "pick_label": "FC Bayern München",
+          "p_win": 0.664,
+          "implied_odds": 1.51,
+          "signal": "media",
+          "date": "2026-12-18",
+          "model_spread": null,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": null,
+          "ou_line": null,
+          "ou_pick": null,
+          "pts_home_scored": null,
+          "pts_home_allowed": null,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "⚠️ Modelo 66%. Sin bajas importantes. ML München con cautela (modelo 66%)."
+        }
+      ],
+      "name": "Bundesliga",
+      "analysis": ""
     },
     "primeira": {
       "status": "ok",
@@ -90,7 +118,16 @@
     }
   },
   "parlays": {
-    "by_sport": {},
+    "by_sport": {
+      "soccer": {
+        "cuota_3": null,
+        "cuota_4": null,
+        "cuota_5": null,
+        "cuota_6": null,
+        "cuota_10": null,
+        "cuota_20": null
+      }
+    },
     "combined": {
       "cuota_3": null,
       "cuota_4": null,
