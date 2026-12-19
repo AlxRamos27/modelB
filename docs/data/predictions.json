@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T14:43:20Z",
-  "date": "2026-12-18",
+  "generated_at": "2026-12-19T13:52:55Z",
+  "date": "2026-12-19",
   "sports": {
     "nba": {
       "status": "ok",
@@ -15,7 +15,7 @@
     "nhl": {
       "status": "ok",
       "metrics": {
-        "accuracy": 0.5182,
+        "accuracy": 0.5179,
         "logloss": 0.6925,
         "brier": 0.2497
       },
@@ -35,46 +35,16 @@
         "logloss": 1.2226,
         "brier": 0.2457
       },
-      "picks": [],
-      "name": "Premier League"
-    },
-    "laliga": {
-      "status": "ok",
-      "metrics": {
-        "accuracy": 0.4848,
-        "logloss": 1.0725,
-        "brier": 0.2142
-      },
-      "picks": [],
-      "name": "La Liga"
-    },
-    "ligue1": {
-      "status": "ok",
-      "metrics": {
-        "accuracy": 0.3077,
-        "logloss": 1.1261,
-        "brier": 0.2279
-      },
-      "picks": [],
-      "name": "Ligue 1"
-    },
-    "bundesliga": {
-      "status": "ok",
-      "metrics": {
-        "accuracy": 0.5417,
-        "logloss": 1.0998,
-        "brier": 0.2144
-      },
       "picks": [
         {
-          "home_team": "FC Bayern München",
-          "away_team": "SV Werder Bremen",
+          "home_team": "AFC Bournemouth",
+          "away_team": "Coventry City FC",
           "pick": "H",
-          "pick_label": "FC Bayern München",
-          "p_win": 0.664,
-          "implied_odds": 1.51,
-          "signal": "media",
-          "date": "2026-12-18",
+          "pick_label": "AFC Bournemouth",
+          "p_win": 0.5796,
+          "implied_odds": 1.73,
+          "signal": "baja",
+          "date": "2026-12-19",
           "model_spread": null,
           "house_spread": null,
           "house_odds": null,
@@ -90,7 +60,327 @@
           "pts_away_allowed": null,
           "injuries_home": [],
           "injuries_away": [],
-          "note": "⚠️ Modelo 66%. Sin bajas importantes. ML München con cautela (modelo 66%)."
+          "note": "❌ Modelo 58%. Sin bajas importantes. SKIP — sin edge claro (58%)."
+        },
+        {
+          "home_team": "Leeds United FC",
+          "away_team": "Fulham FC",
+          "pick": "H",
+          "pick_label": "Leeds United FC",
+          "p_win": 0.5774,
+          "implied_odds": 1.73,
+          "signal": "baja",
+          "date": "2026-12-19",
+          "model_spread": null,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": null,
+          "ou_line": null,
+          "ou_pick": null,
+          "pts_home_scored": null,
+          "pts_home_allowed": null,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "❌ Modelo 58%. Sin bajas importantes. SKIP — sin edge claro (58%)."
+        },
+        {
+          "home_team": "Liverpool FC",
+          "away_team": "Tottenham Hotspur FC",
+          "pick": "H",
+          "pick_label": "Liverpool FC",
+          "p_win": 0.4775,
+          "implied_odds": 2.09,
+          "signal": "baja",
+          "date": "2026-12-19",
+          "model_spread": null,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": null,
+          "ou_line": null,
+          "ou_pick": null,
+          "pts_home_scored": null,
+          "pts_home_allowed": null,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "❌ Modelo 48%. Sin bajas importantes. SKIP — sin edge claro (48%)."
+        },
+        {
+          "home_team": "Brentford FC",
+          "away_team": "Newcastle United FC",
+          "pick": "H",
+          "pick_label": "Brentford FC",
+          "p_win": 0.466,
+          "implied_odds": 2.15,
+          "signal": "baja",
+          "date": "2026-12-19",
+          "model_spread": null,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": null,
+          "ou_line": null,
+          "ou_pick": null,
+          "pts_home_scored": null,
+          "pts_home_allowed": null,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "❌ Modelo 47%. Sin bajas importantes. SKIP — sin edge claro (47%)."
+        }
+      ],
+      "name": "Premier League",
+      "analysis": ""
+    },
+    "laliga": {
+      "status": "ok",
+      "metrics": {
+        "accuracy": 0.4848,
+        "logloss": 1.0725,
+        "brier": 0.2142
+      },
+      "picks": [
+        {
+          "home_team": "FC Barcelona",
+          "away_team": "Real Sociedad de Fútbol",
+          "pick": "H",
+          "pick_label": "FC Barcelona",
+          "p_win": 0.8748,
+          "implied_odds": 1.14,
+          "signal": "alta",
+          "date": "2026-12-19",
+          "model_spread": null,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": null,
+          "ou_line": null,
+          "ou_pick": null,
+          "pts_home_scored": null,
+          "pts_home_allowed": null,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "✅ Modelo 87%. Sin bajas importantes. ML Barcelona es la jugada segura (modelo 87%)."
+        },
+        {
+          "home_team": "CA Osasuna",
+          "away_team": "Villarreal CF",
+          "pick": "A",
+          "pick_label": "Villarreal CF",
+          "p_win": 0.6065,
+          "implied_odds": 1.65,
+          "signal": "media",
+          "date": "2026-12-19",
+          "model_spread": null,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": null,
+          "ou_line": null,
+          "ou_pick": null,
+          "pts_home_scored": null,
+          "pts_home_allowed": null,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "⚠️ Modelo 61%. Sin bajas importantes. ML CF con cautela (modelo 61%)."
+        },
+        {
+          "home_team": "Sevilla FC",
+          "away_team": "Real Racing Club de Santander",
+          "pick": "H",
+          "pick_label": "Sevilla FC",
+          "p_win": 0.445,
+          "implied_odds": 2.25,
+          "signal": "baja",
+          "date": "2026-12-19",
+          "model_spread": null,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": null,
+          "ou_line": null,
+          "ou_pick": null,
+          "pts_home_scored": null,
+          "pts_home_allowed": null,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "❌ Modelo 44%. Sin bajas importantes. SKIP — sin edge claro (44%)."
+        }
+      ],
+      "name": "La Liga",
+      "analysis": ""
+    },
+    "ligue1": {
+      "status": "ok",
+      "metrics": {
+        "accuracy": 0.3077,
+        "logloss": 1.1261,
+        "brier": 0.2279
+      },
+      "picks": [],
+      "name": "Ligue 1"
+    },
+    "bundesliga": {
+      "status": "ok",
+      "metrics": {
+        "accuracy": 0.5417,
+        "logloss": 1.0866,
+        "brier": 0.2111
+      },
+      "picks": [
+        {
+          "home_team": "FC Augsburg",
+          "away_team": "SC Paderborn 07",
+          "pick": "H",
+          "pick_label": "FC Augsburg",
+          "p_win": 0.6217,
+          "implied_odds": 1.61,
+          "signal": "media",
+          "date": "2026-12-19",
+          "model_spread": null,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": null,
+          "ou_line": null,
+          "ou_pick": null,
+          "pts_home_scored": null,
+          "pts_home_allowed": null,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "⚠️ Modelo 62%. Sin bajas importantes. ML Augsburg con cautela (modelo 62%)."
+        },
+        {
+          "home_team": "SV 07 Elversberg",
+          "away_team": "Hamburger SV",
+          "pick": "H",
+          "pick_label": "SV 07 Elversberg",
+          "p_win": 0.557,
+          "implied_odds": 1.8,
+          "signal": "baja",
+          "date": "2026-12-19",
+          "model_spread": null,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": null,
+          "ou_line": null,
+          "ou_pick": null,
+          "pts_home_scored": null,
+          "pts_home_allowed": null,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "❌ Modelo 56%. Sin bajas importantes. SKIP — sin edge claro (56%)."
+        },
+        {
+          "home_team": "1. FSV Mainz 05",
+          "away_team": "1. FC Köln",
+          "pick": "H",
+          "pick_label": "1. FSV Mainz 05",
+          "p_win": 0.5203,
+          "implied_odds": 1.92,
+          "signal": "baja",
+          "date": "2026-12-19",
+          "model_spread": null,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": null,
+          "ou_line": null,
+          "ou_pick": null,
+          "pts_home_scored": null,
+          "pts_home_allowed": null,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "❌ Modelo 52%. Sin bajas importantes. SKIP — sin edge claro (52%)."
+        },
+        {
+          "home_team": "Bayer 04 Leverkusen",
+          "away_team": "Eintracht Frankfurt",
+          "pick": "H",
+          "pick_label": "Bayer 04 Leverkusen",
+          "p_win": 0.3947,
+          "implied_odds": 2.53,
+          "signal": "baja",
+          "date": "2026-12-19",
+          "model_spread": null,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": null,
+          "ou_line": null,
+          "ou_pick": null,
+          "pts_home_scored": null,
+          "pts_home_allowed": null,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "❌ Modelo 39%. Sin bajas importantes. SKIP — sin edge claro (39%)."
+        },
+        {
+          "home_team": "RB Leipzig",
+          "away_team": "Borussia Dortmund",
+          "pick": "A",
+          "pick_label": "Borussia Dortmund",
+          "p_win": 0.3542,
+          "implied_odds": 2.82,
+          "signal": "baja",
+          "date": "2026-12-19",
+          "model_spread": null,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": null,
+          "ou_line": null,
+          "ou_pick": null,
+          "pts_home_scored": null,
+          "pts_home_allowed": null,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "❌ Modelo 35%. Sin bajas importantes. SKIP — sin edge claro (35%)."
         }
       ],
       "name": "Bundesliga",
@@ -103,8 +393,62 @@
         "logloss": 0.9761,
         "brier": 0.193
       },
-      "picks": [],
-      "name": "Primeira Liga"
+      "picks": [
+        {
+          "home_team": "FC Arouca",
+          "away_team": "Casa Pia AC",
+          "pick": "H",
+          "pick_label": "FC Arouca",
+          "p_win": 0.5064,
+          "implied_odds": 1.97,
+          "signal": "baja",
+          "date": "2026-12-19",
+          "model_spread": null,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": null,
+          "ou_line": null,
+          "ou_pick": null,
+          "pts_home_scored": null,
+          "pts_home_allowed": null,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "❌ Modelo 51%. Sin bajas importantes. SKIP — sin edge claro (51%)."
+        },
+        {
+          "home_team": "FC Alverca",
+          "away_team": "Gil Vicente FC",
+          "pick": "H",
+          "pick_label": "FC Alverca",
+          "p_win": 0.4012,
+          "implied_odds": 2.49,
+          "signal": "baja",
+          "date": "2026-12-19",
+          "model_spread": null,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": null,
+          "ou_line": null,
+          "ou_pick": null,
+          "pts_home_scored": null,
+          "pts_home_allowed": null,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "❌ Modelo 40%. Sin bajas importantes. SKIP — sin edge claro (40%)."
+        }
+      ],
+      "name": "Primeira Liga",
+      "analysis": ""
     },
     "ucl": {
       "status": "ok",
@@ -120,21 +464,359 @@
   "parlays": {
     "by_sport": {
       "soccer": {
-        "cuota_3": null,
-        "cuota_4": null,
-        "cuota_5": null,
-        "cuota_6": null,
-        "cuota_10": null,
-        "cuota_20": null
+        "cuota_3": {
+          "legs": [
+            {
+              "sport": "epl",
+              "match": "AFC Bournemouth vs Coventry City FC",
+              "pick": "AFC Bournemouth",
+              "p_win": 0.5796,
+              "implied_odds": 1.73
+            },
+            {
+              "sport": "epl",
+              "match": "Leeds United FC vs Fulham FC",
+              "pick": "Leeds United FC",
+              "p_win": 0.5774,
+              "implied_odds": 1.73
+            }
+          ],
+          "total_odds": 2.99,
+          "combined_prob": 0.3347,
+          "n_legs": 2
+        },
+        "cuota_4": {
+          "legs": [
+            {
+              "sport": "bundesliga",
+              "match": "FC Augsburg vs SC Paderborn 07",
+              "pick": "FC Augsburg",
+              "p_win": 0.6217,
+              "implied_odds": 1.61
+            },
+            {
+              "sport": "primeira",
+              "match": "FC Alverca vs Gil Vicente FC",
+              "pick": "FC Alverca",
+              "p_win": 0.4012,
+              "implied_odds": 2.49
+            }
+          ],
+          "total_odds": 4.01,
+          "combined_prob": 0.2494,
+          "n_legs": 2
+        },
+        "cuota_5": {
+          "legs": [
+            {
+              "sport": "bundesliga",
+              "match": "FC Augsburg vs SC Paderborn 07",
+              "pick": "FC Augsburg",
+              "p_win": 0.6217,
+              "implied_odds": 1.61
+            },
+            {
+              "sport": "epl",
+              "match": "AFC Bournemouth vs Coventry City FC",
+              "pick": "AFC Bournemouth",
+              "p_win": 0.5796,
+              "implied_odds": 1.73
+            },
+            {
+              "sport": "bundesliga",
+              "match": "SV 07 Elversberg vs Hamburger SV",
+              "pick": "SV 07 Elversberg",
+              "p_win": 0.557,
+              "implied_odds": 1.8
+            }
+          ],
+          "total_odds": 5.01,
+          "combined_prob": 0.2007,
+          "n_legs": 3
+        },
+        "cuota_6": {
+          "legs": [
+            {
+              "sport": "bundesliga",
+              "match": "FC Augsburg vs SC Paderborn 07",
+              "pick": "FC Augsburg",
+              "p_win": 0.6217,
+              "implied_odds": 1.61
+            },
+            {
+              "sport": "epl",
+              "match": "AFC Bournemouth vs Coventry City FC",
+              "pick": "AFC Bournemouth",
+              "p_win": 0.5796,
+              "implied_odds": 1.73
+            },
+            {
+              "sport": "epl",
+              "match": "Brentford FC vs Newcastle United FC",
+              "pick": "Brentford FC",
+              "p_win": 0.466,
+              "implied_odds": 2.15
+            }
+          ],
+          "total_odds": 5.99,
+          "combined_prob": 0.1679,
+          "n_legs": 3
+        },
+        "cuota_10": {
+          "legs": [
+            {
+              "sport": "bundesliga",
+              "match": "FC Augsburg vs SC Paderborn 07",
+              "pick": "FC Augsburg",
+              "p_win": 0.6217,
+              "implied_odds": 1.61
+            },
+            {
+              "sport": "laliga",
+              "match": "CA Osasuna vs Villarreal CF",
+              "pick": "Villarreal CF",
+              "p_win": 0.6065,
+              "implied_odds": 1.65
+            },
+            {
+              "sport": "bundesliga",
+              "match": "SV 07 Elversberg vs Hamburger SV",
+              "pick": "SV 07 Elversberg",
+              "p_win": 0.557,
+              "implied_odds": 1.8
+            },
+            {
+              "sport": "epl",
+              "match": "Liverpool FC vs Tottenham Hotspur FC",
+              "pick": "Liverpool FC",
+              "p_win": 0.4775,
+              "implied_odds": 2.09
+            }
+          ],
+          "total_odds": 9.99,
+          "combined_prob": 0.1003,
+          "n_legs": 4
+        },
+        "cuota_20": {
+          "legs": [
+            {
+              "sport": "laliga",
+              "match": "CA Osasuna vs Villarreal CF",
+              "pick": "Villarreal CF",
+              "p_win": 0.6065,
+              "implied_odds": 1.65
+            },
+            {
+              "sport": "epl",
+              "match": "AFC Bournemouth vs Coventry City FC",
+              "pick": "AFC Bournemouth",
+              "p_win": 0.5796,
+              "implied_odds": 1.73
+            },
+            {
+              "sport": "epl",
+              "match": "Leeds United FC vs Fulham FC",
+              "pick": "Leeds United FC",
+              "p_win": 0.5774,
+              "implied_odds": 1.73
+            },
+            {
+              "sport": "bundesliga",
+              "match": "SV 07 Elversberg vs Hamburger SV",
+              "pick": "SV 07 Elversberg",
+              "p_win": 0.557,
+              "implied_odds": 1.8
+            },
+            {
+              "sport": "laliga",
+              "match": "Sevilla FC vs Real Racing Club de Santander",
+              "pick": "Sevilla FC",
+              "p_win": 0.445,
+              "implied_odds": 2.25
+            }
+          ],
+          "total_odds": 20.0,
+          "combined_prob": 0.0503,
+          "n_legs": 5
+        }
       }
     },
     "combined": {
-      "cuota_3": null,
-      "cuota_4": null,
-      "cuota_5": null,
-      "cuota_6": null,
-      "cuota_10": null,
-      "cuota_20": null
+      "cuota_3": {
+        "legs": [
+          {
+            "sport": "epl",
+            "match": "AFC Bournemouth vs Coventry City FC",
+            "pick": "AFC Bournemouth",
+            "p_win": 0.5796,
+            "implied_odds": 1.73
+          },
+          {
+            "sport": "epl",
+            "match": "Leeds United FC vs Fulham FC",
+            "pick": "Leeds United FC",
+            "p_win": 0.5774,
+            "implied_odds": 1.73
+          }
+        ],
+        "total_odds": 2.99,
+        "combined_prob": 0.3347,
+        "n_legs": 2
+      },
+      "cuota_4": {
+        "legs": [
+          {
+            "sport": "bundesliga",
+            "match": "FC Augsburg vs SC Paderborn 07",
+            "pick": "FC Augsburg",
+            "p_win": 0.6217,
+            "implied_odds": 1.61
+          },
+          {
+            "sport": "primeira",
+            "match": "FC Alverca vs Gil Vicente FC",
+            "pick": "FC Alverca",
+            "p_win": 0.4012,
+            "implied_odds": 2.49
+          }
+        ],
+        "total_odds": 4.01,
+        "combined_prob": 0.2494,
+        "n_legs": 2
+      },
+      "cuota_5": {
+        "legs": [
+          {
+            "sport": "bundesliga",
+            "match": "FC Augsburg vs SC Paderborn 07",
+            "pick": "FC Augsburg",
+            "p_win": 0.6217,
+            "implied_odds": 1.61
+          },
+          {
+            "sport": "epl",
+            "match": "AFC Bournemouth vs Coventry City FC",
+            "pick": "AFC Bournemouth",
+            "p_win": 0.5796,
+            "implied_odds": 1.73
+          },
+          {
+            "sport": "bundesliga",
+            "match": "SV 07 Elversberg vs Hamburger SV",
+            "pick": "SV 07 Elversberg",
+            "p_win": 0.557,
+            "implied_odds": 1.8
+          }
+        ],
+        "total_odds": 5.01,
+        "combined_prob": 0.2007,
+        "n_legs": 3
+      },
+      "cuota_6": {
+        "legs": [
+          {
+            "sport": "bundesliga",
+            "match": "FC Augsburg vs SC Paderborn 07",
+            "pick": "FC Augsburg",
+            "p_win": 0.6217,
+            "implied_odds": 1.61
+          },
+          {
+            "sport": "epl",
+            "match": "AFC Bournemouth vs Coventry City FC",
+            "pick": "AFC Bournemouth",
+            "p_win": 0.5796,
+            "implied_odds": 1.73
+          },
+          {
+            "sport": "epl",
+            "match": "Brentford FC vs Newcastle United FC",
+            "pick": "Brentford FC",
+            "p_win": 0.466,
+            "implied_odds": 2.15
+          }
+        ],
+        "total_odds": 5.99,
+        "combined_prob": 0.1679,
+        "n_legs": 3
+      },
+      "cuota_10": {
+        "legs": [
+          {
+            "sport": "bundesliga",
+            "match": "FC Augsburg vs SC Paderborn 07",
+            "pick": "FC Augsburg",
+            "p_win": 0.6217,
+            "implied_odds": 1.61
+          },
+          {
+            "sport": "laliga",
+            "match": "CA Osasuna vs Villarreal CF",
+            "pick": "Villarreal CF",
+            "p_win": 0.6065,
+            "implied_odds": 1.65
+          },
+          {
+            "sport": "bundesliga",
+            "match": "SV 07 Elversberg vs Hamburger SV",
+            "pick": "SV 07 Elversberg",
+            "p_win": 0.557,
+            "implied_odds": 1.8
+          },
+          {
+            "sport": "epl",
+            "match": "Liverpool FC vs Tottenham Hotspur FC",
+            "pick": "Liverpool FC",
+            "p_win": 0.4775,
+            "implied_odds": 2.09
+          }
+        ],
+        "total_odds": 9.99,
+        "combined_prob": 0.1003,
+        "n_legs": 4
+      },
+      "cuota_20": {
+        "legs": [
+          {
+            "sport": "laliga",
+            "match": "CA Osasuna vs Villarreal CF",
+            "pick": "Villarreal CF",
+            "p_win": 0.6065,
+            "implied_odds": 1.65
+          },
+          {
+            "sport": "epl",
+            "match": "AFC Bournemouth vs Coventry City FC",
+            "pick": "AFC Bournemouth",
+            "p_win": 0.5796,
+            "implied_odds": 1.73
+          },
+          {
+            "sport": "epl",
+            "match": "Leeds United FC vs Fulham FC",
+            "pick": "Leeds United FC",
+            "p_win": 0.5774,
+            "implied_odds": 1.73
+          },
+          {
+            "sport": "bundesliga",
+            "match": "SV 07 Elversberg vs Hamburger SV",
+            "pick": "SV 07 Elversberg",
+            "p_win": 0.557,
+            "implied_odds": 1.8
+          },
+          {
+            "sport": "laliga",
+            "match": "Sevilla FC vs Real Racing Club de Santander",
+            "pick": "Sevilla FC",
+            "p_win": 0.445,
+            "implied_odds": 2.25
+          }
+        ],
+        "total_odds": 20.0,
+        "combined_prob": 0.0503,
+        "n_legs": 5
+      }
     }
   }
 }
