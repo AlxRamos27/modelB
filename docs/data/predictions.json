@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T14:06:31Z",
-  "date": "2026-12-20",
+  "generated_at": "2026-12-21T17:37:37Z",
+  "date": "2026-12-21",
   "sports": {
     "nba": {
       "status": "ok",
@@ -9,52 +9,288 @@
         "logloss": 0.7165,
         "brier": 0.2547
       },
-      "picks": [],
-      "name": "NBA"
+      "picks": [
+        {
+          "home_team": "New Orleans Pelicans",
+          "away_team": "Memphis Grizzlies",
+          "pick": "A",
+          "pick_label": "Memphis Grizzlies",
+          "p_win": 0.791,
+          "implied_odds": 1.26,
+          "signal": "alta",
+          "date": "2026-12-21",
+          "model_spread": 19.4,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": 226.5,
+          "ou_line": 226.5,
+          "ou_pick": "under",
+          "pts_home_scored": 116.0,
+          "pts_home_allowed": 111.5,
+          "pts_away_scored": 117.0,
+          "pts_away_allowed": 107.0,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "✅ Modelo 79%. Pelicans 3-4 vs Grizzlies 6-1. Sin bajas importantes. O/U en 226.5 pts — Under es la jugada (ritmo lento). ML Grizzlies es la jugada segura (modelo 79%)."
+        },
+        {
+          "home_team": "San Antonio Spurs",
+          "away_team": "Milwaukee Bucks",
+          "pick": "H",
+          "pick_label": "San Antonio Spurs",
+          "p_win": 0.7572,
+          "implied_odds": 1.32,
+          "signal": "alta",
+          "date": "2026-12-21",
+          "model_spread": 16.6,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": 223.5,
+          "ou_line": 223.5,
+          "ou_pick": "under",
+          "pts_home_scored": 116.2,
+          "pts_home_allowed": 111.0,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "✅ Modelo 76%. Spurs 4-2 vs Bucks 1-5. Sin bajas importantes. O/U en 223.5 pts — Under es la jugada (ritmo lento). ML Spurs es la jugada segura (modelo 76%)."
+        },
+        {
+          "home_team": "Orlando Magic",
+          "away_team": "Sacramento Kings",
+          "pick": "H",
+          "pick_label": "Orlando Magic",
+          "p_win": 0.6861,
+          "implied_odds": 1.46,
+          "signal": "media",
+          "date": "2026-12-21",
+          "model_spread": 11.4,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": 215.5,
+          "ou_line": 215.5,
+          "ou_pick": "under",
+          "pts_home_scored": 102.2,
+          "pts_home_allowed": 114.5,
+          "pts_away_scored": 107.8,
+          "pts_away_allowed": 123.8,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "⚠️ Modelo 69%. Magic 2-5 vs Kings 1-6. Sin bajas importantes. O/U en 215.5 pts — Under es la jugada (ritmo lento). ML Magic con cautela (modelo 69%)."
+        },
+        {
+          "home_team": "Cleveland Cavaliers",
+          "away_team": "New York Knicks",
+          "pick": "H",
+          "pick_label": "Cleveland Cavaliers",
+          "p_win": 0.6819,
+          "implied_odds": 1.47,
+          "signal": "media",
+          "date": "2026-12-21",
+          "model_spread": 11.1,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": 219.5,
+          "ou_line": 219.5,
+          "ou_pick": "under",
+          "pts_home_scored": 121.2,
+          "pts_home_allowed": 118.5,
+          "pts_away_scored": 109.7,
+          "pts_away_allowed": 110.7,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "⚠️ Modelo 68%. Cavaliers 4-3 vs Knicks 3-4. Sin bajas importantes. O/U en 219.5 pts — Under es la jugada (ritmo lento). ML Cavaliers con cautela (modelo 68%)."
+        },
+        {
+          "home_team": "Charlotte Hornets",
+          "away_team": "Philadelphia 76ers",
+          "pick": "A",
+          "pick_label": "Philadelphia 76ers",
+          "p_win": 0.6523,
+          "implied_odds": 1.53,
+          "signal": "media",
+          "date": "2026-12-21",
+          "model_spread": 9.2,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": 214.5,
+          "ou_line": 214.5,
+          "ou_pick": "under",
+          "pts_home_scored": 100.2,
+          "pts_home_allowed": 114.8,
+          "pts_away_scored": 109.7,
+          "pts_away_allowed": 104.3,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "⚠️ Modelo 65%. Hornets 3-5 vs 76ers 7-1. Sin bajas importantes. O/U en 214.5 pts — Under es la jugada (ritmo lento). ML 76ers con cautela (modelo 65%)."
+        },
+        {
+          "home_team": "Brooklyn Nets",
+          "away_team": "Portland Trail Blazers",
+          "pick": "A",
+          "pick_label": "Portland Trail Blazers",
+          "p_win": 0.6331,
+          "implied_odds": 1.58,
+          "signal": "media",
+          "date": "2026-12-21",
+          "model_spread": 8.0,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": 220.5,
+          "ou_line": 220.5,
+          "ou_pick": "under",
+          "pts_home_scored": 100.9,
+          "pts_home_allowed": 116.2,
+          "pts_away_scored": 125.3,
+          "pts_away_allowed": 113.0,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "⚠️ Modelo 63%. Nets 1-6 vs Blazers 4-1. Sin bajas importantes. O/U en 220.5 pts — Under es la jugada (ritmo lento). ML Blazers con cautela (modelo 63%)."
+        },
+        {
+          "home_team": "Los Angeles Lakers",
+          "away_team": "Indiana Pacers",
+          "pick": "H",
+          "pick_label": "Los Angeles Lakers",
+          "p_win": 0.6014,
+          "implied_odds": 1.66,
+          "signal": "media",
+          "date": "2026-12-21",
+          "model_spread": 6.0,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": 230.5,
+          "ou_line": 230.5,
+          "ou_pick": "over",
+          "pts_home_scored": 128.0,
+          "pts_home_allowed": 120.8,
+          "pts_away_scored": 121.5,
+          "pts_away_allowed": 121.0,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "⚠️ Modelo 60%. Lakers 5-2 vs Pacers 2-6. Sin bajas importantes. O/U en 230.5 pts — Over es la jugada (ritmo alto). ML Lakers con cautela (modelo 60%)."
+        },
+        {
+          "home_team": "Minnesota Timberwolves",
+          "away_team": "Phoenix Suns",
+          "pick": "H",
+          "pick_label": "Minnesota Timberwolves",
+          "p_win": 0.5595,
+          "implied_odds": 1.79,
+          "signal": "baja",
+          "date": "2026-12-21",
+          "model_spread": 3.5,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": 221.5,
+          "ou_line": 221.5,
+          "ou_pick": "under",
+          "pts_home_scored": 119.3,
+          "pts_home_allowed": 104.7,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "❌ Modelo 56%. Timberwolves 4-3 vs Suns 1-3. Sin bajas importantes. O/U en 221.5 pts — Under es la jugada (ritmo lento). SKIP — sin edge claro (56%)."
+        },
+        {
+          "home_team": "LA Clippers",
+          "away_team": "Denver Nuggets",
+          "pick": "A",
+          "pick_label": "Denver Nuggets",
+          "p_win": 0.5552,
+          "implied_odds": 1.8,
+          "signal": "baja",
+          "date": "2026-12-21",
+          "model_spread": 3.2,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": 231.5,
+          "ou_line": 231.5,
+          "ou_pick": "over",
+          "pts_home_scored": null,
+          "pts_home_allowed": null,
+          "pts_away_scored": 105.0,
+          "pts_away_allowed": 102.3,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "❌ Modelo 56%. Clippers 1-5 vs Nuggets 3-2. Sin bajas importantes. O/U en 231.5 pts — Over es la jugada (ritmo alto). SKIP — sin edge claro (56%)."
+        },
+        {
+          "home_team": "Miami Heat",
+          "away_team": "Chicago Bulls",
+          "pick": "H",
+          "pick_label": "Miami Heat",
+          "p_win": 0.5203,
+          "implied_odds": 1.92,
+          "signal": "baja",
+          "date": "2026-12-21",
+          "model_spread": 1.2,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": 235.5,
+          "ou_line": 235.5,
+          "ou_pick": "over",
+          "pts_home_scored": 117.8,
+          "pts_home_allowed": 124.2,
+          "pts_away_scored": 108.2,
+          "pts_away_allowed": 129.0,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "❌ Modelo 52%. Heat 2-4 vs Bulls 1-6. Sin bajas importantes. O/U en 235.5 pts — Over es la jugada (ritmo alto). SKIP — sin edge claro (52%)."
+        }
+      ],
+      "name": "NBA",
+      "analysis": ""
     },
     "nhl": {
       "status": "ok",
       "metrics": {
-        "accuracy": 0.5175,
+        "accuracy": 0.5172,
         "logloss": 0.6926,
         "brier": 0.2497
       },
       "picks": [
         {
-          "home_team": "Chicago Blackhawks",
-          "away_team": "Ottawa Senators",
+          "home_team": "Toronto Maple Leafs",
+          "away_team": "Washington Capitals",
           "pick": "H",
-          "pick_label": "Chicago Blackhawks",
-          "p_win": 0.521,
+          "pick_label": "Toronto Maple Leafs",
+          "p_win": 0.5217,
           "implied_odds": 1.92,
           "signal": "baja",
-          "date": "2026-12-20",
-          "model_spread": 0.1,
-          "house_spread": null,
-          "house_odds": null,
-          "house_implied_pct": null,
-          "edge_pct": null,
-          "house_total": null,
-          "espn_ou": NaN,
-          "ou_line": 5.5,
-          "ou_pick": "under",
-          "pts_home_scored": null,
-          "pts_home_allowed": null,
-          "pts_away_scored": null,
-          "pts_away_allowed": null,
-          "injuries_home": [],
-          "injuries_away": [],
-          "note": "❌ Modelo 52%. Sin bajas importantes. O/U en 5.5 goles — Under es la jugada (juego defensivo). SKIP — sin edge claro (52%)."
-        },
-        {
-          "home_team": "Boston Bruins",
-          "away_team": "Philadelphia Flyers",
-          "pick": "H",
-          "pick_label": "Boston Bruins",
-          "p_win": 0.521,
-          "implied_odds": 1.92,
-          "signal": "baja",
-          "date": "2026-12-20",
+          "date": "2026-12-21",
           "model_spread": 0.1,
           "house_spread": null,
           "house_odds": null,
@@ -73,14 +309,14 @@
           "note": "❌ Modelo 52%. Sin bajas importantes. O/U en 6.5 goles — Over es la jugada (equipos ofensivos). SKIP — sin edge claro (52%)."
         },
         {
-          "home_team": "Detroit Red Wings",
-          "away_team": "Tampa Bay Lightning",
+          "home_team": "Florida Panthers",
+          "away_team": "St. Louis Blues",
           "pick": "H",
-          "pick_label": "Detroit Red Wings",
-          "p_win": 0.521,
+          "pick_label": "Florida Panthers",
+          "p_win": 0.5217,
           "implied_odds": 1.92,
           "signal": "baja",
-          "date": "2026-12-20",
+          "date": "2026-12-21",
           "model_spread": 0.1,
           "house_spread": null,
           "house_odds": null,
@@ -99,14 +335,14 @@
           "note": "❌ Modelo 52%. Sin bajas importantes. O/U en 6.5 goles — Over es la jugada (equipos ofensivos). SKIP — sin edge claro (52%)."
         },
         {
-          "home_team": "Winnipeg Jets",
-          "away_team": "Dallas Stars",
+          "home_team": "Philadelphia Flyers",
+          "away_team": "Columbus Blue Jackets",
           "pick": "H",
-          "pick_label": "Winnipeg Jets",
-          "p_win": 0.521,
+          "pick_label": "Philadelphia Flyers",
+          "p_win": 0.5217,
           "implied_odds": 1.92,
           "signal": "baja",
-          "date": "2026-12-20",
+          "date": "2026-12-21",
           "model_spread": 0.1,
           "house_spread": null,
           "house_odds": null,
@@ -125,14 +361,14 @@
           "note": "❌ Modelo 52%. Sin bajas importantes. O/U en 5.5 goles — Under es la jugada (juego defensivo). SKIP — sin edge claro (52%)."
         },
         {
-          "home_team": "Buffalo Sabres",
-          "away_team": "Los Angeles Kings",
+          "home_team": "Vancouver Canucks",
+          "away_team": "Utah Mammoth",
           "pick": "H",
-          "pick_label": "Buffalo Sabres",
-          "p_win": 0.521,
+          "pick_label": "Vancouver Canucks",
+          "p_win": 0.5217,
           "implied_odds": 1.92,
           "signal": "baja",
-          "date": "2026-12-20",
+          "date": "2026-12-21",
           "model_spread": 0.1,
           "house_spread": null,
           "house_odds": null,
@@ -151,92 +387,14 @@
           "note": "❌ Modelo 52%. Sin bajas importantes. O/U en 6.5 goles — Over es la jugada (equipos ofensivos). SKIP — sin edge claro (52%)."
         },
         {
-          "home_team": "New Jersey Devils",
-          "away_team": "Nashville Predators",
+          "home_team": "Vegas Golden Knights",
+          "away_team": "Carolina Hurricanes",
           "pick": "H",
-          "pick_label": "New Jersey Devils",
-          "p_win": 0.521,
+          "pick_label": "Vegas Golden Knights",
+          "p_win": 0.5217,
           "implied_odds": 1.92,
           "signal": "baja",
-          "date": "2026-12-20",
-          "model_spread": 0.1,
-          "house_spread": null,
-          "house_odds": null,
-          "house_implied_pct": null,
-          "edge_pct": null,
-          "house_total": null,
-          "espn_ou": 6.5,
-          "ou_line": 6.5,
-          "ou_pick": "over",
-          "pts_home_scored": null,
-          "pts_home_allowed": null,
-          "pts_away_scored": null,
-          "pts_away_allowed": null,
-          "injuries_home": [],
-          "injuries_away": [],
-          "note": "❌ Modelo 52%. Sin bajas importantes. O/U en 6.5 goles — Over es la jugada (equipos ofensivos). SKIP — sin edge claro (52%)."
-        },
-        {
-          "home_team": "New York Islanders",
-          "away_team": "New York Rangers",
-          "pick": "H",
-          "pick_label": "New York Islanders",
-          "p_win": 0.521,
-          "implied_odds": 1.92,
-          "signal": "baja",
-          "date": "2026-12-20",
-          "model_spread": 0.1,
-          "house_spread": null,
-          "house_odds": null,
-          "house_implied_pct": null,
-          "edge_pct": null,
-          "house_total": null,
-          "espn_ou": 5.5,
-          "ou_line": 5.5,
-          "ou_pick": "under",
-          "pts_home_scored": null,
-          "pts_home_allowed": null,
-          "pts_away_scored": null,
-          "pts_away_allowed": null,
-          "injuries_home": [],
-          "injuries_away": [],
-          "note": "❌ Modelo 52%. Sin bajas importantes. O/U en 5.5 goles — Under es la jugada (juego defensivo). SKIP — sin edge claro (52%)."
-        },
-        {
-          "home_team": "Edmonton Oilers",
-          "away_team": "Anaheim Ducks",
-          "pick": "H",
-          "pick_label": "Edmonton Oilers",
-          "p_win": 0.521,
-          "implied_odds": 1.92,
-          "signal": "baja",
-          "date": "2026-12-20",
-          "model_spread": 0.1,
-          "house_spread": null,
-          "house_odds": null,
-          "house_implied_pct": null,
-          "edge_pct": null,
-          "house_total": null,
-          "espn_ou": 6.5,
-          "ou_line": 6.5,
-          "ou_pick": "over",
-          "pts_home_scored": null,
-          "pts_home_allowed": null,
-          "pts_away_scored": null,
-          "pts_away_allowed": null,
-          "injuries_home": [],
-          "injuries_away": [],
-          "note": "❌ Modelo 52%. Sin bajas importantes. O/U en 6.5 goles — Over es la jugada (equipos ofensivos). SKIP — sin edge claro (52%)."
-        },
-        {
-          "home_team": "Colorado Avalanche",
-          "away_team": "Seattle Kraken",
-          "pick": "H",
-          "pick_label": "Colorado Avalanche",
-          "p_win": 0.521,
-          "implied_odds": 1.92,
-          "signal": "baja",
-          "date": "2026-12-20",
+          "date": "2026-12-21",
           "model_spread": 0.1,
           "house_spread": null,
           "house_odds": null,
@@ -267,72 +425,20 @@
     "epl": {
       "status": "ok",
       "metrics": {
-        "accuracy": 0.3871,
-        "logloss": 1.2014,
-        "brier": 0.2416
+        "accuracy": 0.4062,
+        "logloss": 1.2015,
+        "brier": 0.2395
       },
       "picks": [
         {
-          "home_team": "Arsenal FC",
-          "away_team": "Manchester United FC",
-          "pick": "H",
-          "pick_label": "Arsenal FC",
-          "p_win": 0.8141,
-          "implied_odds": 1.23,
-          "signal": "alta",
-          "date": "2026-12-20",
-          "model_spread": null,
-          "house_spread": null,
-          "house_odds": null,
-          "house_implied_pct": null,
-          "edge_pct": null,
-          "house_total": null,
-          "espn_ou": null,
-          "ou_line": null,
-          "ou_pick": null,
-          "pts_home_scored": null,
-          "pts_home_allowed": null,
-          "pts_away_scored": null,
-          "pts_away_allowed": null,
-          "injuries_home": [],
-          "injuries_away": [],
-          "note": "✅ Modelo 81%. Sin bajas importantes. ML FC es la jugada segura (modelo 81%)."
-        },
-        {
-          "home_team": "Brighton & Hove Albion FC",
-          "away_team": "Ipswich Town FC",
-          "pick": "H",
-          "pick_label": "Brighton & Hove Albion FC",
-          "p_win": 0.7436,
-          "implied_odds": 1.34,
-          "signal": "alta",
-          "date": "2026-12-20",
-          "model_spread": null,
-          "house_spread": null,
-          "house_odds": null,
-          "house_implied_pct": null,
-          "edge_pct": null,
-          "house_total": null,
-          "espn_ou": null,
-          "ou_line": null,
-          "ou_pick": null,
-          "pts_home_scored": null,
-          "pts_home_allowed": null,
-          "pts_away_scored": null,
-          "pts_away_allowed": null,
-          "injuries_home": [],
-          "injuries_away": [],
-          "note": "✅ Modelo 74%. Sin bajas importantes. ML FC es la jugada segura (modelo 74%)."
-        },
-        {
-          "home_team": "Sunderland AFC",
-          "away_team": "Crystal Palace FC",
-          "pick": "H",
-          "pick_label": "Sunderland AFC",
-          "p_win": 0.5182,
-          "implied_odds": 1.93,
+          "home_team": "Chelsea FC",
+          "away_team": "Aston Villa FC",
+          "pick": "A",
+          "pick_label": "Aston Villa FC",
+          "p_win": 0.4154,
+          "implied_odds": 2.41,
           "signal": "baja",
-          "date": "2026-12-20",
+          "date": "2026-12-21",
           "model_spread": null,
           "house_spread": null,
           "house_odds": null,
@@ -348,33 +454,7 @@
           "pts_away_allowed": null,
           "injuries_home": [],
           "injuries_away": [],
-          "note": "❌ Modelo 52%. Sin bajas importantes. SKIP — sin edge claro (52%)."
-        },
-        {
-          "home_team": "Nottingham Forest FC",
-          "away_team": "Everton FC",
-          "pick": "H",
-          "pick_label": "Nottingham Forest FC",
-          "p_win": 0.4103,
-          "implied_odds": 2.44,
-          "signal": "baja",
-          "date": "2026-12-20",
-          "model_spread": null,
-          "house_spread": null,
-          "house_odds": null,
-          "house_implied_pct": null,
-          "edge_pct": null,
-          "house_total": null,
-          "espn_ou": null,
-          "ou_line": null,
-          "ou_pick": null,
-          "pts_home_scored": null,
-          "pts_home_allowed": null,
-          "pts_away_scored": null,
-          "pts_away_allowed": null,
-          "injuries_home": [],
-          "injuries_away": [],
-          "note": "❌ Modelo 41%. Sin bajas importantes. SKIP — sin edge claro (41%)."
+          "note": "❌ Modelo 42%. Sin bajas importantes. SKIP — sin edge claro (42%)."
         }
       ],
       "name": "Premier League",
@@ -383,224 +463,20 @@
     "laliga": {
       "status": "ok",
       "metrics": {
-        "accuracy": 0.5294,
-        "logloss": 0.9885,
-        "brier": 0.1927
+        "accuracy": 0.4286,
+        "logloss": 1.0177,
+        "brier": 0.1996
       },
       "picks": [
         {
-          "home_team": "Deportivo Alavés",
-          "away_team": "Elche CF",
-          "pick": "H",
-          "pick_label": "Deportivo Alavés",
-          "p_win": 0.6433,
-          "implied_odds": 1.55,
-          "signal": "media",
-          "date": "2026-12-20",
-          "model_spread": null,
-          "house_spread": null,
-          "house_odds": null,
-          "house_implied_pct": null,
-          "edge_pct": null,
-          "house_total": null,
-          "espn_ou": null,
-          "ou_line": null,
-          "ou_pick": null,
-          "pts_home_scored": null,
-          "pts_home_allowed": null,
-          "pts_away_scored": null,
-          "pts_away_allowed": null,
-          "injuries_home": [],
-          "injuries_away": [],
-          "note": "⚠️ Modelo 64%. Sin bajas importantes. ML Alavés con cautela (modelo 64%)."
-        },
-        {
-          "home_team": "Rayo Vallecano de Madrid",
-          "away_team": "Málaga CF",
-          "pick": "H",
-          "pick_label": "Rayo Vallecano de Madrid",
-          "p_win": 0.6256,
-          "implied_odds": 1.6,
-          "signal": "media",
-          "date": "2026-12-20",
-          "model_spread": null,
-          "house_spread": null,
-          "house_odds": null,
-          "house_implied_pct": null,
-          "edge_pct": null,
-          "house_total": null,
-          "espn_ou": null,
-          "ou_line": null,
-          "ou_pick": null,
-          "pts_home_scored": null,
-          "pts_home_allowed": null,
-          "pts_away_scored": null,
-          "pts_away_allowed": null,
-          "injuries_home": [],
-          "injuries_away": [],
-          "note": "⚠️ Modelo 63%. Sin bajas importantes. ML Madrid con cautela (modelo 63%)."
-        },
-        {
-          "home_team": "RC Deportivo La Coruña",
-          "away_team": "Real Madrid CF",
+          "home_team": "Athletic Club",
+          "away_team": "Real Betis Balompié",
           "pick": "A",
-          "pick_label": "Real Madrid CF",
-          "p_win": 0.6176,
-          "implied_odds": 1.62,
-          "signal": "media",
-          "date": "2026-12-20",
-          "model_spread": null,
-          "house_spread": null,
-          "house_odds": null,
-          "house_implied_pct": null,
-          "edge_pct": null,
-          "house_total": null,
-          "espn_ou": null,
-          "ou_line": null,
-          "ou_pick": null,
-          "pts_home_scored": null,
-          "pts_home_allowed": null,
-          "pts_away_scored": null,
-          "pts_away_allowed": null,
-          "injuries_home": [],
-          "injuries_away": [],
-          "note": "⚠️ Modelo 62%. Sin bajas importantes. ML CF con cautela (modelo 62%)."
-        },
-        {
-          "home_team": "RC Celta de Vigo",
-          "away_team": "Club Atlético de Madrid",
-          "pick": "A",
-          "pick_label": "Club Atlético de Madrid",
-          "p_win": 0.4066,
-          "implied_odds": 2.46,
+          "pick_label": "Real Betis Balompié",
+          "p_win": 0.4678,
+          "implied_odds": 2.14,
           "signal": "baja",
-          "date": "2026-12-20",
-          "model_spread": null,
-          "house_spread": null,
-          "house_odds": null,
-          "house_implied_pct": null,
-          "edge_pct": null,
-          "house_total": null,
-          "espn_ou": null,
-          "ou_line": null,
-          "ou_pick": null,
-          "pts_home_scored": null,
-          "pts_home_allowed": null,
-          "pts_away_scored": null,
-          "pts_away_allowed": null,
-          "injuries_home": [],
-          "injuries_away": [],
-          "note": "❌ Modelo 41%. Sin bajas importantes. SKIP — sin edge claro (41%)."
-        },
-        {
-          "home_team": "Getafe CF",
-          "away_team": "Levante UD",
-          "pick": "H",
-          "pick_label": "Getafe CF",
-          "p_win": 0.3344,
-          "implied_odds": 2.99,
-          "signal": "baja",
-          "date": "2026-12-20",
-          "model_spread": null,
-          "house_spread": null,
-          "house_odds": null,
-          "house_implied_pct": null,
-          "edge_pct": null,
-          "house_total": null,
-          "espn_ou": null,
-          "ou_line": null,
-          "ou_pick": null,
-          "pts_home_scored": null,
-          "pts_home_allowed": null,
-          "pts_away_scored": null,
-          "pts_away_allowed": null,
-          "injuries_home": [],
-          "injuries_away": [],
-          "note": "❌ Modelo 33%. Sin bajas importantes. SKIP — sin edge claro (33%)."
-        }
-      ],
-      "name": "La Liga",
-      "analysis": ""
-    },
-    "ligue1": {
-      "status": "ok",
-      "metrics": {
-        "accuracy": 0.3077,
-        "logloss": 1.1261,
-        "brier": 0.2279
-      },
-      "picks": [],
-      "name": "Ligue 1"
-    },
-    "bundesliga": {
-      "status": "ok",
-      "metrics": {
-        "accuracy": 0.48,
-        "logloss": 1.0561,
-        "brier": 0.2065
-      },
-      "picks": [
-        {
-          "home_team": "FC Schalke 04",
-          "away_team": "Borussia Mönchengladbach",
-          "pick": "H",
-          "pick_label": "FC Schalke 04",
-          "p_win": 0.6292,
-          "implied_odds": 1.59,
-          "signal": "media",
-          "date": "2026-12-20",
-          "model_spread": null,
-          "house_spread": null,
-          "house_odds": null,
-          "house_implied_pct": null,
-          "edge_pct": null,
-          "house_total": null,
-          "espn_ou": null,
-          "ou_line": null,
-          "ou_pick": null,
-          "pts_home_scored": null,
-          "pts_home_allowed": null,
-          "pts_away_scored": null,
-          "pts_away_allowed": null,
-          "injuries_home": [],
-          "injuries_away": [],
-          "note": "⚠️ Modelo 63%. Sin bajas importantes. ML 04 con cautela (modelo 63%)."
-        },
-        {
-          "home_team": "SC Freiburg",
-          "away_team": "VfB Stuttgart",
-          "pick": "H",
-          "pick_label": "SC Freiburg",
-          "p_win": 0.5742,
-          "implied_odds": 1.74,
-          "signal": "baja",
-          "date": "2026-12-20",
-          "model_spread": null,
-          "house_spread": null,
-          "house_odds": null,
-          "house_implied_pct": null,
-          "edge_pct": null,
-          "house_total": null,
-          "espn_ou": null,
-          "ou_line": null,
-          "ou_pick": null,
-          "pts_home_scored": null,
-          "pts_home_allowed": null,
-          "pts_away_scored": null,
-          "pts_away_allowed": null,
-          "injuries_home": [],
-          "injuries_away": [],
-          "note": "❌ Modelo 57%. Sin bajas importantes. SKIP — sin edge claro (57%)."
-        },
-        {
-          "home_team": "1. FC Union Berlin",
-          "away_team": "TSG 1899 Hoffenheim",
-          "pick": "A",
-          "pick_label": "TSG 1899 Hoffenheim",
-          "p_win": 0.4719,
-          "implied_odds": 2.12,
-          "signal": "baja",
-          "date": "2026-12-20",
+          "date": "2026-12-21",
           "model_spread": null,
           "house_spread": null,
           "house_odds": null,
@@ -619,26 +495,46 @@
           "note": "❌ Modelo 47%. Sin bajas importantes. SKIP — sin edge claro (47%)."
         }
       ],
-      "name": "Bundesliga",
+      "name": "La Liga",
       "analysis": ""
+    },
+    "ligue1": {
+      "status": "ok",
+      "metrics": {
+        "accuracy": 0.3077,
+        "logloss": 1.1261,
+        "brier": 0.2279
+      },
+      "picks": [],
+      "name": "Ligue 1"
+    },
+    "bundesliga": {
+      "status": "ok",
+      "metrics": {
+        "accuracy": 0.5385,
+        "logloss": 1.0823,
+        "brier": 0.2117
+      },
+      "picks": [],
+      "name": "Bundesliga"
     },
     "primeira": {
       "status": "ok",
       "metrics": {
-        "accuracy": 0.5,
-        "logloss": 0.9654,
-        "brier": 0.1914
+        "accuracy": 0.5385,
+        "logloss": 0.9742,
+        "brier": 0.1931
       },
       "picks": [
         {
-          "home_team": "CF Estrela da Amadora",
-          "away_team": "CS Marítimo",
-          "pick": "H",
-          "pick_label": "CF Estrela da Amadora",
-          "p_win": 0.4849,
-          "implied_odds": 2.06,
-          "signal": "baja",
-          "date": "2026-12-20",
+          "home_team": "Rio Ave FC",
+          "away_team": "Sport Lisboa e Benfica",
+          "pick": "A",
+          "pick_label": "Sport Lisboa e Benfica",
+          "p_win": 0.7336,
+          "implied_odds": 1.36,
+          "signal": "alta",
+          "date": "2026-12-21",
           "model_spread": null,
           "house_spread": null,
           "house_odds": null,
@@ -654,17 +550,17 @@
           "pts_away_allowed": null,
           "injuries_home": [],
           "injuries_away": [],
-          "note": "❌ Modelo 48%. Sin bajas importantes. SKIP — sin edge claro (48%)."
+          "note": "✅ Modelo 73%. Sin bajas importantes. ML Benfica es la jugada segura (modelo 73%)."
         },
         {
-          "home_team": "CD Nacional",
-          "away_team": "Moreirense FC",
-          "pick": "H",
-          "pick_label": "CD Nacional",
-          "p_win": 0.4832,
-          "implied_odds": 2.07,
-          "signal": "baja",
-          "date": "2026-12-20",
+          "home_team": "FC Famalicão",
+          "away_team": "FC Porto",
+          "pick": "A",
+          "pick_label": "FC Porto",
+          "p_win": 0.6527,
+          "implied_odds": 1.53,
+          "signal": "media",
+          "date": "2026-12-21",
           "model_spread": null,
           "house_spread": null,
           "house_odds": null,
@@ -680,33 +576,7 @@
           "pts_away_allowed": null,
           "injuries_home": [],
           "injuries_away": [],
-          "note": "❌ Modelo 48%. Sin bajas importantes. SKIP — sin edge claro (48%)."
-        },
-        {
-          "home_team": "CD Santa Clara",
-          "away_team": "Vitória SC",
-          "pick": "H",
-          "pick_label": "CD Santa Clara",
-          "p_win": 0.4611,
-          "implied_odds": 2.17,
-          "signal": "baja",
-          "date": "2026-12-20",
-          "model_spread": null,
-          "house_spread": null,
-          "house_odds": null,
-          "house_implied_pct": null,
-          "edge_pct": null,
-          "house_total": null,
-          "espn_ou": null,
-          "ou_line": null,
-          "ou_pick": null,
-          "pts_home_scored": null,
-          "pts_home_allowed": null,
-          "pts_away_scored": null,
-          "pts_away_allowed": null,
-          "injuries_home": [],
-          "injuries_away": [],
-          "note": "❌ Modelo 46%. Sin bajas importantes. SKIP — sin edge claro (46%)."
+          "note": "⚠️ Modelo 65%. Sin bajas importantes. ML Porto con cautela (modelo 65%)."
         }
       ],
       "name": "Primeira Liga",
@@ -725,304 +595,162 @@
   },
   "parlays": {
     "by_sport": {
-      "nhl": {
+      "nba": {
         "cuota_3": {
           "legs": [
             {
-              "sport": "nhl",
-              "match": "Chicago Blackhawks vs Ottawa Senators",
-              "pick": "Chicago Blackhawks",
-              "p_win": 0.521,
-              "implied_odds": 1.92
+              "sport": "nba",
+              "match": "New Orleans Pelicans vs Memphis Grizzlies",
+              "pick": "Memphis Grizzlies",
+              "p_win": 0.791,
+              "implied_odds": 1.26
             },
             {
-              "sport": "nhl",
-              "match": "Boston Bruins vs Philadelphia Flyers",
-              "pick": "Boston Bruins",
-              "p_win": 0.521,
-              "implied_odds": 1.92
-            }
-          ],
-          "total_odds": 3.69,
-          "combined_prob": 0.2714,
-          "n_legs": 2
-        },
-        "cuota_4": {
-          "legs": [
-            {
-              "sport": "nhl",
-              "match": "Chicago Blackhawks vs Ottawa Senators",
-              "pick": "Chicago Blackhawks",
-              "p_win": 0.521,
-              "implied_odds": 1.92
+              "sport": "nba",
+              "match": "San Antonio Spurs vs Milwaukee Bucks",
+              "pick": "San Antonio Spurs",
+              "p_win": 0.7572,
+              "implied_odds": 1.32
             },
             {
-              "sport": "nhl",
-              "match": "Boston Bruins vs Philadelphia Flyers",
-              "pick": "Boston Bruins",
-              "p_win": 0.521,
-              "implied_odds": 1.92
-            }
-          ],
-          "total_odds": 3.69,
-          "combined_prob": 0.2714,
-          "n_legs": 2
-        },
-        "cuota_5": {
-          "legs": [
-            {
-              "sport": "nhl",
-              "match": "Chicago Blackhawks vs Ottawa Senators",
-              "pick": "Chicago Blackhawks",
-              "p_win": 0.521,
-              "implied_odds": 1.92
-            },
-            {
-              "sport": "nhl",
-              "match": "Boston Bruins vs Philadelphia Flyers",
-              "pick": "Boston Bruins",
-              "p_win": 0.521,
-              "implied_odds": 1.92
-            }
-          ],
-          "total_odds": 3.69,
-          "combined_prob": 0.2714,
-          "n_legs": 2
-        },
-        "cuota_6": {
-          "legs": [
-            {
-              "sport": "nhl",
-              "match": "Chicago Blackhawks vs Ottawa Senators",
-              "pick": "Chicago Blackhawks",
-              "p_win": 0.521,
-              "implied_odds": 1.92
-            },
-            {
-              "sport": "nhl",
-              "match": "Boston Bruins vs Philadelphia Flyers",
-              "pick": "Boston Bruins",
-              "p_win": 0.521,
-              "implied_odds": 1.92
-            },
-            {
-              "sport": "nhl",
-              "match": "Detroit Red Wings vs Tampa Bay Lightning",
-              "pick": "Detroit Red Wings",
-              "p_win": 0.521,
-              "implied_odds": 1.92
-            }
-          ],
-          "total_odds": 7.08,
-          "combined_prob": 0.1414,
-          "n_legs": 3
-        },
-        "cuota_10": {
-          "legs": [
-            {
-              "sport": "nhl",
-              "match": "Chicago Blackhawks vs Ottawa Senators",
-              "pick": "Chicago Blackhawks",
-              "p_win": 0.521,
-              "implied_odds": 1.92
-            },
-            {
-              "sport": "nhl",
-              "match": "Boston Bruins vs Philadelphia Flyers",
-              "pick": "Boston Bruins",
-              "p_win": 0.521,
-              "implied_odds": 1.92
-            },
-            {
-              "sport": "nhl",
-              "match": "Detroit Red Wings vs Tampa Bay Lightning",
-              "pick": "Detroit Red Wings",
-              "p_win": 0.521,
-              "implied_odds": 1.92
-            }
-          ],
-          "total_odds": 7.08,
-          "combined_prob": 0.1414,
-          "n_legs": 3
-        },
-        "cuota_20": {
-          "legs": [
-            {
-              "sport": "nhl",
-              "match": "Chicago Blackhawks vs Ottawa Senators",
-              "pick": "Chicago Blackhawks",
-              "p_win": 0.521,
-              "implied_odds": 1.92
-            },
-            {
-              "sport": "nhl",
-              "match": "Boston Bruins vs Philadelphia Flyers",
-              "pick": "Boston Bruins",
-              "p_win": 0.521,
-              "implied_odds": 1.92
-            },
-            {
-              "sport": "nhl",
-              "match": "Detroit Red Wings vs Tampa Bay Lightning",
-              "pick": "Detroit Red Wings",
-              "p_win": 0.521,
-              "implied_odds": 1.92
-            },
-            {
-              "sport": "nhl",
-              "match": "Winnipeg Jets vs Dallas Stars",
-              "pick": "Winnipeg Jets",
-              "p_win": 0.521,
-              "implied_odds": 1.92
-            },
-            {
-              "sport": "nhl",
-              "match": "Buffalo Sabres vs Los Angeles Kings",
-              "pick": "Buffalo Sabres",
-              "p_win": 0.521,
-              "implied_odds": 1.92
-            }
-          ],
-          "total_odds": 26.09,
-          "combined_prob": 0.0384,
-          "n_legs": 5
-        }
-      },
-      "soccer": {
-        "cuota_3": {
-          "legs": [
-            {
-              "sport": "laliga",
-              "match": "Deportivo Alavés vs Elche CF",
-              "pick": "Deportivo Alavés",
-              "p_win": 0.6433,
-              "implied_odds": 1.55
-            },
-            {
-              "sport": "epl",
-              "match": "Sunderland AFC vs Crystal Palace FC",
-              "pick": "Sunderland AFC",
-              "p_win": 0.5182,
-              "implied_odds": 1.93
+              "sport": "nba",
+              "match": "LA Clippers vs Denver Nuggets",
+              "pick": "Denver Nuggets",
+              "p_win": 0.5552,
+              "implied_odds": 1.8
             }
           ],
           "total_odds": 2.99,
-          "combined_prob": 0.3334,
-          "n_legs": 2
+          "combined_prob": 0.3325,
+          "n_legs": 3
         },
         "cuota_4": {
           "legs": [
             {
-              "sport": "epl",
-              "match": "Sunderland AFC vs Crystal Palace FC",
-              "pick": "Sunderland AFC",
-              "p_win": 0.5182,
-              "implied_odds": 1.93
+              "sport": "nba",
+              "match": "Orlando Magic vs Sacramento Kings",
+              "pick": "Orlando Magic",
+              "p_win": 0.6861,
+              "implied_odds": 1.46
             },
             {
-              "sport": "primeira",
-              "match": "CD Nacional vs Moreirense FC",
-              "pick": "CD Nacional",
-              "p_win": 0.4832,
-              "implied_odds": 2.07
+              "sport": "nba",
+              "match": "Charlotte Hornets vs Philadelphia 76ers",
+              "pick": "Philadelphia 76ers",
+              "p_win": 0.6523,
+              "implied_odds": 1.53
+            },
+            {
+              "sport": "nba",
+              "match": "Minnesota Timberwolves vs Phoenix Suns",
+              "pick": "Minnesota Timberwolves",
+              "p_win": 0.5595,
+              "implied_odds": 1.79
             }
           ],
           "total_odds": 4.0,
           "combined_prob": 0.2504,
-          "n_legs": 2
+          "n_legs": 3
         },
         "cuota_5": {
           "legs": [
             {
-              "sport": "laliga",
-              "match": "Rayo Vallecano de Madrid vs Málaga CF",
-              "pick": "Rayo Vallecano de Madrid",
-              "p_win": 0.6256,
-              "implied_odds": 1.6
+              "sport": "nba",
+              "match": "Orlando Magic vs Sacramento Kings",
+              "pick": "Orlando Magic",
+              "p_win": 0.6861,
+              "implied_odds": 1.46
             },
             {
-              "sport": "laliga",
-              "match": "RC Deportivo La Coruña vs Real Madrid CF",
-              "pick": "Real Madrid CF",
-              "p_win": 0.6176,
-              "implied_odds": 1.62
+              "sport": "nba",
+              "match": "Minnesota Timberwolves vs Phoenix Suns",
+              "pick": "Minnesota Timberwolves",
+              "p_win": 0.5595,
+              "implied_odds": 1.79
             },
             {
-              "sport": "epl",
-              "match": "Sunderland AFC vs Crystal Palace FC",
-              "pick": "Sunderland AFC",
-              "p_win": 0.5182,
-              "implied_odds": 1.93
+              "sport": "nba",
+              "match": "Miami Heat vs Chicago Bulls",
+              "pick": "Miami Heat",
+              "p_win": 0.5203,
+              "implied_odds": 1.92
             }
           ],
-          "total_odds": 5.0,
-          "combined_prob": 0.2002,
+          "total_odds": 5.02,
+          "combined_prob": 0.1997,
           "n_legs": 3
         },
         "cuota_6": {
           "legs": [
             {
-              "sport": "bundesliga",
-              "match": "FC Schalke 04 vs Borussia Mönchengladbach",
-              "pick": "FC Schalke 04",
-              "p_win": 0.6292,
-              "implied_odds": 1.59
+              "sport": "nba",
+              "match": "San Antonio Spurs vs Milwaukee Bucks",
+              "pick": "San Antonio Spurs",
+              "p_win": 0.7572,
+              "implied_odds": 1.32
             },
             {
-              "sport": "bundesliga",
-              "match": "SC Freiburg vs VfB Stuttgart",
-              "pick": "SC Freiburg",
-              "p_win": 0.5742,
-              "implied_odds": 1.74
+              "sport": "nba",
+              "match": "Charlotte Hornets vs Philadelphia 76ers",
+              "pick": "Philadelphia 76ers",
+              "p_win": 0.6523,
+              "implied_odds": 1.53
             },
             {
-              "sport": "primeira",
-              "match": "CD Santa Clara vs Vitória SC",
-              "pick": "CD Santa Clara",
-              "p_win": 0.4611,
-              "implied_odds": 2.17
+              "sport": "nba",
+              "match": "Los Angeles Lakers vs Indiana Pacers",
+              "pick": "Los Angeles Lakers",
+              "p_win": 0.6014,
+              "implied_odds": 1.66
+            },
+            {
+              "sport": "nba",
+              "match": "Minnesota Timberwolves vs Phoenix Suns",
+              "pick": "Minnesota Timberwolves",
+              "p_win": 0.5595,
+              "implied_odds": 1.79
             }
           ],
           "total_odds": 6.0,
-          "combined_prob": 0.1666,
-          "n_legs": 3
+          "combined_prob": 0.1662,
+          "n_legs": 4
         },
         "cuota_10": {
           "legs": [
             {
-              "sport": "epl",
-              "match": "Arsenal FC vs Manchester United FC",
-              "pick": "Arsenal FC",
-              "p_win": 0.8141,
-              "implied_odds": 1.23
+              "sport": "nba",
+              "match": "New Orleans Pelicans vs Memphis Grizzlies",
+              "pick": "Memphis Grizzlies",
+              "p_win": 0.791,
+              "implied_odds": 1.26
             },
             {
-              "sport": "laliga",
-              "match": "Deportivo Alavés vs Elche CF",
-              "pick": "Deportivo Alavés",
-              "p_win": 0.6433,
-              "implied_odds": 1.55
+              "sport": "nba",
+              "match": "Orlando Magic vs Sacramento Kings",
+              "pick": "Orlando Magic",
+              "p_win": 0.6861,
+              "implied_odds": 1.46
             },
             {
-              "sport": "bundesliga",
-              "match": "FC Schalke 04 vs Borussia Mönchengladbach",
-              "pick": "FC Schalke 04",
-              "p_win": 0.6292,
-              "implied_odds": 1.59
+              "sport": "nba",
+              "match": "Brooklyn Nets vs Portland Trail Blazers",
+              "pick": "Portland Trail Blazers",
+              "p_win": 0.6331,
+              "implied_odds": 1.58
             },
             {
-              "sport": "laliga",
-              "match": "Rayo Vallecano de Madrid vs Málaga CF",
-              "pick": "Rayo Vallecano de Madrid",
-              "p_win": 0.6256,
-              "implied_odds": 1.6
+              "sport": "nba",
+              "match": "Minnesota Timberwolves vs Phoenix Suns",
+              "pick": "Minnesota Timberwolves",
+              "p_win": 0.5595,
+              "implied_odds": 1.79
             },
             {
-              "sport": "primeira",
-              "match": "CF Estrela da Amadora vs CS Marítimo",
-              "pick": "CF Estrela da Amadora",
-              "p_win": 0.4849,
-              "implied_odds": 2.06
+              "sport": "nba",
+              "match": "Miami Heat vs Chicago Bulls",
+              "pick": "Miami Heat",
+              "p_win": 0.5203,
+              "implied_odds": 1.92
             }
           ],
           "total_odds": 9.99,
@@ -1032,51 +760,384 @@
         "cuota_20": {
           "legs": [
             {
-              "sport": "epl",
-              "match": "Arsenal FC vs Manchester United FC",
-              "pick": "Arsenal FC",
-              "p_win": 0.8141,
-              "implied_odds": 1.23
+              "sport": "nba",
+              "match": "New Orleans Pelicans vs Memphis Grizzlies",
+              "pick": "Memphis Grizzlies",
+              "p_win": 0.791,
+              "implied_odds": 1.26
             },
             {
-              "sport": "epl",
-              "match": "Brighton & Hove Albion FC vs Ipswich Town FC",
-              "pick": "Brighton & Hove Albion FC",
-              "p_win": 0.7436,
-              "implied_odds": 1.34
+              "sport": "nba",
+              "match": "San Antonio Spurs vs Milwaukee Bucks",
+              "pick": "San Antonio Spurs",
+              "p_win": 0.7572,
+              "implied_odds": 1.32
             },
             {
-              "sport": "bundesliga",
-              "match": "FC Schalke 04 vs Borussia Mönchengladbach",
-              "pick": "FC Schalke 04",
-              "p_win": 0.6292,
-              "implied_odds": 1.59
+              "sport": "nba",
+              "match": "Cleveland Cavaliers vs New York Knicks",
+              "pick": "Cleveland Cavaliers",
+              "p_win": 0.6819,
+              "implied_odds": 1.47
             },
             {
-              "sport": "bundesliga",
-              "match": "SC Freiburg vs VfB Stuttgart",
-              "pick": "SC Freiburg",
-              "p_win": 0.5742,
-              "implied_odds": 1.74
+              "sport": "nba",
+              "match": "Charlotte Hornets vs Philadelphia 76ers",
+              "pick": "Philadelphia 76ers",
+              "p_win": 0.6523,
+              "implied_odds": 1.53
             },
             {
-              "sport": "primeira",
-              "match": "CD Nacional vs Moreirense FC",
-              "pick": "CD Nacional",
-              "p_win": 0.4832,
-              "implied_odds": 2.07
+              "sport": "nba",
+              "match": "Los Angeles Lakers vs Indiana Pacers",
+              "pick": "Los Angeles Lakers",
+              "p_win": 0.6014,
+              "implied_odds": 1.66
             },
             {
-              "sport": "bundesliga",
-              "match": "1. FC Union Berlin vs TSG 1899 Hoffenheim",
-              "pick": "TSG 1899 Hoffenheim",
-              "p_win": 0.4719,
-              "implied_odds": 2.12
+              "sport": "nba",
+              "match": "Minnesota Timberwolves vs Phoenix Suns",
+              "pick": "Minnesota Timberwolves",
+              "p_win": 0.5595,
+              "implied_odds": 1.79
+            },
+            {
+              "sport": "nba",
+              "match": "LA Clippers vs Denver Nuggets",
+              "pick": "Denver Nuggets",
+              "p_win": 0.5552,
+              "implied_odds": 1.8
             }
           ],
           "total_odds": 20.01,
-          "combined_prob": 0.0499,
-          "n_legs": 6
+          "combined_prob": 0.0498,
+          "n_legs": 7
+        }
+      },
+      "nhl": {
+        "cuota_3": {
+          "legs": [
+            {
+              "sport": "nhl",
+              "match": "Toronto Maple Leafs vs Washington Capitals",
+              "pick": "Toronto Maple Leafs",
+              "p_win": 0.5217,
+              "implied_odds": 1.92
+            },
+            {
+              "sport": "nhl",
+              "match": "Florida Panthers vs St. Louis Blues",
+              "pick": "Florida Panthers",
+              "p_win": 0.5217,
+              "implied_odds": 1.92
+            }
+          ],
+          "total_odds": 3.69,
+          "combined_prob": 0.2722,
+          "n_legs": 2
+        },
+        "cuota_4": {
+          "legs": [
+            {
+              "sport": "nhl",
+              "match": "Toronto Maple Leafs vs Washington Capitals",
+              "pick": "Toronto Maple Leafs",
+              "p_win": 0.5217,
+              "implied_odds": 1.92
+            },
+            {
+              "sport": "nhl",
+              "match": "Florida Panthers vs St. Louis Blues",
+              "pick": "Florida Panthers",
+              "p_win": 0.5217,
+              "implied_odds": 1.92
+            }
+          ],
+          "total_odds": 3.69,
+          "combined_prob": 0.2722,
+          "n_legs": 2
+        },
+        "cuota_5": {
+          "legs": [
+            {
+              "sport": "nhl",
+              "match": "Toronto Maple Leafs vs Washington Capitals",
+              "pick": "Toronto Maple Leafs",
+              "p_win": 0.5217,
+              "implied_odds": 1.92
+            },
+            {
+              "sport": "nhl",
+              "match": "Florida Panthers vs St. Louis Blues",
+              "pick": "Florida Panthers",
+              "p_win": 0.5217,
+              "implied_odds": 1.92
+            }
+          ],
+          "total_odds": 3.69,
+          "combined_prob": 0.2722,
+          "n_legs": 2
+        },
+        "cuota_6": {
+          "legs": [
+            {
+              "sport": "nhl",
+              "match": "Toronto Maple Leafs vs Washington Capitals",
+              "pick": "Toronto Maple Leafs",
+              "p_win": 0.5217,
+              "implied_odds": 1.92
+            },
+            {
+              "sport": "nhl",
+              "match": "Florida Panthers vs St. Louis Blues",
+              "pick": "Florida Panthers",
+              "p_win": 0.5217,
+              "implied_odds": 1.92
+            },
+            {
+              "sport": "nhl",
+              "match": "Philadelphia Flyers vs Columbus Blue Jackets",
+              "pick": "Philadelphia Flyers",
+              "p_win": 0.5217,
+              "implied_odds": 1.92
+            }
+          ],
+          "total_odds": 7.08,
+          "combined_prob": 0.142,
+          "n_legs": 3
+        },
+        "cuota_10": {
+          "legs": [
+            {
+              "sport": "nhl",
+              "match": "Toronto Maple Leafs vs Washington Capitals",
+              "pick": "Toronto Maple Leafs",
+              "p_win": 0.5217,
+              "implied_odds": 1.92
+            },
+            {
+              "sport": "nhl",
+              "match": "Florida Panthers vs St. Louis Blues",
+              "pick": "Florida Panthers",
+              "p_win": 0.5217,
+              "implied_odds": 1.92
+            },
+            {
+              "sport": "nhl",
+              "match": "Philadelphia Flyers vs Columbus Blue Jackets",
+              "pick": "Philadelphia Flyers",
+              "p_win": 0.5217,
+              "implied_odds": 1.92
+            }
+          ],
+          "total_odds": 7.08,
+          "combined_prob": 0.142,
+          "n_legs": 3
+        },
+        "cuota_20": {
+          "legs": [
+            {
+              "sport": "nhl",
+              "match": "Toronto Maple Leafs vs Washington Capitals",
+              "pick": "Toronto Maple Leafs",
+              "p_win": 0.5217,
+              "implied_odds": 1.92
+            },
+            {
+              "sport": "nhl",
+              "match": "Florida Panthers vs St. Louis Blues",
+              "pick": "Florida Panthers",
+              "p_win": 0.5217,
+              "implied_odds": 1.92
+            },
+            {
+              "sport": "nhl",
+              "match": "Philadelphia Flyers vs Columbus Blue Jackets",
+              "pick": "Philadelphia Flyers",
+              "p_win": 0.5217,
+              "implied_odds": 1.92
+            },
+            {
+              "sport": "nhl",
+              "match": "Vancouver Canucks vs Utah Mammoth",
+              "pick": "Vancouver Canucks",
+              "p_win": 0.5217,
+              "implied_odds": 1.92
+            },
+            {
+              "sport": "nhl",
+              "match": "Vegas Golden Knights vs Carolina Hurricanes",
+              "pick": "Vegas Golden Knights",
+              "p_win": 0.5217,
+              "implied_odds": 1.92
+            }
+          ],
+          "total_odds": 26.09,
+          "combined_prob": 0.0386,
+          "n_legs": 5
+        }
+      },
+      "soccer": {
+        "cuota_3": {
+          "legs": [
+            {
+              "sport": "primeira",
+              "match": "Rio Ave FC vs Sport Lisboa e Benfica",
+              "pick": "Sport Lisboa e Benfica",
+              "p_win": 0.7336,
+              "implied_odds": 1.36
+            },
+            {
+              "sport": "laliga",
+              "match": "Athletic Club vs Real Betis Balompié",
+              "pick": "Real Betis Balompié",
+              "p_win": 0.4678,
+              "implied_odds": 2.14
+            }
+          ],
+          "total_odds": 2.91,
+          "combined_prob": 0.3432,
+          "n_legs": 2
+        },
+        "cuota_4": {
+          "legs": [
+            {
+              "sport": "primeira",
+              "match": "FC Famalicão vs FC Porto",
+              "pick": "FC Porto",
+              "p_win": 0.6527,
+              "implied_odds": 1.53
+            },
+            {
+              "sport": "epl",
+              "match": "Chelsea FC vs Aston Villa FC",
+              "pick": "Aston Villa FC",
+              "p_win": 0.4154,
+              "implied_odds": 2.41
+            }
+          ],
+          "total_odds": 3.69,
+          "combined_prob": 0.2711,
+          "n_legs": 2
+        },
+        "cuota_5": {
+          "legs": [
+            {
+              "sport": "primeira",
+              "match": "Rio Ave FC vs Sport Lisboa e Benfica",
+              "pick": "Sport Lisboa e Benfica",
+              "p_win": 0.7336,
+              "implied_odds": 1.36
+            },
+            {
+              "sport": "primeira",
+              "match": "FC Famalicão vs FC Porto",
+              "pick": "FC Porto",
+              "p_win": 0.6527,
+              "implied_odds": 1.53
+            },
+            {
+              "sport": "epl",
+              "match": "Chelsea FC vs Aston Villa FC",
+              "pick": "Aston Villa FC",
+              "p_win": 0.4154,
+              "implied_odds": 2.41
+            }
+          ],
+          "total_odds": 5.01,
+          "combined_prob": 0.1989,
+          "n_legs": 3
+        },
+        "cuota_6": {
+          "legs": [
+            {
+              "sport": "laliga",
+              "match": "Athletic Club vs Real Betis Balompié",
+              "pick": "Real Betis Balompié",
+              "p_win": 0.4678,
+              "implied_odds": 2.14
+            },
+            {
+              "sport": "epl",
+              "match": "Chelsea FC vs Aston Villa FC",
+              "pick": "Aston Villa FC",
+              "p_win": 0.4154,
+              "implied_odds": 2.41
+            }
+          ],
+          "total_odds": 5.16,
+          "combined_prob": 0.1943,
+          "n_legs": 2
+        },
+        "cuota_10": {
+          "legs": [
+            {
+              "sport": "primeira",
+              "match": "Rio Ave FC vs Sport Lisboa e Benfica",
+              "pick": "Sport Lisboa e Benfica",
+              "p_win": 0.7336,
+              "implied_odds": 1.36
+            },
+            {
+              "sport": "primeira",
+              "match": "FC Famalicão vs FC Porto",
+              "pick": "FC Porto",
+              "p_win": 0.6527,
+              "implied_odds": 1.53
+            },
+            {
+              "sport": "laliga",
+              "match": "Athletic Club vs Real Betis Balompié",
+              "pick": "Real Betis Balompié",
+              "p_win": 0.4678,
+              "implied_odds": 2.14
+            },
+            {
+              "sport": "epl",
+              "match": "Chelsea FC vs Aston Villa FC",
+              "pick": "Aston Villa FC",
+              "p_win": 0.4154,
+              "implied_odds": 2.41
+            }
+          ],
+          "total_odds": 10.73,
+          "combined_prob": 0.093,
+          "n_legs": 4
+        },
+        "cuota_20": {
+          "legs": [
+            {
+              "sport": "primeira",
+              "match": "Rio Ave FC vs Sport Lisboa e Benfica",
+              "pick": "Sport Lisboa e Benfica",
+              "p_win": 0.7336,
+              "implied_odds": 1.36
+            },
+            {
+              "sport": "primeira",
+              "match": "FC Famalicão vs FC Porto",
+              "pick": "FC Porto",
+              "p_win": 0.6527,
+              "implied_odds": 1.53
+            },
+            {
+              "sport": "laliga",
+              "match": "Athletic Club vs Real Betis Balompié",
+              "pick": "Real Betis Balompié",
+              "p_win": 0.4678,
+              "implied_odds": 2.14
+            },
+            {
+              "sport": "epl",
+              "match": "Chelsea FC vs Aston Villa FC",
+              "pick": "Aston Villa FC",
+              "p_win": 0.4154,
+              "implied_odds": 2.41
+            }
+          ],
+          "total_odds": 10.73,
+          "combined_prob": 0.093,
+          "n_legs": 4
         }
       }
     },
@@ -1084,191 +1145,219 @@
       "cuota_3": {
         "legs": [
           {
-            "sport": "laliga",
-            "match": "Deportivo Alavés vs Elche CF",
-            "pick": "Deportivo Alavés",
-            "p_win": 0.6433,
-            "implied_odds": 1.55
+            "sport": "nba",
+            "match": "New Orleans Pelicans vs Memphis Grizzlies",
+            "pick": "Memphis Grizzlies",
+            "p_win": 0.791,
+            "implied_odds": 1.26
           },
           {
-            "sport": "nhl",
-            "match": "Chicago Blackhawks vs Ottawa Senators",
-            "pick": "Chicago Blackhawks",
-            "p_win": 0.521,
-            "implied_odds": 1.92
+            "sport": "nba",
+            "match": "San Antonio Spurs vs Milwaukee Bucks",
+            "pick": "San Antonio Spurs",
+            "p_win": 0.7572,
+            "implied_odds": 1.32
+          },
+          {
+            "sport": "nba",
+            "match": "LA Clippers vs Denver Nuggets",
+            "pick": "Denver Nuggets",
+            "p_win": 0.5552,
+            "implied_odds": 1.8
           }
         ],
-        "total_odds": 2.98,
-        "combined_prob": 0.3352,
-        "n_legs": 2
+        "total_odds": 2.99,
+        "combined_prob": 0.3325,
+        "n_legs": 3
       },
       "cuota_4": {
         "legs": [
           {
-            "sport": "laliga",
-            "match": "Deportivo Alavés vs Elche CF",
-            "pick": "Deportivo Alavés",
-            "p_win": 0.6433,
-            "implied_odds": 1.55
+            "sport": "nba",
+            "match": "Orlando Magic vs Sacramento Kings",
+            "pick": "Orlando Magic",
+            "p_win": 0.6861,
+            "implied_odds": 1.46
           },
           {
-            "sport": "bundesliga",
-            "match": "FC Schalke 04 vs Borussia Mönchengladbach",
-            "pick": "FC Schalke 04",
-            "p_win": 0.6292,
-            "implied_odds": 1.59
+            "sport": "primeira",
+            "match": "FC Famalicão vs FC Porto",
+            "pick": "FC Porto",
+            "p_win": 0.6527,
+            "implied_odds": 1.53
           },
           {
-            "sport": "laliga",
-            "match": "RC Deportivo La Coruña vs Real Madrid CF",
-            "pick": "Real Madrid CF",
-            "p_win": 0.6176,
-            "implied_odds": 1.62
+            "sport": "nba",
+            "match": "Minnesota Timberwolves vs Phoenix Suns",
+            "pick": "Minnesota Timberwolves",
+            "p_win": 0.5595,
+            "implied_odds": 1.79
           }
         ],
-        "total_odds": 3.99,
-        "combined_prob": 0.25,
+        "total_odds": 4.0,
+        "combined_prob": 0.2506,
         "n_legs": 3
       },
       "cuota_5": {
         "legs": [
           {
-            "sport": "laliga",
-            "match": "Rayo Vallecano de Madrid vs Málaga CF",
-            "pick": "Rayo Vallecano de Madrid",
-            "p_win": 0.6256,
-            "implied_odds": 1.6
+            "sport": "nba",
+            "match": "Orlando Magic vs Sacramento Kings",
+            "pick": "Orlando Magic",
+            "p_win": 0.6861,
+            "implied_odds": 1.46
           },
           {
-            "sport": "laliga",
-            "match": "RC Deportivo La Coruña vs Real Madrid CF",
-            "pick": "Real Madrid CF",
-            "p_win": 0.6176,
-            "implied_odds": 1.62
+            "sport": "nba",
+            "match": "Minnesota Timberwolves vs Phoenix Suns",
+            "pick": "Minnesota Timberwolves",
+            "p_win": 0.5595,
+            "implied_odds": 1.79
           },
           {
             "sport": "nhl",
-            "match": "Chicago Blackhawks vs Ottawa Senators",
-            "pick": "Chicago Blackhawks",
-            "p_win": 0.521,
+            "match": "Toronto Maple Leafs vs Washington Capitals",
+            "pick": "Toronto Maple Leafs",
+            "p_win": 0.5217,
             "implied_odds": 1.92
           }
         ],
-        "total_odds": 4.98,
-        "combined_prob": 0.2013,
+        "total_odds": 5.02,
+        "combined_prob": 0.2003,
         "n_legs": 3
       },
       "cuota_6": {
         "legs": [
           {
-            "sport": "epl",
-            "match": "Brighton & Hove Albion FC vs Ipswich Town FC",
-            "pick": "Brighton & Hove Albion FC",
-            "p_win": 0.7436,
-            "implied_odds": 1.34
+            "sport": "nba",
+            "match": "San Antonio Spurs vs Milwaukee Bucks",
+            "pick": "San Antonio Spurs",
+            "p_win": 0.7572,
+            "implied_odds": 1.32
           },
           {
-            "sport": "bundesliga",
-            "match": "FC Schalke 04 vs Borussia Mönchengladbach",
-            "pick": "FC Schalke 04",
-            "p_win": 0.6292,
-            "implied_odds": 1.59
+            "sport": "primeira",
+            "match": "FC Famalicão vs FC Porto",
+            "pick": "FC Porto",
+            "p_win": 0.6527,
+            "implied_odds": 1.53
           },
           {
-            "sport": "laliga",
-            "match": "RC Deportivo La Coruña vs Real Madrid CF",
-            "pick": "Real Madrid CF",
-            "p_win": 0.6176,
-            "implied_odds": 1.62
+            "sport": "nba",
+            "match": "Los Angeles Lakers vs Indiana Pacers",
+            "pick": "Los Angeles Lakers",
+            "p_win": 0.6014,
+            "implied_odds": 1.66
           },
           {
-            "sport": "bundesliga",
-            "match": "SC Freiburg vs VfB Stuttgart",
-            "pick": "SC Freiburg",
-            "p_win": 0.5742,
-            "implied_odds": 1.74
+            "sport": "nba",
+            "match": "Minnesota Timberwolves vs Phoenix Suns",
+            "pick": "Minnesota Timberwolves",
+            "p_win": 0.5595,
+            "implied_odds": 1.79
           }
         ],
-        "total_odds": 6.01,
-        "combined_prob": 0.1659,
+        "total_odds": 6.0,
+        "combined_prob": 0.1663,
         "n_legs": 4
       },
       "cuota_10": {
         "legs": [
           {
-            "sport": "laliga",
-            "match": "Deportivo Alavés vs Elche CF",
-            "pick": "Deportivo Alavés",
-            "p_win": 0.6433,
-            "implied_odds": 1.55
+            "sport": "primeira",
+            "match": "Rio Ave FC vs Sport Lisboa e Benfica",
+            "pick": "Sport Lisboa e Benfica",
+            "p_win": 0.7336,
+            "implied_odds": 1.36
           },
           {
-            "sport": "bundesliga",
-            "match": "SC Freiburg vs VfB Stuttgart",
-            "pick": "SC Freiburg",
-            "p_win": 0.5742,
-            "implied_odds": 1.74
+            "sport": "nba",
+            "match": "Orlando Magic vs Sacramento Kings",
+            "pick": "Orlando Magic",
+            "p_win": 0.6861,
+            "implied_odds": 1.46
+          },
+          {
+            "sport": "nba",
+            "match": "Brooklyn Nets vs Portland Trail Blazers",
+            "pick": "Portland Trail Blazers",
+            "p_win": 0.6331,
+            "implied_odds": 1.58
+          },
+          {
+            "sport": "nba",
+            "match": "Los Angeles Lakers vs Indiana Pacers",
+            "pick": "Los Angeles Lakers",
+            "p_win": 0.6014,
+            "implied_odds": 1.66
           },
           {
             "sport": "nhl",
-            "match": "Chicago Blackhawks vs Ottawa Senators",
-            "pick": "Chicago Blackhawks",
-            "p_win": 0.521,
-            "implied_odds": 1.92
-          },
-          {
-            "sport": "nhl",
-            "match": "Boston Bruins vs Philadelphia Flyers",
-            "pick": "Boston Bruins",
-            "p_win": 0.521,
+            "match": "Toronto Maple Leafs vs Washington Capitals",
+            "pick": "Toronto Maple Leafs",
+            "p_win": 0.5217,
             "implied_odds": 1.92
           }
         ],
-        "total_odds": 9.94,
-        "combined_prob": 0.1003,
-        "n_legs": 4
+        "total_odds": 10.0,
+        "combined_prob": 0.1,
+        "n_legs": 5
       },
       "cuota_20": {
         "legs": [
           {
-            "sport": "laliga",
-            "match": "RC Deportivo La Coruña vs Real Madrid CF",
-            "pick": "Real Madrid CF",
-            "p_win": 0.6176,
-            "implied_odds": 1.62
+            "sport": "nba",
+            "match": "New Orleans Pelicans vs Memphis Grizzlies",
+            "pick": "Memphis Grizzlies",
+            "p_win": 0.791,
+            "implied_odds": 1.26
           },
           {
-            "sport": "bundesliga",
-            "match": "SC Freiburg vs VfB Stuttgart",
-            "pick": "SC Freiburg",
-            "p_win": 0.5742,
-            "implied_odds": 1.74
+            "sport": "nba",
+            "match": "San Antonio Spurs vs Milwaukee Bucks",
+            "pick": "San Antonio Spurs",
+            "p_win": 0.7572,
+            "implied_odds": 1.32
           },
           {
-            "sport": "nhl",
-            "match": "Chicago Blackhawks vs Ottawa Senators",
-            "pick": "Chicago Blackhawks",
-            "p_win": 0.521,
-            "implied_odds": 1.92
+            "sport": "nba",
+            "match": "Cleveland Cavaliers vs New York Knicks",
+            "pick": "Cleveland Cavaliers",
+            "p_win": 0.6819,
+            "implied_odds": 1.47
           },
           {
-            "sport": "nhl",
-            "match": "Boston Bruins vs Philadelphia Flyers",
-            "pick": "Boston Bruins",
-            "p_win": 0.521,
-            "implied_odds": 1.92
+            "sport": "primeira",
+            "match": "FC Famalicão vs FC Porto",
+            "pick": "FC Porto",
+            "p_win": 0.6527,
+            "implied_odds": 1.53
           },
           {
-            "sport": "nhl",
-            "match": "Detroit Red Wings vs Tampa Bay Lightning",
-            "pick": "Detroit Red Wings",
-            "p_win": 0.521,
-            "implied_odds": 1.92
+            "sport": "nba",
+            "match": "Los Angeles Lakers vs Indiana Pacers",
+            "pick": "Los Angeles Lakers",
+            "p_win": 0.6014,
+            "implied_odds": 1.66
+          },
+          {
+            "sport": "nba",
+            "match": "Minnesota Timberwolves vs Phoenix Suns",
+            "pick": "Minnesota Timberwolves",
+            "p_win": 0.5595,
+            "implied_odds": 1.79
+          },
+          {
+            "sport": "nba",
+            "match": "LA Clippers vs Denver Nuggets",
+            "pick": "Denver Nuggets",
+            "p_win": 0.5552,
+            "implied_odds": 1.8
           }
         ],
-        "total_odds": 19.95,
-        "combined_prob": 0.0502,
-        "n_legs": 5
+        "total_odds": 20.01,
+        "combined_prob": 0.0498,
+        "n_legs": 7
       }
     }
   }
