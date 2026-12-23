@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T15:35:40Z",
-  "date": "2026-12-22",
+  "generated_at": "2026-12-23T15:32:16Z",
+  "date": "2026-12-23",
   "sports": {
     "nba": {
       "status": "ok",
@@ -15,9 +15,9 @@
     "nhl": {
       "status": "ok",
       "metrics": {
-        "accuracy": 0.5214,
-        "logloss": 0.6922,
-        "brier": 0.2495
+        "accuracy": 0.521,
+        "logloss": 0.6923,
+        "brier": 0.2496
       },
       "picks": [],
       "name": "NHL"
@@ -71,66 +71,12 @@
     "primeira": {
       "status": "ok",
       "metrics": {
-        "accuracy": 0.5556,
-        "logloss": 0.9968,
-        "brier": 0.1931
+        "accuracy": 0.5926,
+        "logloss": 0.9879,
+        "brier": 0.1897
       },
-      "picks": [
-        {
-          "home_team": "Sporting Clube de Portugal",
-          "away_team": "GD Estoril Praia",
-          "pick": "H",
-          "pick_label": "Sporting Clube de Portugal",
-          "p_win": 0.819,
-          "implied_odds": 1.22,
-          "signal": "alta",
-          "date": "2026-12-22",
-          "model_spread": null,
-          "house_spread": null,
-          "house_odds": null,
-          "house_implied_pct": null,
-          "edge_pct": null,
-          "house_total": null,
-          "espn_ou": null,
-          "ou_line": null,
-          "ou_pick": null,
-          "pts_home_scored": null,
-          "pts_home_allowed": null,
-          "pts_away_scored": null,
-          "pts_away_allowed": null,
-          "injuries_home": [],
-          "injuries_away": [],
-          "note": "✅ Modelo 82%. Sin bajas importantes. ML Portugal es la jugada segura (modelo 82%)."
-        },
-        {
-          "home_team": "Sporting Clube de Braga",
-          "away_team": "Académico de Viseu FC",
-          "pick": "H",
-          "pick_label": "Sporting Clube de Braga",
-          "p_win": 0.5329,
-          "implied_odds": 1.88,
-          "signal": "baja",
-          "date": "2026-12-22",
-          "model_spread": null,
-          "house_spread": null,
-          "house_odds": null,
-          "house_implied_pct": null,
-          "edge_pct": null,
-          "house_total": null,
-          "espn_ou": null,
-          "ou_line": null,
-          "ou_pick": null,
-          "pts_home_scored": null,
-          "pts_home_allowed": null,
-          "pts_away_scored": null,
-          "pts_away_allowed": null,
-          "injuries_home": [],
-          "injuries_away": [],
-          "note": "❌ Modelo 53%. Sin bajas importantes. SKIP — sin edge claro (53%)."
-        }
-      ],
-      "name": "Primeira Liga",
-      "analysis": ""
+      "picks": [],
+      "name": "Primeira Liga"
     },
     "ucl": {
       "status": "ok",
@@ -144,263 +90,14 @@
     }
   },
   "parlays": {
-    "by_sport": {
-      "soccer": {
-        "cuota_3": {
-          "legs": [
-            {
-              "sport": "primeira",
-              "match": "Sporting Clube de Portugal vs GD Estoril Praia",
-              "pick": "Sporting Clube de Portugal",
-              "p_win": 0.819,
-              "implied_odds": 1.22
-            },
-            {
-              "sport": "primeira",
-              "match": "Sporting Clube de Braga vs Académico de Viseu FC",
-              "pick": "Sporting Clube de Braga",
-              "p_win": 0.5329,
-              "implied_odds": 1.88
-            }
-          ],
-          "total_odds": 2.29,
-          "combined_prob": 0.4364,
-          "n_legs": 2
-        },
-        "cuota_4": {
-          "legs": [
-            {
-              "sport": "primeira",
-              "match": "Sporting Clube de Portugal vs GD Estoril Praia",
-              "pick": "Sporting Clube de Portugal",
-              "p_win": 0.819,
-              "implied_odds": 1.22
-            },
-            {
-              "sport": "primeira",
-              "match": "Sporting Clube de Braga vs Académico de Viseu FC",
-              "pick": "Sporting Clube de Braga",
-              "p_win": 0.5329,
-              "implied_odds": 1.88
-            }
-          ],
-          "total_odds": 2.29,
-          "combined_prob": 0.4364,
-          "n_legs": 2
-        },
-        "cuota_5": {
-          "legs": [
-            {
-              "sport": "primeira",
-              "match": "Sporting Clube de Portugal vs GD Estoril Praia",
-              "pick": "Sporting Clube de Portugal",
-              "p_win": 0.819,
-              "implied_odds": 1.22
-            },
-            {
-              "sport": "primeira",
-              "match": "Sporting Clube de Braga vs Académico de Viseu FC",
-              "pick": "Sporting Clube de Braga",
-              "p_win": 0.5329,
-              "implied_odds": 1.88
-            }
-          ],
-          "total_odds": 2.29,
-          "combined_prob": 0.4364,
-          "n_legs": 2
-        },
-        "cuota_6": {
-          "legs": [
-            {
-              "sport": "primeira",
-              "match": "Sporting Clube de Portugal vs GD Estoril Praia",
-              "pick": "Sporting Clube de Portugal",
-              "p_win": 0.819,
-              "implied_odds": 1.22
-            },
-            {
-              "sport": "primeira",
-              "match": "Sporting Clube de Braga vs Académico de Viseu FC",
-              "pick": "Sporting Clube de Braga",
-              "p_win": 0.5329,
-              "implied_odds": 1.88
-            }
-          ],
-          "total_odds": 2.29,
-          "combined_prob": 0.4364,
-          "n_legs": 2
-        },
-        "cuota_10": {
-          "legs": [
-            {
-              "sport": "primeira",
-              "match": "Sporting Clube de Portugal vs GD Estoril Praia",
-              "pick": "Sporting Clube de Portugal",
-              "p_win": 0.819,
-              "implied_odds": 1.22
-            },
-            {
-              "sport": "primeira",
-              "match": "Sporting Clube de Braga vs Académico de Viseu FC",
-              "pick": "Sporting Clube de Braga",
-              "p_win": 0.5329,
-              "implied_odds": 1.88
-            }
-          ],
-          "total_odds": 2.29,
-          "combined_prob": 0.4364,
-          "n_legs": 2
-        },
-        "cuota_20": {
-          "legs": [
-            {
-              "sport": "primeira",
-              "match": "Sporting Clube de Portugal vs GD Estoril Praia",
-              "pick": "Sporting Clube de Portugal",
-              "p_win": 0.819,
-              "implied_odds": 1.22
-            },
-            {
-              "sport": "primeira",
-              "match": "Sporting Clube de Braga vs Académico de Viseu FC",
-              "pick": "Sporting Clube de Braga",
-              "p_win": 0.5329,
-              "implied_odds": 1.88
-            }
-          ],
-          "total_odds": 2.29,
-          "combined_prob": 0.4364,
-          "n_legs": 2
-        }
-      }
-    },
+    "by_sport": {},
     "combined": {
-      "cuota_3": {
-        "legs": [
-          {
-            "sport": "primeira",
-            "match": "Sporting Clube de Portugal vs GD Estoril Praia",
-            "pick": "Sporting Clube de Portugal",
-            "p_win": 0.819,
-            "implied_odds": 1.22
-          },
-          {
-            "sport": "primeira",
-            "match": "Sporting Clube de Braga vs Académico de Viseu FC",
-            "pick": "Sporting Clube de Braga",
-            "p_win": 0.5329,
-            "implied_odds": 1.88
-          }
-        ],
-        "total_odds": 2.29,
-        "combined_prob": 0.4364,
-        "n_legs": 2
-      },
-      "cuota_4": {
-        "legs": [
-          {
-            "sport": "primeira",
-            "match": "Sporting Clube de Portugal vs GD Estoril Praia",
-            "pick": "Sporting Clube de Portugal",
-            "p_win": 0.819,
-            "implied_odds": 1.22
-          },
-          {
-            "sport": "primeira",
-            "match": "Sporting Clube de Braga vs Académico de Viseu FC",
-            "pick": "Sporting Clube de Braga",
-            "p_win": 0.5329,
-            "implied_odds": 1.88
-          }
-        ],
-        "total_odds": 2.29,
-        "combined_prob": 0.4364,
-        "n_legs": 2
-      },
-      "cuota_5": {
-        "legs": [
-          {
-            "sport": "primeira",
-            "match": "Sporting Clube de Portugal vs GD Estoril Praia",
-            "pick": "Sporting Clube de Portugal",
-            "p_win": 0.819,
-            "implied_odds": 1.22
-          },
-          {
-            "sport": "primeira",
-            "match": "Sporting Clube de Braga vs Académico de Viseu FC",
-            "pick": "Sporting Clube de Braga",
-            "p_win": 0.5329,
-            "implied_odds": 1.88
-          }
-        ],
-        "total_odds": 2.29,
-        "combined_prob": 0.4364,
-        "n_legs": 2
-      },
-      "cuota_6": {
-        "legs": [
-          {
-            "sport": "primeira",
-            "match": "Sporting Clube de Portugal vs GD Estoril Praia",
-            "pick": "Sporting Clube de Portugal",
-            "p_win": 0.819,
-            "implied_odds": 1.22
-          },
-          {
-            "sport": "primeira",
-            "match": "Sporting Clube de Braga vs Académico de Viseu FC",
-            "pick": "Sporting Clube de Braga",
-            "p_win": 0.5329,
-            "implied_odds": 1.88
-          }
-        ],
-        "total_odds": 2.29,
-        "combined_prob": 0.4364,
-        "n_legs": 2
-      },
-      "cuota_10": {
-        "legs": [
-          {
-            "sport": "primeira",
-            "match": "Sporting Clube de Portugal vs GD Estoril Praia",
-            "pick": "Sporting Clube de Portugal",
-            "p_win": 0.819,
-            "implied_odds": 1.22
-          },
-          {
-            "sport": "primeira",
-            "match": "Sporting Clube de Braga vs Académico de Viseu FC",
-            "pick": "Sporting Clube de Braga",
-            "p_win": 0.5329,
-            "implied_odds": 1.88
-          }
-        ],
-        "total_odds": 2.29,
-        "combined_prob": 0.4364,
-        "n_legs": 2
-      },
-      "cuota_20": {
-        "legs": [
-          {
-            "sport": "primeira",
-            "match": "Sporting Clube de Portugal vs GD Estoril Praia",
-            "pick": "Sporting Clube de Portugal",
-            "p_win": 0.819,
-            "implied_odds": 1.22
-          },
-          {
-            "sport": "primeira",
-            "match": "Sporting Clube de Braga vs Académico de Viseu FC",
-            "pick": "Sporting Clube de Braga",
-            "p_win": 0.5329,
-            "implied_odds": 1.88
-          }
-        ],
-        "total_odds": 2.29,
-        "combined_prob": 0.4364,
-        "n_legs": 2
-      }
+      "cuota_3": null,
+      "cuota_4": null,
+      "cuota_5": null,
+      "cuota_6": null,
+      "cuota_10": null,
+      "cuota_20": null
     }
   }
 }
