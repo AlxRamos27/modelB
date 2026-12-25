@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T15:27:41Z",
-  "date": "2026-12-24",
+  "generated_at": "2026-12-25T15:30:06Z",
+  "date": "2026-12-25",
   "sports": {
     "nba": {
       "status": "ok",
@@ -9,8 +9,140 @@
         "logloss": 0.7165,
         "brier": 0.2547
       },
-      "picks": [],
-      "name": "NBA"
+      "picks": [
+        {
+          "home_team": "Boston Celtics",
+          "away_team": "Miami Heat",
+          "pick": "H",
+          "pick_label": "Boston Celtics",
+          "p_win": 0.8,
+          "implied_odds": 1.25,
+          "signal": "alta",
+          "date": "2026-12-25",
+          "model_spread": 20.2,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": 226.5,
+          "ou_line": 226.5,
+          "ou_pick": "under",
+          "pts_home_scored": 122.8,
+          "pts_home_allowed": 109.2,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "✅ Modelo 80%. Celtics 5-1 vs Heat 2-4. Sin bajas importantes. O/U en 226.5 pts — Under es la jugada (ritmo lento). ML Celtics es la jugada segura (modelo 80%)."
+        },
+        {
+          "home_team": "Los Angeles Lakers",
+          "away_team": "Philadelphia 76ers",
+          "pick": "A",
+          "pick_label": "Philadelphia 76ers",
+          "p_win": 0.5726,
+          "implied_odds": 1.75,
+          "signal": "baja",
+          "date": "2026-12-25",
+          "model_spread": 4.3,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": 219.5,
+          "ou_line": 219.5,
+          "ou_pick": "under",
+          "pts_home_scored": 128.0,
+          "pts_home_allowed": 120.8,
+          "pts_away_scored": 109.7,
+          "pts_away_allowed": 104.3,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "❌ Modelo 57%. Lakers 5-2 vs 76ers 7-1. Sin bajas importantes. O/U en 219.5 pts — Under es la jugada (ritmo lento). SKIP — sin edge claro (57%)."
+        },
+        {
+          "home_team": "Golden State Warriors",
+          "away_team": "Denver Nuggets",
+          "pick": "H",
+          "pick_label": "Golden State Warriors",
+          "p_win": 0.5597,
+          "implied_odds": 1.79,
+          "signal": "baja",
+          "date": "2026-12-25",
+          "model_spread": 3.5,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": 234.5,
+          "ou_line": 234.5,
+          "ou_pick": "over",
+          "pts_home_scored": 114.7,
+          "pts_home_allowed": 106.0,
+          "pts_away_scored": 105.0,
+          "pts_away_allowed": 102.3,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "❌ Modelo 56%. Warriors 4-3 vs Nuggets 3-2. Sin bajas importantes. O/U en 234.5 pts — Over es la jugada (ritmo alto). SKIP — sin edge claro (56%)."
+        },
+        {
+          "home_team": "New York Knicks",
+          "away_team": "San Antonio Spurs",
+          "pick": "A",
+          "pick_label": "San Antonio Spurs",
+          "p_win": 0.5251,
+          "implied_odds": 1.9,
+          "signal": "baja",
+          "date": "2026-12-25",
+          "model_spread": 1.5,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": 212.5,
+          "ou_line": 212.5,
+          "ou_pick": "under",
+          "pts_home_scored": 104.0,
+          "pts_home_allowed": 101.0,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "❌ Modelo 53%. Knicks 3-4 vs Spurs 4-2. Sin bajas importantes. O/U en 212.5 pts — Under es la jugada (ritmo lento). SKIP — sin edge claro (53%)."
+        },
+        {
+          "home_team": "Minnesota Timberwolves",
+          "away_team": "Oklahoma City Thunder",
+          "pick": "H",
+          "pick_label": "Minnesota Timberwolves",
+          "p_win": 0.5167,
+          "implied_odds": 1.94,
+          "signal": "baja",
+          "date": "2026-12-25",
+          "model_spread": 1.0,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": 223.5,
+          "ou_line": 223.5,
+          "ou_pick": "under",
+          "pts_home_scored": 119.3,
+          "pts_home_allowed": 104.7,
+          "pts_away_scored": 106.8,
+          "pts_away_allowed": 113.8,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "❌ Modelo 52%. Timberwolves 4-3 vs Thunder 5-2. Sin bajas importantes. O/U en 223.5 pts — Under es la jugada (ritmo lento). SKIP — sin edge claro (52%)."
+        }
+      ],
+      "name": "NBA",
+      "analysis": ""
     },
     "nhl": {
       "status": "ok",
@@ -90,14 +222,375 @@
     }
   },
   "parlays": {
-    "by_sport": {},
+    "by_sport": {
+      "nba": {
+        "cuota_3": {
+          "legs": [
+            {
+              "sport": "nba",
+              "match": "Los Angeles Lakers vs Philadelphia 76ers",
+              "pick": "Philadelphia 76ers",
+              "p_win": 0.5726,
+              "implied_odds": 1.75
+            },
+            {
+              "sport": "nba",
+              "match": "Golden State Warriors vs Denver Nuggets",
+              "pick": "Golden State Warriors",
+              "p_win": 0.5597,
+              "implied_odds": 1.79
+            }
+          ],
+          "total_odds": 3.13,
+          "combined_prob": 0.3205,
+          "n_legs": 2
+        },
+        "cuota_4": {
+          "legs": [
+            {
+              "sport": "nba",
+              "match": "Boston Celtics vs Miami Heat",
+              "pick": "Boston Celtics",
+              "p_win": 0.8,
+              "implied_odds": 1.25
+            },
+            {
+              "sport": "nba",
+              "match": "Los Angeles Lakers vs Philadelphia 76ers",
+              "pick": "Philadelphia 76ers",
+              "p_win": 0.5726,
+              "implied_odds": 1.75
+            },
+            {
+              "sport": "nba",
+              "match": "Golden State Warriors vs Denver Nuggets",
+              "pick": "Golden State Warriors",
+              "p_win": 0.5597,
+              "implied_odds": 1.79
+            }
+          ],
+          "total_odds": 3.92,
+          "combined_prob": 0.2564,
+          "n_legs": 3
+        },
+        "cuota_5": {
+          "legs": [
+            {
+              "sport": "nba",
+              "match": "Boston Celtics vs Miami Heat",
+              "pick": "Boston Celtics",
+              "p_win": 0.8,
+              "implied_odds": 1.25
+            },
+            {
+              "sport": "nba",
+              "match": "New York Knicks vs San Antonio Spurs",
+              "pick": "San Antonio Spurs",
+              "p_win": 0.5251,
+              "implied_odds": 1.9
+            },
+            {
+              "sport": "nba",
+              "match": "Minnesota Timberwolves vs Oklahoma City Thunder",
+              "pick": "Minnesota Timberwolves",
+              "p_win": 0.5167,
+              "implied_odds": 1.94
+            }
+          ],
+          "total_odds": 4.61,
+          "combined_prob": 0.2171,
+          "n_legs": 3
+        },
+        "cuota_6": {
+          "legs": [
+            {
+              "sport": "nba",
+              "match": "Los Angeles Lakers vs Philadelphia 76ers",
+              "pick": "Philadelphia 76ers",
+              "p_win": 0.5726,
+              "implied_odds": 1.75
+            },
+            {
+              "sport": "nba",
+              "match": "Golden State Warriors vs Denver Nuggets",
+              "pick": "Golden State Warriors",
+              "p_win": 0.5597,
+              "implied_odds": 1.79
+            },
+            {
+              "sport": "nba",
+              "match": "New York Knicks vs San Antonio Spurs",
+              "pick": "San Antonio Spurs",
+              "p_win": 0.5251,
+              "implied_odds": 1.9
+            }
+          ],
+          "total_odds": 5.95,
+          "combined_prob": 0.1683,
+          "n_legs": 3
+        },
+        "cuota_10": {
+          "legs": [
+            {
+              "sport": "nba",
+              "match": "Los Angeles Lakers vs Philadelphia 76ers",
+              "pick": "Philadelphia 76ers",
+              "p_win": 0.5726,
+              "implied_odds": 1.75
+            },
+            {
+              "sport": "nba",
+              "match": "Golden State Warriors vs Denver Nuggets",
+              "pick": "Golden State Warriors",
+              "p_win": 0.5597,
+              "implied_odds": 1.79
+            },
+            {
+              "sport": "nba",
+              "match": "New York Knicks vs San Antonio Spurs",
+              "pick": "San Antonio Spurs",
+              "p_win": 0.5251,
+              "implied_odds": 1.9
+            },
+            {
+              "sport": "nba",
+              "match": "Minnesota Timberwolves vs Oklahoma City Thunder",
+              "pick": "Minnesota Timberwolves",
+              "p_win": 0.5167,
+              "implied_odds": 1.94
+            }
+          ],
+          "total_odds": 11.55,
+          "combined_prob": 0.087,
+          "n_legs": 4
+        },
+        "cuota_20": {
+          "legs": [
+            {
+              "sport": "nba",
+              "match": "Boston Celtics vs Miami Heat",
+              "pick": "Boston Celtics",
+              "p_win": 0.8,
+              "implied_odds": 1.25
+            },
+            {
+              "sport": "nba",
+              "match": "Los Angeles Lakers vs Philadelphia 76ers",
+              "pick": "Philadelphia 76ers",
+              "p_win": 0.5726,
+              "implied_odds": 1.75
+            },
+            {
+              "sport": "nba",
+              "match": "Golden State Warriors vs Denver Nuggets",
+              "pick": "Golden State Warriors",
+              "p_win": 0.5597,
+              "implied_odds": 1.79
+            },
+            {
+              "sport": "nba",
+              "match": "New York Knicks vs San Antonio Spurs",
+              "pick": "San Antonio Spurs",
+              "p_win": 0.5251,
+              "implied_odds": 1.9
+            },
+            {
+              "sport": "nba",
+              "match": "Minnesota Timberwolves vs Oklahoma City Thunder",
+              "pick": "Minnesota Timberwolves",
+              "p_win": 0.5167,
+              "implied_odds": 1.94
+            }
+          ],
+          "total_odds": 14.43,
+          "combined_prob": 0.0696,
+          "n_legs": 5
+        }
+      }
+    },
     "combined": {
-      "cuota_3": null,
-      "cuota_4": null,
-      "cuota_5": null,
-      "cuota_6": null,
-      "cuota_10": null,
-      "cuota_20": null
+      "cuota_3": {
+        "legs": [
+          {
+            "sport": "nba",
+            "match": "Los Angeles Lakers vs Philadelphia 76ers",
+            "pick": "Philadelphia 76ers",
+            "p_win": 0.5726,
+            "implied_odds": 1.75
+          },
+          {
+            "sport": "nba",
+            "match": "Golden State Warriors vs Denver Nuggets",
+            "pick": "Golden State Warriors",
+            "p_win": 0.5597,
+            "implied_odds": 1.79
+          }
+        ],
+        "total_odds": 3.13,
+        "combined_prob": 0.3205,
+        "n_legs": 2
+      },
+      "cuota_4": {
+        "legs": [
+          {
+            "sport": "nba",
+            "match": "Boston Celtics vs Miami Heat",
+            "pick": "Boston Celtics",
+            "p_win": 0.8,
+            "implied_odds": 1.25
+          },
+          {
+            "sport": "nba",
+            "match": "Los Angeles Lakers vs Philadelphia 76ers",
+            "pick": "Philadelphia 76ers",
+            "p_win": 0.5726,
+            "implied_odds": 1.75
+          },
+          {
+            "sport": "nba",
+            "match": "Golden State Warriors vs Denver Nuggets",
+            "pick": "Golden State Warriors",
+            "p_win": 0.5597,
+            "implied_odds": 1.79
+          }
+        ],
+        "total_odds": 3.92,
+        "combined_prob": 0.2564,
+        "n_legs": 3
+      },
+      "cuota_5": {
+        "legs": [
+          {
+            "sport": "nba",
+            "match": "Boston Celtics vs Miami Heat",
+            "pick": "Boston Celtics",
+            "p_win": 0.8,
+            "implied_odds": 1.25
+          },
+          {
+            "sport": "nba",
+            "match": "New York Knicks vs San Antonio Spurs",
+            "pick": "San Antonio Spurs",
+            "p_win": 0.5251,
+            "implied_odds": 1.9
+          },
+          {
+            "sport": "nba",
+            "match": "Minnesota Timberwolves vs Oklahoma City Thunder",
+            "pick": "Minnesota Timberwolves",
+            "p_win": 0.5167,
+            "implied_odds": 1.94
+          }
+        ],
+        "total_odds": 4.61,
+        "combined_prob": 0.2171,
+        "n_legs": 3
+      },
+      "cuota_6": {
+        "legs": [
+          {
+            "sport": "nba",
+            "match": "Los Angeles Lakers vs Philadelphia 76ers",
+            "pick": "Philadelphia 76ers",
+            "p_win": 0.5726,
+            "implied_odds": 1.75
+          },
+          {
+            "sport": "nba",
+            "match": "Golden State Warriors vs Denver Nuggets",
+            "pick": "Golden State Warriors",
+            "p_win": 0.5597,
+            "implied_odds": 1.79
+          },
+          {
+            "sport": "nba",
+            "match": "New York Knicks vs San Antonio Spurs",
+            "pick": "San Antonio Spurs",
+            "p_win": 0.5251,
+            "implied_odds": 1.9
+          }
+        ],
+        "total_odds": 5.95,
+        "combined_prob": 0.1683,
+        "n_legs": 3
+      },
+      "cuota_10": {
+        "legs": [
+          {
+            "sport": "nba",
+            "match": "Los Angeles Lakers vs Philadelphia 76ers",
+            "pick": "Philadelphia 76ers",
+            "p_win": 0.5726,
+            "implied_odds": 1.75
+          },
+          {
+            "sport": "nba",
+            "match": "Golden State Warriors vs Denver Nuggets",
+            "pick": "Golden State Warriors",
+            "p_win": 0.5597,
+            "implied_odds": 1.79
+          },
+          {
+            "sport": "nba",
+            "match": "New York Knicks vs San Antonio Spurs",
+            "pick": "San Antonio Spurs",
+            "p_win": 0.5251,
+            "implied_odds": 1.9
+          },
+          {
+            "sport": "nba",
+            "match": "Minnesota Timberwolves vs Oklahoma City Thunder",
+            "pick": "Minnesota Timberwolves",
+            "p_win": 0.5167,
+            "implied_odds": 1.94
+          }
+        ],
+        "total_odds": 11.55,
+        "combined_prob": 0.087,
+        "n_legs": 4
+      },
+      "cuota_20": {
+        "legs": [
+          {
+            "sport": "nba",
+            "match": "Boston Celtics vs Miami Heat",
+            "pick": "Boston Celtics",
+            "p_win": 0.8,
+            "implied_odds": 1.25
+          },
+          {
+            "sport": "nba",
+            "match": "Los Angeles Lakers vs Philadelphia 76ers",
+            "pick": "Philadelphia 76ers",
+            "p_win": 0.5726,
+            "implied_odds": 1.75
+          },
+          {
+            "sport": "nba",
+            "match": "Golden State Warriors vs Denver Nuggets",
+            "pick": "Golden State Warriors",
+            "p_win": 0.5597,
+            "implied_odds": 1.79
+          },
+          {
+            "sport": "nba",
+            "match": "New York Knicks vs San Antonio Spurs",
+            "pick": "San Antonio Spurs",
+            "p_win": 0.5251,
+            "implied_odds": 1.9
+          },
+          {
+            "sport": "nba",
+            "match": "Minnesota Timberwolves vs Oklahoma City Thunder",
+            "pick": "Minnesota Timberwolves",
+            "p_win": 0.5167,
+            "implied_odds": 1.94
+          }
+        ],
+        "total_odds": 14.43,
+        "combined_prob": 0.0696,
+        "n_legs": 5
+      }
     }
   }
 }
