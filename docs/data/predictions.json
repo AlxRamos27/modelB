@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T16:00:41Z",
-  "date": "2026-12-31",
+  "generated_at": "2027-01-01T16:24:03Z",
+  "date": "2027-01-01",
   "sports": {
     "nba": {
       "status": "ok",
@@ -9,18 +9,308 @@
         "logloss": 0.7165,
         "brier": 0.2547
       },
-      "picks": [],
-      "name": "NBA"
+      "picks": [
+        {
+          "home_team": "Toronto Raptors",
+          "away_team": "LA Clippers",
+          "pick": "H",
+          "pick_label": "Toronto Raptors",
+          "p_win": 0.7367,
+          "implied_odds": 1.36,
+          "signal": "alta",
+          "date": "2027-01-01",
+          "model_spread": 15.0,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": 219.5,
+          "ou_line": 219.5,
+          "ou_pick": "under",
+          "pts_home_scored": 126.0,
+          "pts_home_allowed": 104.0,
+          "pts_away_scored": 107.8,
+          "pts_away_allowed": 121.0,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "✅ Modelo 74%. Raptors 3-3 vs Clippers 1-5. Sin bajas importantes. O/U en 219.5 pts — Under es la jugada (ritmo lento). ML Raptors es la jugada segura (modelo 74%)."
+        },
+        {
+          "home_team": "Utah Jazz",
+          "away_team": "Boston Celtics",
+          "pick": "A",
+          "pick_label": "Boston Celtics",
+          "p_win": 0.7263,
+          "implied_odds": 1.38,
+          "signal": "alta",
+          "date": "2027-01-01",
+          "model_spread": 14.3,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": 225.5,
+          "ou_line": 225.5,
+          "ou_pick": "under",
+          "pts_home_scored": 109.8,
+          "pts_home_allowed": 118.0,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "✅ Modelo 73%. Jazz 1-5 vs Celtics 5-1. Sin bajas importantes. O/U en 225.5 pts — Under es la jugada (ritmo lento). ML Celtics es la jugada segura (modelo 73%)."
+        },
+        {
+          "home_team": "Milwaukee Bucks",
+          "away_team": "Philadelphia 76ers",
+          "pick": "A",
+          "pick_label": "Philadelphia 76ers",
+          "p_win": 0.7257,
+          "implied_odds": 1.38,
+          "signal": "alta",
+          "date": "2027-01-01",
+          "model_spread": 14.2,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": 229.5,
+          "ou_line": 229.5,
+          "ou_pick": "over",
+          "pts_home_scored": 111.5,
+          "pts_home_allowed": 125.5,
+          "pts_away_scored": 109.7,
+          "pts_away_allowed": 104.3,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "✅ Modelo 73%. Bucks 1-5 vs 76ers 7-1. Sin bajas importantes. O/U en 229.5 pts — Over es la jugada (ritmo alto). ML 76ers es la jugada segura (modelo 73%)."
+        },
+        {
+          "home_team": "Detroit Pistons",
+          "away_team": "Orlando Magic",
+          "pick": "H",
+          "pick_label": "Detroit Pistons",
+          "p_win": 0.7194,
+          "implied_odds": 1.39,
+          "signal": "alta",
+          "date": "2027-01-01",
+          "model_spread": 13.7,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": 211.5,
+          "ou_line": 211.5,
+          "ou_pick": "under",
+          "pts_home_scored": null,
+          "pts_home_allowed": null,
+          "pts_away_scored": 110.3,
+          "pts_away_allowed": 115.0,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "✅ Modelo 72%. Pistons 6-1 vs Magic 2-5. Sin bajas importantes. O/U en 211.5 pts — Under es la jugada (ritmo lento). ML Pistons es la jugada segura (modelo 72%)."
+        },
+        {
+          "home_team": "Houston Rockets",
+          "away_team": "Dallas Mavericks",
+          "pick": "H",
+          "pick_label": "Houston Rockets",
+          "p_win": 0.7055,
+          "implied_odds": 1.42,
+          "signal": "alta",
+          "date": "2027-01-01",
+          "model_spread": 12.8,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": 219.5,
+          "ou_line": 219.5,
+          "ou_pick": "under",
+          "pts_home_scored": 122.3,
+          "pts_home_allowed": 106.0,
+          "pts_away_scored": 114.7,
+          "pts_away_allowed": 114.0,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "✅ Modelo 71%. Rockets 6-1 vs Mavericks 4-3. Sin bajas importantes. O/U en 219.5 pts — Under es la jugada (ritmo lento). ML Rockets es la jugada segura (modelo 71%)."
+        },
+        {
+          "home_team": "Washington Wizards",
+          "away_team": "San Antonio Spurs",
+          "pick": "A",
+          "pick_label": "San Antonio Spurs",
+          "p_win": 0.5263,
+          "implied_odds": 1.9,
+          "signal": "baja",
+          "date": "2027-01-01",
+          "model_spread": 1.5,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": 217.5,
+          "ou_line": 217.5,
+          "ou_pick": "under",
+          "pts_home_scored": 108.3,
+          "pts_home_allowed": 102.3,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "❌ Modelo 53%. Wizards 4-3 vs Spurs 4-2. Sin bajas importantes. O/U en 217.5 pts — Under es la jugada (ritmo lento). SKIP — sin edge claro (53%)."
+        }
+      ],
+      "name": "NBA",
+      "analysis": ""
     },
     "nhl": {
       "status": "ok",
       "metrics": {
-        "accuracy": 0.5276,
-        "logloss": 0.6916,
-        "brier": 0.2492
+        "accuracy": 0.5271,
+        "logloss": 0.6917,
+        "brier": 0.2493
       },
-      "picks": [],
-      "name": "NHL"
+      "picks": [
+        {
+          "home_team": "Nashville Predators",
+          "away_team": "Florida Panthers",
+          "pick": "H",
+          "pick_label": "Nashville Predators",
+          "p_win": 0.5273,
+          "implied_odds": 1.9,
+          "signal": "baja",
+          "date": "2027-01-01",
+          "model_spread": 0.2,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": 6.5,
+          "ou_line": 6.5,
+          "ou_pick": "over",
+          "pts_home_scored": null,
+          "pts_home_allowed": null,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "❌ Modelo 53%. Sin bajas importantes. O/U en 6.5 goles — Over es la jugada (equipos ofensivos). SKIP — sin edge claro (53%)."
+        },
+        {
+          "home_team": "Chicago Blackhawks",
+          "away_team": "Boston Bruins",
+          "pick": "H",
+          "pick_label": "Chicago Blackhawks",
+          "p_win": 0.5273,
+          "implied_odds": 1.9,
+          "signal": "baja",
+          "date": "2027-01-01",
+          "model_spread": 0.2,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": 6.5,
+          "ou_line": 6.5,
+          "ou_pick": "over",
+          "pts_home_scored": null,
+          "pts_home_allowed": null,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "❌ Modelo 53%. Sin bajas importantes. O/U en 6.5 goles — Over es la jugada (equipos ofensivos). SKIP — sin edge claro (53%)."
+        },
+        {
+          "home_team": "Anaheim Ducks",
+          "away_team": "New Jersey Devils",
+          "pick": "H",
+          "pick_label": "Anaheim Ducks",
+          "p_win": 0.5273,
+          "implied_odds": 1.9,
+          "signal": "baja",
+          "date": "2027-01-01",
+          "model_spread": 0.2,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": 6.5,
+          "ou_line": 6.5,
+          "ou_pick": "over",
+          "pts_home_scored": null,
+          "pts_home_allowed": null,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "❌ Modelo 53%. Sin bajas importantes. O/U en 6.5 goles — Over es la jugada (equipos ofensivos). SKIP — sin edge claro (53%)."
+        },
+        {
+          "home_team": "San Jose Sharks",
+          "away_team": "Philadelphia Flyers",
+          "pick": "H",
+          "pick_label": "San Jose Sharks",
+          "p_win": 0.5273,
+          "implied_odds": 1.9,
+          "signal": "baja",
+          "date": "2027-01-01",
+          "model_spread": 0.2,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": 6.5,
+          "ou_line": 6.5,
+          "ou_pick": "over",
+          "pts_home_scored": null,
+          "pts_home_allowed": null,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "❌ Modelo 53%. Sin bajas importantes. O/U en 6.5 goles — Over es la jugada (equipos ofensivos). SKIP — sin edge claro (53%)."
+        },
+        {
+          "home_team": "Pittsburgh Penguins",
+          "away_team": "Minnesota Wild",
+          "pick": "H",
+          "pick_label": "Pittsburgh Penguins",
+          "p_win": 0.5273,
+          "implied_odds": 1.9,
+          "signal": "baja",
+          "date": "2027-01-01",
+          "model_spread": 0.2,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": 6.5,
+          "ou_line": 6.5,
+          "ou_pick": "over",
+          "pts_home_scored": null,
+          "pts_home_allowed": null,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "❌ Modelo 53%. Sin bajas importantes. O/U en 6.5 goles — Over es la jugada (equipos ofensivos). SKIP — sin edge claro (53%)."
+        }
+      ],
+      "name": "NHL",
+      "analysis": ""
     },
     "mlb": {
       "status": "skipped",
@@ -35,8 +325,36 @@
         "logloss": 1.182,
         "brier": 0.2377
       },
-      "picks": [],
-      "name": "Premier League"
+      "picks": [
+        {
+          "home_team": "Leeds United FC",
+          "away_team": "Everton FC",
+          "pick": "H",
+          "pick_label": "Leeds United FC",
+          "p_win": 0.6705,
+          "implied_odds": 1.49,
+          "signal": "media",
+          "date": "2027-01-01",
+          "model_spread": null,
+          "house_spread": null,
+          "house_odds": null,
+          "house_implied_pct": null,
+          "edge_pct": null,
+          "house_total": null,
+          "espn_ou": null,
+          "ou_line": null,
+          "ou_pick": null,
+          "pts_home_scored": null,
+          "pts_home_allowed": null,
+          "pts_away_scored": null,
+          "pts_away_allowed": null,
+          "injuries_home": [],
+          "injuries_away": [],
+          "note": "⚠️ Modelo 67%. Sin bajas importantes. ML FC con cautela (modelo 67%)."
+        }
+      ],
+      "name": "Premier League",
+      "analysis": ""
     },
     "laliga": {
       "status": "ok",
@@ -90,14 +408,644 @@
     }
   },
   "parlays": {
-    "by_sport": {},
+    "by_sport": {
+      "nba": {
+        "cuota_3": {
+          "legs": [
+            {
+              "sport": "nba",
+              "match": "Utah Jazz vs Boston Celtics",
+              "pick": "Boston Celtics",
+              "p_win": 0.7263,
+              "implied_odds": 1.38
+            },
+            {
+              "sport": "nba",
+              "match": "Detroit Pistons vs Orlando Magic",
+              "pick": "Detroit Pistons",
+              "p_win": 0.7194,
+              "implied_odds": 1.39
+            },
+            {
+              "sport": "nba",
+              "match": "Houston Rockets vs Dallas Mavericks",
+              "pick": "Houston Rockets",
+              "p_win": 0.7055,
+              "implied_odds": 1.42
+            }
+          ],
+          "total_odds": 2.72,
+          "combined_prob": 0.3686,
+          "n_legs": 3
+        },
+        "cuota_4": {
+          "legs": [
+            {
+              "sport": "nba",
+              "match": "Utah Jazz vs Boston Celtics",
+              "pick": "Boston Celtics",
+              "p_win": 0.7263,
+              "implied_odds": 1.38
+            },
+            {
+              "sport": "nba",
+              "match": "Milwaukee Bucks vs Philadelphia 76ers",
+              "pick": "Philadelphia 76ers",
+              "p_win": 0.7257,
+              "implied_odds": 1.38
+            },
+            {
+              "sport": "nba",
+              "match": "Detroit Pistons vs Orlando Magic",
+              "pick": "Detroit Pistons",
+              "p_win": 0.7194,
+              "implied_odds": 1.39
+            },
+            {
+              "sport": "nba",
+              "match": "Houston Rockets vs Dallas Mavericks",
+              "pick": "Houston Rockets",
+              "p_win": 0.7055,
+              "implied_odds": 1.42
+            }
+          ],
+          "total_odds": 3.76,
+          "combined_prob": 0.2675,
+          "n_legs": 4
+        },
+        "cuota_5": {
+          "legs": [
+            {
+              "sport": "nba",
+              "match": "Utah Jazz vs Boston Celtics",
+              "pick": "Boston Celtics",
+              "p_win": 0.7263,
+              "implied_odds": 1.38
+            },
+            {
+              "sport": "nba",
+              "match": "Milwaukee Bucks vs Philadelphia 76ers",
+              "pick": "Philadelphia 76ers",
+              "p_win": 0.7257,
+              "implied_odds": 1.38
+            },
+            {
+              "sport": "nba",
+              "match": "Detroit Pistons vs Orlando Magic",
+              "pick": "Detroit Pistons",
+              "p_win": 0.7194,
+              "implied_odds": 1.39
+            },
+            {
+              "sport": "nba",
+              "match": "Washington Wizards vs San Antonio Spurs",
+              "pick": "San Antonio Spurs",
+              "p_win": 0.5263,
+              "implied_odds": 1.9
+            }
+          ],
+          "total_odds": 5.03,
+          "combined_prob": 0.1996,
+          "n_legs": 4
+        },
+        "cuota_6": {
+          "legs": [
+            {
+              "sport": "nba",
+              "match": "Utah Jazz vs Boston Celtics",
+              "pick": "Boston Celtics",
+              "p_win": 0.7263,
+              "implied_odds": 1.38
+            },
+            {
+              "sport": "nba",
+              "match": "Detroit Pistons vs Orlando Magic",
+              "pick": "Detroit Pistons",
+              "p_win": 0.7194,
+              "implied_odds": 1.39
+            },
+            {
+              "sport": "nba",
+              "match": "Houston Rockets vs Dallas Mavericks",
+              "pick": "Houston Rockets",
+              "p_win": 0.7055,
+              "implied_odds": 1.42
+            },
+            {
+              "sport": "nba",
+              "match": "Washington Wizards vs San Antonio Spurs",
+              "pick": "San Antonio Spurs",
+              "p_win": 0.5263,
+              "implied_odds": 1.9
+            }
+          ],
+          "total_odds": 5.18,
+          "combined_prob": 0.194,
+          "n_legs": 4
+        },
+        "cuota_10": {
+          "legs": [
+            {
+              "sport": "nba",
+              "match": "Toronto Raptors vs LA Clippers",
+              "pick": "Toronto Raptors",
+              "p_win": 0.7367,
+              "implied_odds": 1.36
+            },
+            {
+              "sport": "nba",
+              "match": "Utah Jazz vs Boston Celtics",
+              "pick": "Boston Celtics",
+              "p_win": 0.7263,
+              "implied_odds": 1.38
+            },
+            {
+              "sport": "nba",
+              "match": "Milwaukee Bucks vs Philadelphia 76ers",
+              "pick": "Philadelphia 76ers",
+              "p_win": 0.7257,
+              "implied_odds": 1.38
+            },
+            {
+              "sport": "nba",
+              "match": "Detroit Pistons vs Orlando Magic",
+              "pick": "Detroit Pistons",
+              "p_win": 0.7194,
+              "implied_odds": 1.39
+            },
+            {
+              "sport": "nba",
+              "match": "Houston Rockets vs Dallas Mavericks",
+              "pick": "Houston Rockets",
+              "p_win": 0.7055,
+              "implied_odds": 1.42
+            },
+            {
+              "sport": "nba",
+              "match": "Washington Wizards vs San Antonio Spurs",
+              "pick": "San Antonio Spurs",
+              "p_win": 0.5263,
+              "implied_odds": 1.9
+            }
+          ],
+          "total_odds": 9.71,
+          "combined_prob": 0.1037,
+          "n_legs": 6
+        },
+        "cuota_20": {
+          "legs": [
+            {
+              "sport": "nba",
+              "match": "Toronto Raptors vs LA Clippers",
+              "pick": "Toronto Raptors",
+              "p_win": 0.7367,
+              "implied_odds": 1.36
+            },
+            {
+              "sport": "nba",
+              "match": "Utah Jazz vs Boston Celtics",
+              "pick": "Boston Celtics",
+              "p_win": 0.7263,
+              "implied_odds": 1.38
+            },
+            {
+              "sport": "nba",
+              "match": "Milwaukee Bucks vs Philadelphia 76ers",
+              "pick": "Philadelphia 76ers",
+              "p_win": 0.7257,
+              "implied_odds": 1.38
+            },
+            {
+              "sport": "nba",
+              "match": "Detroit Pistons vs Orlando Magic",
+              "pick": "Detroit Pistons",
+              "p_win": 0.7194,
+              "implied_odds": 1.39
+            },
+            {
+              "sport": "nba",
+              "match": "Houston Rockets vs Dallas Mavericks",
+              "pick": "Houston Rockets",
+              "p_win": 0.7055,
+              "implied_odds": 1.42
+            },
+            {
+              "sport": "nba",
+              "match": "Washington Wizards vs San Antonio Spurs",
+              "pick": "San Antonio Spurs",
+              "p_win": 0.5263,
+              "implied_odds": 1.9
+            }
+          ],
+          "total_odds": 9.71,
+          "combined_prob": 0.1037,
+          "n_legs": 6
+        }
+      },
+      "nhl": {
+        "cuota_3": {
+          "legs": [
+            {
+              "sport": "nhl",
+              "match": "Nashville Predators vs Florida Panthers",
+              "pick": "Nashville Predators",
+              "p_win": 0.5273,
+              "implied_odds": 1.9
+            },
+            {
+              "sport": "nhl",
+              "match": "Chicago Blackhawks vs Boston Bruins",
+              "pick": "Chicago Blackhawks",
+              "p_win": 0.5273,
+              "implied_odds": 1.9
+            }
+          ],
+          "total_odds": 3.61,
+          "combined_prob": 0.278,
+          "n_legs": 2
+        },
+        "cuota_4": {
+          "legs": [
+            {
+              "sport": "nhl",
+              "match": "Nashville Predators vs Florida Panthers",
+              "pick": "Nashville Predators",
+              "p_win": 0.5273,
+              "implied_odds": 1.9
+            },
+            {
+              "sport": "nhl",
+              "match": "Chicago Blackhawks vs Boston Bruins",
+              "pick": "Chicago Blackhawks",
+              "p_win": 0.5273,
+              "implied_odds": 1.9
+            }
+          ],
+          "total_odds": 3.61,
+          "combined_prob": 0.278,
+          "n_legs": 2
+        },
+        "cuota_5": {
+          "legs": [
+            {
+              "sport": "nhl",
+              "match": "Nashville Predators vs Florida Panthers",
+              "pick": "Nashville Predators",
+              "p_win": 0.5273,
+              "implied_odds": 1.9
+            },
+            {
+              "sport": "nhl",
+              "match": "Chicago Blackhawks vs Boston Bruins",
+              "pick": "Chicago Blackhawks",
+              "p_win": 0.5273,
+              "implied_odds": 1.9
+            }
+          ],
+          "total_odds": 3.61,
+          "combined_prob": 0.278,
+          "n_legs": 2
+        },
+        "cuota_6": {
+          "legs": [
+            {
+              "sport": "nhl",
+              "match": "Nashville Predators vs Florida Panthers",
+              "pick": "Nashville Predators",
+              "p_win": 0.5273,
+              "implied_odds": 1.9
+            },
+            {
+              "sport": "nhl",
+              "match": "Chicago Blackhawks vs Boston Bruins",
+              "pick": "Chicago Blackhawks",
+              "p_win": 0.5273,
+              "implied_odds": 1.9
+            },
+            {
+              "sport": "nhl",
+              "match": "Anaheim Ducks vs New Jersey Devils",
+              "pick": "Anaheim Ducks",
+              "p_win": 0.5273,
+              "implied_odds": 1.9
+            }
+          ],
+          "total_odds": 6.86,
+          "combined_prob": 0.1466,
+          "n_legs": 3
+        },
+        "cuota_10": {
+          "legs": [
+            {
+              "sport": "nhl",
+              "match": "Nashville Predators vs Florida Panthers",
+              "pick": "Nashville Predators",
+              "p_win": 0.5273,
+              "implied_odds": 1.9
+            },
+            {
+              "sport": "nhl",
+              "match": "Chicago Blackhawks vs Boston Bruins",
+              "pick": "Chicago Blackhawks",
+              "p_win": 0.5273,
+              "implied_odds": 1.9
+            },
+            {
+              "sport": "nhl",
+              "match": "Anaheim Ducks vs New Jersey Devils",
+              "pick": "Anaheim Ducks",
+              "p_win": 0.5273,
+              "implied_odds": 1.9
+            },
+            {
+              "sport": "nhl",
+              "match": "San Jose Sharks vs Philadelphia Flyers",
+              "pick": "San Jose Sharks",
+              "p_win": 0.5273,
+              "implied_odds": 1.9
+            }
+          ],
+          "total_odds": 13.03,
+          "combined_prob": 0.0773,
+          "n_legs": 4
+        },
+        "cuota_20": {
+          "legs": [
+            {
+              "sport": "nhl",
+              "match": "Nashville Predators vs Florida Panthers",
+              "pick": "Nashville Predators",
+              "p_win": 0.5273,
+              "implied_odds": 1.9
+            },
+            {
+              "sport": "nhl",
+              "match": "Chicago Blackhawks vs Boston Bruins",
+              "pick": "Chicago Blackhawks",
+              "p_win": 0.5273,
+              "implied_odds": 1.9
+            },
+            {
+              "sport": "nhl",
+              "match": "Anaheim Ducks vs New Jersey Devils",
+              "pick": "Anaheim Ducks",
+              "p_win": 0.5273,
+              "implied_odds": 1.9
+            },
+            {
+              "sport": "nhl",
+              "match": "San Jose Sharks vs Philadelphia Flyers",
+              "pick": "San Jose Sharks",
+              "p_win": 0.5273,
+              "implied_odds": 1.9
+            },
+            {
+              "sport": "nhl",
+              "match": "Pittsburgh Penguins vs Minnesota Wild",
+              "pick": "Pittsburgh Penguins",
+              "p_win": 0.5273,
+              "implied_odds": 1.9
+            }
+          ],
+          "total_odds": 24.76,
+          "combined_prob": 0.0408,
+          "n_legs": 5
+        }
+      },
+      "soccer": {
+        "cuota_3": null,
+        "cuota_4": null,
+        "cuota_5": null,
+        "cuota_6": null,
+        "cuota_10": null,
+        "cuota_20": null
+      }
+    },
     "combined": {
-      "cuota_3": null,
-      "cuota_4": null,
-      "cuota_5": null,
-      "cuota_6": null,
-      "cuota_10": null,
-      "cuota_20": null
+      "cuota_3": {
+        "legs": [
+          {
+            "sport": "nba",
+            "match": "Detroit Pistons vs Orlando Magic",
+            "pick": "Detroit Pistons",
+            "p_win": 0.7194,
+            "implied_odds": 1.39
+          },
+          {
+            "sport": "nba",
+            "match": "Houston Rockets vs Dallas Mavericks",
+            "pick": "Houston Rockets",
+            "p_win": 0.7055,
+            "implied_odds": 1.42
+          },
+          {
+            "sport": "epl",
+            "match": "Leeds United FC vs Everton FC",
+            "pick": "Leeds United FC",
+            "p_win": 0.6705,
+            "implied_odds": 1.49
+          }
+        ],
+        "total_odds": 2.94,
+        "combined_prob": 0.3403,
+        "n_legs": 3
+      },
+      "cuota_4": {
+        "legs": [
+          {
+            "sport": "nba",
+            "match": "Toronto Raptors vs LA Clippers",
+            "pick": "Toronto Raptors",
+            "p_win": 0.7367,
+            "implied_odds": 1.36
+          },
+          {
+            "sport": "nba",
+            "match": "Detroit Pistons vs Orlando Magic",
+            "pick": "Detroit Pistons",
+            "p_win": 0.7194,
+            "implied_odds": 1.39
+          },
+          {
+            "sport": "nba",
+            "match": "Houston Rockets vs Dallas Mavericks",
+            "pick": "Houston Rockets",
+            "p_win": 0.7055,
+            "implied_odds": 1.42
+          },
+          {
+            "sport": "epl",
+            "match": "Leeds United FC vs Everton FC",
+            "pick": "Leeds United FC",
+            "p_win": 0.6705,
+            "implied_odds": 1.49
+          }
+        ],
+        "total_odds": 4.0,
+        "combined_prob": 0.2507,
+        "n_legs": 4
+      },
+      "cuota_5": {
+        "legs": [
+          {
+            "sport": "nba",
+            "match": "Detroit Pistons vs Orlando Magic",
+            "pick": "Detroit Pistons",
+            "p_win": 0.7194,
+            "implied_odds": 1.39
+          },
+          {
+            "sport": "nhl",
+            "match": "Nashville Predators vs Florida Panthers",
+            "pick": "Nashville Predators",
+            "p_win": 0.5273,
+            "implied_odds": 1.9
+          },
+          {
+            "sport": "nhl",
+            "match": "Chicago Blackhawks vs Boston Bruins",
+            "pick": "Chicago Blackhawks",
+            "p_win": 0.5273,
+            "implied_odds": 1.9
+          }
+        ],
+        "total_odds": 5.02,
+        "combined_prob": 0.2,
+        "n_legs": 3
+      },
+      "cuota_6": {
+        "legs": [
+          {
+            "sport": "nba",
+            "match": "Utah Jazz vs Boston Celtics",
+            "pick": "Boston Celtics",
+            "p_win": 0.7263,
+            "implied_odds": 1.38
+          },
+          {
+            "sport": "nba",
+            "match": "Milwaukee Bucks vs Philadelphia 76ers",
+            "pick": "Philadelphia 76ers",
+            "p_win": 0.7257,
+            "implied_odds": 1.38
+          },
+          {
+            "sport": "nba",
+            "match": "Detroit Pistons vs Orlando Magic",
+            "pick": "Detroit Pistons",
+            "p_win": 0.7194,
+            "implied_odds": 1.39
+          },
+          {
+            "sport": "nba",
+            "match": "Houston Rockets vs Dallas Mavericks",
+            "pick": "Houston Rockets",
+            "p_win": 0.7055,
+            "implied_odds": 1.42
+          },
+          {
+            "sport": "epl",
+            "match": "Leeds United FC vs Everton FC",
+            "pick": "Leeds United FC",
+            "p_win": 0.6705,
+            "implied_odds": 1.49
+          }
+        ],
+        "total_odds": 5.6,
+        "combined_prob": 0.1794,
+        "n_legs": 5
+      },
+      "cuota_10": {
+        "legs": [
+          {
+            "sport": "nba",
+            "match": "Toronto Raptors vs LA Clippers",
+            "pick": "Toronto Raptors",
+            "p_win": 0.7367,
+            "implied_odds": 1.36
+          },
+          {
+            "sport": "nba",
+            "match": "Utah Jazz vs Boston Celtics",
+            "pick": "Boston Celtics",
+            "p_win": 0.7263,
+            "implied_odds": 1.38
+          },
+          {
+            "sport": "epl",
+            "match": "Leeds United FC vs Everton FC",
+            "pick": "Leeds United FC",
+            "p_win": 0.6705,
+            "implied_odds": 1.49
+          },
+          {
+            "sport": "nhl",
+            "match": "Nashville Predators vs Florida Panthers",
+            "pick": "Nashville Predators",
+            "p_win": 0.5273,
+            "implied_odds": 1.9
+          },
+          {
+            "sport": "nhl",
+            "match": "Chicago Blackhawks vs Boston Bruins",
+            "pick": "Chicago Blackhawks",
+            "p_win": 0.5273,
+            "implied_odds": 1.9
+          }
+        ],
+        "total_odds": 10.1,
+        "combined_prob": 0.0998,
+        "n_legs": 5
+      },
+      "cuota_20": {
+        "legs": [
+          {
+            "sport": "nba",
+            "match": "Utah Jazz vs Boston Celtics",
+            "pick": "Boston Celtics",
+            "p_win": 0.7263,
+            "implied_odds": 1.38
+          },
+          {
+            "sport": "nba",
+            "match": "Houston Rockets vs Dallas Mavericks",
+            "pick": "Houston Rockets",
+            "p_win": 0.7055,
+            "implied_odds": 1.42
+          },
+          {
+            "sport": "epl",
+            "match": "Leeds United FC vs Everton FC",
+            "pick": "Leeds United FC",
+            "p_win": 0.6705,
+            "implied_odds": 1.49
+          },
+          {
+            "sport": "nhl",
+            "match": "Nashville Predators vs Florida Panthers",
+            "pick": "Nashville Predators",
+            "p_win": 0.5273,
+            "implied_odds": 1.9
+          },
+          {
+            "sport": "nhl",
+            "match": "Chicago Blackhawks vs Boston Bruins",
+            "pick": "Chicago Blackhawks",
+            "p_win": 0.5273,
+            "implied_odds": 1.9
+          },
+          {
+            "sport": "nhl",
+            "match": "Anaheim Ducks vs New Jersey Devils",
+            "pick": "Anaheim Ducks",
+            "p_win": 0.5273,
+            "implied_odds": 1.9
+          }
+        ],
+        "total_odds": 20.03,
+        "combined_prob": 0.0504,
+        "n_legs": 6
+      }
     }
   }
 }
